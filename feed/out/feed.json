@@ -1,0 +1,8208 @@
+{
+ "version": 1,
+ "generated": "2026-12-24T17:08:47Z",
+ "events": [
+  {
+   "schema": 1,
+   "id": "2026-eip-00026",
+   "disease": "ebola",
+   "title": "Ebola disease outbreak caused by Bundibugyo virus – Multi-country – 2026",
+   "kind": "outbreak",
+   "active": true,
+   "updated": "2026-12-23",
+   "countries": [
+    "CD",
+    "UG",
+    "KE",
+    "NG"
+   ],
+   "countryBasis": "mentioned",
+   "facts": "As of 22 December 2026, the Democratic Republic of the Congo (DRC), where community transmission is ongoing, has reported a total of 13 759 confirmed cases, including 6 917 related deaths (from data up until 21 December). Since the beginning of the outbreak, eight provinces have been affected: Ituri, Nord-Kivu, Sud-Kivu, Tshopo, Haut-Uélé, Bas-Uélé, Sud Ubangi and Nord Ubangi.\nSince the beginning of the outbreak, excluding cases reported from DRC and those medically evacuated to Europe, 20 cases have been reported in Uganda, nine in Kenya and one in Nigeria (medically evacuated to Switzerland). Secondary transmission associated with imported cases has been reported in Uganda and Kenya.\nOn the basis of the available information, and given the uncertainties surrounding this outbreak, the likelihood of infection for people from the European Union/European Economic Area (EU/EEA) living in or travelling to affected areas is estimated to be low. Given the very low likelihood of importation and secondary transmission, the likelihood of infection for people living in the EU/EEA is estimated to be very low. This assessment will be reviewed as further information becomes available.\nECDC is monitoring the outbreak through its epidemic intelligence activities and actively liaising with partners to support the response.",
+   "assessment": "Given the gaps in epidemiological information and limited follow-up of contacts, it is likely that the outbreak in DRC is larger than currently reported in terms of the number of affected cases/areas.\nGiven all the available information and uncertainties surrounding this outbreak, the likelihood of infection for people from the EU/EEA living in or travelling to affected areas is estimated to be low. Although infection with BDBV leads to severe disease at an individual level, the impact for people from the EU/EEA living and travelling in affected areas is considered low at the population level. Therefore, the current risk for people from the EU/EEA living in or travelling to affected areas is considered low.\nThe likelihood of sustained transmission following an imported case is estimated to be very low for people living in the EU/EEA, as possible imported cases are likely to be promptly identified and isolated, and recommended control measures would be implemented. BDBV infection can cause severe disease in affected individuals, and there is a significant operational impact on healthcare facilities caring for such patients. However, the population-level public health impact in the EU/EEA is expected to be very low because only very few cases are expected and EU/EEA countries have robust hospital and public health systems. Therefore, the overall risk of BDBV for the general population in the EU/EEA is assessed as very low.\nThe overall risk of Bundibugyo virus transmission through substances of human origin (SoHO) in the EU/EEA is currently assessed as very low (Risk of Bundibugyo virus transmission through substances of human origin in the European Union/European Economic Area (EU/EEA).\nExit screening in affected countries, including symptom checks and exposure assessment, is important as it contributes to risk reduction by identifying and preventing travellers who are symptomatic from travelling. Exit screening also helps dissuade people with symptoms from travelling and enhances public and stakeholder confidence. However, it cannot fully prevent exportation of cases, because the absence of symptoms at departure does not exclude subsequent onset of disease. ECDC performed an exit screening assessment during the summer in International airports in Kinshasa and Entebbe and is preparing for a follow up mission.\nIf exit screening is in place, the effectiveness of airport entry screening measures in preventing introduction to Europe is not proven. Screening incoming travellers involves extensive time and resources. Priority should be given to providing travellers with clear information on symptoms, routes of transmission, and what to do if symptoms develop after arrival in the EU/EEA. Consequently, it is up to Member States' authorities to decide on the measures implemented, based on their own specific context and assessment. This consideration is based on the experience gained during the current outbreak and the lessons learned, and the results of the large EVD outbreak in West Africa between 2013 and 2016, where tens of thousands of cases were reported, transmission was ongoing in large urban centres, and hundreds of EU/EEA humanitarian and military personnel were deployed to the affected areas.\nECDC published Threat Assessment Briefs on 21 May 2026 and 23 October 2026 (Threat assessment brief: Ebola disease outbreak caused by Bundibugyo virus – Democratic Republic of the Congo and Uganda – 2026 and Threat assessment brief: Importation of Ebola disease cases caused by Bundibugyo virus to Kenya and Nigeria).",
+   "figures": {
+    "cases": 13759,
+    "deaths": 6917,
+    "quote": "As of 22 December 2026, the Democratic Republic of the Congo (DRC), where community transmission is ongoing, has reported a total of 13 759 confirmed cases, including 6 917 related deaths (from data up until 21 December).",
+    "country": "CD"
+   },
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23"
+    },
+    {
+     "date": "2026-12-17",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
+    },
+    {
+     "date": "2026-12-10",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10"
+    },
+    {
+     "date": "2026-12-03",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-03"
+    },
+    {
+     "date": "2026-11-26",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-26"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2023-irv-00007",
+   "disease": "respiratory",
+   "title": "Overview of respiratory virus epidemiology in the EU/EEA, week 50, 2026",
+   "kind": "monitoring",
+   "active": true,
+   "updated": "2026-12-21",
+   "countries": [],
+   "countryBasis": "mentioned",
+   "facts": "Consultation rates for respiratory illness in primary care continue to increase in most countries and across all age groups. Seventeen countries report above-baseline activity in acute respiratory infection (ARI) and/or influenza-like illness (ILI).\nAmong patients presenting with ILI or ARI to primary care who were tested, 17% were positive for influenza, 12% for SARS-CoV-2 and 3% for RSV. Among patients admitted to hospital with severe acute respiratory infection (SARI), the proportions testing positive were 20%, 8% and 7%, respectively. Co-circulation of these three viruses may lead to pressure on healthcare services in the coming weeks.\nInfluenza virus activity continues to increase across the EU/EEA, with activity broadly following patterns observed in previous seasons. Most countries report increasing test positivity in virological surveillance, with all age groups affected but the steepest rises seen in school-aged children (5–14 years). All but one country reported influenza test positivity in primary care surveillance above 10%. To date, adults aged 65 years and above have been most affected by severe cases. Influenza A viruses remain dominant in all reporting countries and to date the season is characterised by the predominance of subtype A(H1N1)pdm09.\nSARS-CoV-2 activity remains elevated across the EU/EEA. Increases continue to be reported in most countries, while others have passed the peak with clear downward trends. In secondary care, trends reflect those seen in primary care. COVID-19-associated hospital admissions, which occur predominantly in adults aged 65 years and above, are at a level similar to the peak of the previous wave in autumn 2025.\nRespiratory syncytial virus (RSV) activity continues to increase, with rising trends observed in a small number of countries in both primary and secondary care surveillance. The majority of detections and hospital admissions are reported among children aged 0–4 years.\nEuroMOMO all-cause mortality monitoring shows pooled mortality at expected levels in all age groups.",
+   "assessment": "",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2023-irv-00007/2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2023-irv-00007/2026-12-21"
+    },
+    {
+     "date": "2026-12-14",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2023-irv-00007/2026-12-14"
+    },
+    {
+     "date": "2026-12-07",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2023-irv-00007/2026-12-07"
+    },
+    {
+     "date": "2026-11-30",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2023-irv-00007/2026-11-30"
+    },
+    {
+     "date": "2026-11-23",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2023-irv-00007/2026-11-23"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2026-eip-00043",
+   "disease": "zika",
+   "title": "Zika virus disease - Taiwan - 2026",
+   "kind": "outbreak",
+   "active": true,
+   "updated": "2026-12-21",
+   "countries": [
+    "TW"
+   ],
+   "countryBasis": "title",
+   "facts": "On 17 December 2026, Taiwan's Centers for Disease Control (CDC) reported the first locally-acquired case of Zika virus infection in Taiwan.\nThe case is an adult aged 60+ years from Taichung City. Symptom onset was on 11 December 2026 and the individual had no history of international travel during the incubation period.\nThe source of infection remains under investigation.\nPublic health measures include mosquito surveillance and control, contact monitoring and public awareness activities. Community surveillance is planned until 16 January 2027.\nAs of 16 December 2026, Taiwan had reported three Zika virus cases in 2026, including one locally acquired and two imported cases.\nSince 2016, Taiwan has reported 33 confirmed Zika virus cases, 32 of which were imported. In 2026, three Zika virus disease cases have been reported in Taiwan, including the recent case. The case reported in December 2026 represents the first locally-acquired infection.\nThe overall risk for the general EU/EEA population and travellers to the affected areas associated with this event is assessed as very low. The risk for pregnant women from the EU/EEA travelling to affected area is assessed as low.",
+   "assessment": "The likelihood of locally acquired Zika virus infection in the EU/EEA associated with this event is considered very low, given that the case reported in Taiwan is isolated and the activity of competent mosquito vectors in the EU/EEA during winter is limited. The impact is considered very low, as most Zika virus infections are asymptomatic or cause mild, self-limiting illness, with severe complications being uncommon. Therefore, the overall risk for the general EU/EEA population associated with this event is assessed as very low.\nThe likelihood of Zika virus infection among EU/EEA travellers to the affected area in Taiwan is considered very low, particularly if advice is followed on the appropriate use of insect repellents. This is the only locally acquired case that has been reported in Taiwan and there is currently no evidence of further local transmission of Zika virus. The impact is considered very low, as most Zika virus infections are asymptomatic or cause mild, self-limiting illness, with severe complications being rare. Therefore, the overall risk for EU/EEA travellers to Taiwan is assessed as very low.\nThe likelihood of Zika virus infection among pregnant EU/EEA travellers to the affected area in Taiwan is considered very low, if they follow travel advice on the appropriate use of insect repellents and given that there is no evidence of further local transmission. However, the potential impact is considered high, as Zika virus infection during pregnancy can result in severe congenital abnormalities, including microcephaly and neurological complications. Overall, the risk for pregnant women from the EU/EEA travelling to Taiwan is assessed as low.\nThis assessment is based on currently available information. ECDC is closely monitoring the situation in Taiwan and will reassess the risk as soon as new information is available.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00043/2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00043/2026-12-21"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2026-eip-00044",
+   "disease": "mers",
+   "title": "Middle East respiratory syndrome coronavirus (MERS-CoV) - China - 2026",
+   "kind": "outbreak",
+   "active": true,
+   "updated": "2026-12-21",
+   "countries": [
+    "CN"
+   ],
+   "countryBasis": "title",
+   "facts": "On 18 December 2026, the Urumqi Municipal Center for Disease Control and Prevention reported three confirmed cases, including one death, of Middle East respiratory syndrome coronavirus (MERS-CoV) infection in Urumqi, Xinjiang Uyghur Autonomous Region, China.\nOn 19 December 2026, WHO provided more information on the cases through its restricted Event Information Site (WHO EIS) and on 20 December, the event was published on its public Disease Outbreak News page.\nAll three cases are in adults aged over 50 years with underlying conditions. All three were hospitalised with pneumonia of unknown aetiology. One patient has clinically recovered, one remains hospitalised, and one has died. At the time of reporting, there were no reports of any healthcare workers with infection.\nAt the time of reporting, there was no established epidemiological link between the cases and investigation by the Chinese authorities is ongoing to identify the source of infection.\nTo date, no new cases have been identified among contacts of these cases and the Chinese authorities are continuing their investigation.\nGenomic sequencing of the isolate from one patient identified the virus as belonging to clade B, lineage 5, with 99.87% genetic similarity to a MERS-CoV sequence obtained from a dromedary camel in Kazakhstan in December 2025.\nECDC is closely monitoring this event. Based on the information currently available, the overall ECDC risk assessment with regard to MERS for the EU/EEA (low risk) remains unchanged. The assessment will be reviewed as soon as relevant epidemiological information is available.",
+   "assessment": "These are the first MERS-CoV cases reported in China since 2015, when an imported case was reported from South Korea. The three cases have no known source of infection or established epidemiological link. The Chinese health authorities are continuing to monitor contacts and the epidemiological investigation.\nThe likelihood of importation of a MERS-CoV case from Xinjiang Uyghur Autonomous Region through travellers to Europe is estimated as very low, to low. The likelihood of sustained human-to-human transmission among the general population in Europe is very low, and the impact of the disease in the EU/EEA population is considered low. The current MERS-CoV situation remains unchanged and poses a low risk to the EU/EEA, as stated in the Rapid Risk Assessment published by ECDC on 29 August 2018.\nIn October 2019, ECDC published a technical report, 'Health emergency preparedness for imported cases of high-consequence infectious diseases' that is still useful for EU/EEA countries that would like to assess their level of preparedness for a disease such as MERS. ECDC also published 'Risk assessment guidelines for infectious diseases transmitted on aircraft (RAGIDA) – Middle East respiratory syndrome coronavirus (MERS-CoV)' on 22 January 2020.\nECDC is closely monitoring this event. The assessment will be reviewed as soon relevant epidemiological information is available.",
+   "figures": {
+    "cases": 3,
+    "deaths": 1,
+    "quote": "On 18 December 2026, the Urumqi Municipal Center for Disease Control and Prevention reported three confirmed cases, including one death, of Middle East respiratory syndrome coronavirus (MERS-CoV) infection in Urumqi, Xinjiang Uyghur Autonomous Region, China.",
+    "country": null
+   },
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00044/2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00044/2026-12-21"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2011-eip-00003",
+   "disease": "measles",
+   "title": "Measles – Multi-country (World) – Monitoring European outbreaks",
+   "kind": "monitoring",
+   "active": true,
+   "updated": "2026-12-18",
+   "countries": [
+    "PT"
+   ],
+   "countryBasis": "mentioned",
+   "facts": "In October 2026, 30 countries reported measles data. Thirteen countries reported 70 cases and 17 countries reported zero cases.\nDuring the previous 12-month period, zero deaths attributable to measles were reported to ECDC.\nOverall, case numbers decreased compared with the previous months.\nComplementary epidemic intelligence surveillance was performed on 17 December 2026. An ongoing outbreak in the EU/EEA has been reported in Portugal. Sporadic cases and clusters have been reported in several EU/EEA countries. Updates are provided for several countries and regions outside the EU/EEA.",
+   "assessment": "Although most recent cases were acquired through local or community transmission, travel-related cases continue to be reported.\nContinued vigilance is essential due to sub-optimal vaccination coverage for measles-containing vaccines (MCV) in several EU/EEA countries, possible introduction from areas with ongoing transmission, and increased travel and population movement during holiday periods.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2011-eip-00003/2026-12-18",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2011-eip-00003/2026-12-18"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2022-sti-00005",
+   "disease": "mpox",
+   "title": "Mpox in the EU/EEA, Western Balkans and Türkiye – 2026",
+   "kind": "monitoring",
+   "active": true,
+   "updated": "2026-12-15",
+   "countries": [],
+   "countryBasis": "mentioned",
+   "facts": "In November 2026, 184 mpox cases caused by clade I monkeypox virus (MPXV) were reported by 15 EU/EEA countries, representing a decrease compared with previous months. The number of mpox clade II cases reported remains low (seven cases).\nTransmission for both clades occurs predominantly within networks of men who have sex with men, with ongoing circulation across the EU/EEA and most cases reported among unvaccinated individuals.\nDisease severity remains generally mild, with low hospitalisation rates reported for both clades.",
+   "assessment": "Both clade I and clade II mpox cases continue to be reported across the EU/EEA, with generally mild clinical presentation.\nWhile early clade I cases were mainly imported from outside the EU/EEA and reported among heterosexual individuals and their close contacts, most cases are now reported among men who have sex with men. Transmission in these networks is observed for both clades and occurs predominantly among unvaccinated individuals.\nThe risk assessment in ECDC's Threat Assessment Brief published on 24 October 2025 remains valid: 'The risk of clade Ib infection is assessed as moderate for men who have sex with men and low for the general population in the EU/EEA. The risk for clade IIb infection remains low for men who have sex with men and very low for the general population in the EU/EEA.'",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2022-sti-00005/2026-12-15",
+   "history": [
+    {
+     "date": "2026-12-15",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2022-sti-00005/2026-12-15"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2026-evd-00036",
+   "disease": "shamonda",
+   "title": "First detection of Shamonda virus in an immunocompromised patient, France October 2026",
+   "kind": "outbreak",
+   "active": true,
+   "updated": "2026-12-15",
+   "countries": [
+    "FR"
+   ],
+   "countryBasis": "title",
+   "facts": "On 22 October 2026, France's health authorities reported Shamonda virus (SHAV) infection in a severely immunocompromised patient who was receiving care for a serious medical condition. The patient died in early October, representing the first documented and reported detection of SHAV in a human.\nSHAV is an orthobunyavirus previously reported in animals in Africa, Australia, and Japan. Since mid-June 2026, SHAV has been detected in animals in several European countries. Two genetically differentiated European clades, SHAV-EU1 and SHAV-EU2, have been identified.\nOn 30 November 2026, joint animal and public health risk assessment of Shamonda virus in the European Union was published by ECDC and EFSA\nThe likelihood of SHAV transmission to humans via vectors, direct transmission, food, sexual, vertical and SoHO routes was assessed as low.\nThe public health impact of SHAV was assessed as low for the general population and medium for severely immunocompromised people, both with medium certainty. It was assessed as low for pregnant women, their fetuses and newborn children, with low certainty.\nOn 10 December 2026, the first European seroprevalence study on SHAV was published in Eurosurveillance. Antibodies against SHAV were detected in five of 1 440 blood donor samples (0.35%) from Bavaria, Germany, in September 2026, while none of the 1 054 samples collected in September 2025 tested positive.\nThe detection of SHAV antibodies in blood donor samples does not provide sufficient evidence to change the conclusions of the joint public health and animal risk assessment published by ECDC and EFSA on 30 November 2026.",
+   "assessment": "On 30 November 2026 a joint animal and public health risk assessment of Shamonda virus in the European Union was published by ECDC and EFSA. The likelihood of SHAV transmission to humans via vectors, direct transmission, food, sexual, vertical and SoHO routes was assessed as low. The public health impact was assessed as low for the general population and medium for severely immunocompromised people, both with medium certainty. The impact for pregnant women, their fetuses and newborn children was assessed as low with low certainty.\nVector-borne transmission through the bite of a Culicoides midge is considered the most probable hypothesis for infection. Animal circulation of the virus had been reported in the region where the patient lived during spring and summer 2026.\nThe detection of SHAV antibodies in blood donor samples does not provide sufficient evidence to change the conclusions of the joint public health and animal risk assessment published by ECDC and EFSA on 30 November 2026.\nThe assessed likelihood of SHAV transmission to humans through the different routes and the assessed public-health impact for the different population groups remain unchanged. This assessment will be reviewed as further information becomes available.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00036/2026-12-15",
+   "history": [
+    {
+     "date": "2026-12-15",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00036/2026-12-15"
+    },
+    {
+     "date": "2026-12-01",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00036/2026-12-01"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2026-eip-00042",
+   "disease": "nipah",
+   "title": "Nipah virus disease – India – 2026",
+   "kind": "outbreak",
+   "active": true,
+   "updated": "2026-12-14",
+   "countries": [
+    "IN"
+   ],
+   "countryBasis": "title",
+   "facts": "As of 13 December 2026, seven laboratory-confirmed cases of Nipah virus disease (NiVD) have been reported in Telangana State, India. The first six cases were reported in last week's CDTR, while the seventh was reported on 12 December. This is the first reported NiVD outbreak in the state.\nOf the seven cases, five have died and two remain under treatment. A total of 280 contacts remain in hospital isolation and 299 in home quarantine.\nAccording to health officials, as reported by the media, the outbreak may be linked to the consumption of contaminated palm wine at a gathering in Jagtial district, although investigations are ongoing.\nIndia deployed a multidisciplinary outbreak response team, strengthened laboratory testing, intensified source investigations and expanded risk communication activities.\nThe likelihood of exposure and infection with Nipah virus (NiV) for EU/EEA residents travelling to or residing in India is currently very low, given the low number of infections in areas where cases have been identified to date.",
+   "assessment": "The likelihood of exposure to and infection with NiV for people from the EU/EEA travelling to or residing in India is currently very low, given the low number of infections in the affected areas where cases have been identified to date.\nThe most likely route for the virus to be introduced into the EU/EEA would be via infected travellers. While importation of the virus cannot be excluded, its likelihood is currently very low. Although the virus can also be transmitted through direct contact with infected wild or domesticated animals, the natural hosts are not present in Europe; therefore, the likelihood of the virus spreading in the current context within the EU/EEA after importation is considered to be very low.\nAlthough the disease can be severe and has a high case fatality, a low number of people are expected to be affected by the virus. Therefore, the public health impact of NiV infection is assessed as low.\nAs a general precaution, people from the EU/EEA who are visiting or living in the affected areas should not handle domestic or wild animals and should avoid contact with their excreta. As the virus may be present on food items contaminated by bats, washing, peeling, and cooking fruit and vegetables before consumption is generally recommended. Raw date palm sap (juice) or palm wine should not be consumed.\nPeople travelling from affected areas to the EU/EEA, who were potentially exposed to NiV and develop compatible symptoms and signs (e.g. fever, headache, myalgia, fatigue and weakness, sore throat, cough, nausea and vomiting) should seek medical care and disclose travel history.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00042/2026-12-14",
+   "history": [
+    {
+     "date": "2026-12-14",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00042/2026-12-14"
+    },
+    {
+     "date": "2026-12-10",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00042/2026-12-10"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2026-fwd-00096",
+   "disease": "typhoid",
+   "title": "Typhoid fever among travellers returning from West Africa - multicounty - 2026",
+   "kind": "outbreak",
+   "active": true,
+   "updated": "2026-12-14",
+   "countries": [
+    "BE",
+    "SN",
+    "GN",
+    "FR"
+   ],
+   "countryBasis": "mentioned",
+   "facts": "On 11 September 2026, Belgium reported to ECDC a cluster of 13 Salmonella Typhi infections associated with travel to Senegal and Guinea. Six other countries subsequently reported additional isolates within the same genotype 2.3.1.\nAmong cases with a reported travel history, Senegal was the most frequently reported destination.\nA cumulative number of 311 Salmonella Typhi cases have been reported through the EpiPulse event. Of these, 142 (46 %) were from 2026 and 169 were from 2022–2025.Most cases were reported from France.\nSalmonella Typhi causes typhoid fever and is usually acquired through contaminated food or water. Typical symptoms include prolonged fever, headache and fatigue, often with abdominal pain and constipation or diarrhoea. Severe cases can lead to intestinal bleeding or perforation, and the disease can be fatal without prompt, effective antibiotic treatment.\nMost isolates harbour genetic determinants associated with resistance to ampicillin, streptomycin, cotrimoxazole, tetracycline, nalidixic acid and ciprofloxacin. Antimicrobial resistance can limit treatment options and delay effective treatment.\nThe overall risk to the general population in the EU/EEA is assessed as low, given the very low probability of locally acquired infection within EU/EEA and the low expected population impact. Further cases are expected among travellers returning from West Africa, particularly Senegal, where the evidence points to ongoing circulation of the multidrug-resistant Salmonella Typhi.",
+   "assessment": "Further cases are expected among travellers returning from West Africa, particularly Senegal, where repeated travel-associated cases point to ongoing circulation of the multidrug-resistant S. Typhi strain. Pre-travel vaccination reduces the risk of typhoid fever but does not eliminate it. For those who become ill, antimicrobial resistance can limit treatment options and delay effective treatment.\nThe probability of acquiring this strain within the EU/EEA is assessed as very low for the general population. Local transmission following a travel-associated introduction remains possible. For instance, an infected food handler could be the source of a localised foodborne outbreak. If the food handler is an asymptomatic carrier, continued shedding of S. Typhi can go unnoticed, and the outbreak could continue until the source is identified and controlled.\nEven if a local outbreak occurs, relatively few severe cases are expected. The impact on the general population in the EU/EEA is therefore assessed as low. However, for affected individuals, typhoid fever can result in severe illness requiring hospitalisation, and antimicrobial resistance can further complicate clinical management by limiting treatment options.\nGiven the very low probability of locally acquired infection and the low expected population impact, the overall risk to the general population in the EU/EEA is assessed as low.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-fwd-00096/2026-12-14",
+   "history": [
+    {
+     "date": "2026-12-14",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-fwd-00096/2026-12-14"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2017-eip-00005",
+   "disease": "dengue",
+   "title": "Dengue – Multi-country (World) – Monitoring global outbreaks",
+   "kind": "monitoring",
+   "active": true,
+   "updated": "2026-12-11",
+   "countries": [
+    "IT",
+    "FR",
+    "MQ",
+    "GP",
+    "RE",
+    "GF"
+   ],
+   "countryBasis": "mentioned",
+   "facts": "Since the beginning of 2026, and as of beginning of December 2026, over 3 million cases of dengue and over 2 000 dengue-related deaths were reported globally, according to information from publicly available sources. This is a decrease compared to the same period in 2025.\nIn 2026, cases have been reported in the EU/EEA by Italy and France. Cases have also been reported by Martinique, Guadeloupe, Reunion, and French Guiana (French outermost regions).",
+   "assessment": "Since the beginning of 2026, and as of November 2026, in the EU/EEA (excluding outermost regions), France and Italy have reported locally acquired cases of dengue.\nThe likelihood of onward transmission of dengue virus in mainland Europe is linked to importation of the virus by viraemic travellers into receptive areas with established and active competent mosquito vectors (e.g. Aedes albopictus and Aedes aegypti). The Aedes albopictus mosquito is established in a large part of Europe. In Europe and neighbouring areas, the Aedes aegypti mosquito is established in Cyprus, on the eastern shores of the Black Sea, and in the outermost region of Madeira.\nFor the risk related to dengue in mainland EU/EEA, please see ECDC's dengue risk assessment for mainland EU/EEA.\nAdditional information on locally acquired dengue cases in 2026 in the EU/EEA is available in ECDC's seasonal surveillance reports for dengue, and in ECDC's factsheets on dengue.\nMosquito-bite prevention is strongly recommended for travellers to countries and areas with reported cases of dengue. Travellers to areas with active outbreaks or elevated risk should follow travel health advice. Pregnant travellers, older adults and people with chronic conditions may be at higher risk of complications associated with dengue.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2017-eip-00005/2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2017-eip-00005/2026-12-11"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2026-evd-00025",
+   "disease": "west-nile",
+   "title": "Seasonal surveillance of West Nile Virus infections – 2026",
+   "kind": "monitoring",
+   "active": true,
+   "updated": "2026-12-11",
+   "countries": [
+    "IT",
+    "GR",
+    "FR",
+    "BE",
+    "NL"
+   ],
+   "countryBasis": "mentioned",
+   "facts": "In 2026, Europe experienced the most widespread geographical distribution of WNV to date, with numbers of human WNV infections and animal outbreaks exceeding levels reported in previous years.\nThere is no indication of increased disease severity in humans in Europe compared with previous years.\nItaly was the most affected country, reporting the highest numbers of human WNV infections and avian outbreaks.\nGreece and France reported their highest numbers of human WNV infections ever, with France also reporting a record number of equid outbreaks.\nWNV activity expanded, with human WNV infections and animal outbreaks detected across multiple regions in Belgium and the Netherlands, with Belgium reporting its first-ever human WNV infections.\nFollowing the seasonal peak from August to early September, WNV activity declined across Europe. Given current environmental conditions, further local transmission resulting in human infections or animal outbreaks is unlikely in the coming months.\nThis report is the final monthly update for 2026.",
+   "assessment": "In 2026, WNV activity across Europe peaked in humans in August and in birds and equids from late August to early September, followed by a marked decline.\nEnvironmental conditions are no longer favourable for mosquito activity or for WNV replication in mosquitoes. As a result, further locally acquired human WNV infections and animal outbreaks are unlikely in the coming months.\nThis is the final monthly update for 2026. Regular monthly reporting will resume when the first human WNV infections of the 2027 mosquito activity season are detected, most likely in June or July. Isolated infections reported outside the usual mosquito transmission season will not trigger additional monthly updates.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00025/2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00025/2026-12-11"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2019-eip-00007",
+   "disease": "avian-flu",
+   "title": "Avian influenza A(H9N2) – Multi-country (World) – Monitoring human cases",
+   "kind": "monitoring",
+   "active": true,
+   "updated": "2026-12-08",
+   "countries": [
+    "CN"
+   ],
+   "countryBasis": "mentioned",
+   "facts": "On 4 December 2026, the World Health Organization (WHO) Western Pacific Region reported one new laboratory-confirmed human case of avian influenza A(H9N2) virus infection in Guangdong Province in China.\nA child developed symptoms on 15 November, did not receive antiviral treatment and has since recovered.\nNo direct contact with live poultry was reported, but the child was routinely exposed to environments where domestic poultry were kept.\nNo additional cases have been identified among close contacts of the case.\nThe risk related to zoonotic avian influenza due to A(H9N2) virus for the general population in the EU/EEA is currently considered very low.",
+   "assessment": "Sporadic human infections with avian influenza A(H9N2) have been observed outside the EU/EEA. One case has also been reported in the EU/EEA, with exposure history during travel outside of Europe. The most likely source of human infection with avian influenza viruses is direct contact with infected birds or contaminated environments. In most cases, influenza A(H9N2) leads to mild clinical illness. To date, no clusters of human A(H9N2) infection have been reported. There is no evidence that the virus has acquired the ability for sustained transmission among humans. The risk related to zoonotic avian influenza (due to A(H9N2) viruses) for the general population in the EU/EEA is currently considered very low.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2019-eip-00007/2026-12-08",
+   "history": [
+    {
+     "date": "2026-12-08",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2019-eip-00007/2026-12-08"
+    },
+    {
+     "date": "2026-12-03",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2019-eip-00007/2026-12-03"
+    },
+    {
+     "date": "2026-12-01",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2019-eip-00007/2026-12-01"
+    },
+    {
+     "date": "2026-11-24",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2019-eip-00007/2026-11-24"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2026-eip-00040",
+   "disease": "meningococcal",
+   "title": "Invasive meningococcal disease (IMD) – Uzbekistan – 2026",
+   "kind": "outbreak",
+   "active": true,
+   "updated": "2026-12-08",
+   "countries": [
+    "UZ"
+   ],
+   "countryBasis": "title",
+   "facts": "On 15 November 2026, media reported an increase of invasive meningococcal disease (IMD) cases in Uzbekistan, which confirmed official reports from earlier in the year. The country registered 354 cases from Tashkent, including 24 deaths, between January and September 2026.\nIMD cases in Uzbekistan are sporadically reported throughout the year. Between 2020 and 2025, a total of 75 IMD cases were reported in the country, with the highest number of cases (51) reported in 2024.",
+   "assessment": "ECDC assesses the risk of IMD to the general public in the EU/EEA linked to this event as very low due to the very small probability of exposure and potential related infection.\nFor EU/EEA travellers visiting Tashkent, Uzbekistan or EU/EEA citizens living in Tashkent, the risk cannot be assessed given the lack of information on the circulating serogroups causing the outbreak, which may not be covered by the vaccine received in the country of origin.",
+   "figures": {
+    "cases": 354,
+    "deaths": 24,
+    "quote": "The country registered 354 cases from Tashkent, including 24 deaths, between January and September 2026.\nIMD cases in Uzbekistan are sporadically reported throughout the year.",
+    "country": null
+   },
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00040/2026-12-08",
+   "history": [
+    {
+     "date": "2026-12-08",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00040/2026-12-08"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2026-fwd-00119",
+   "disease": "botulism",
+   "title": "Suspected iatrogenic botulism cases following botulinum toxin injections - Greece - 2026",
+   "kind": "outbreak",
+   "active": true,
+   "updated": "2026-12-07",
+   "countries": [
+    "GR"
+   ],
+   "countryBasis": "title",
+   "facts": "Three probable cases of iatrogenic botulism were reported in November 2026 in Greece, associated with administration of botulinum toxin type A.\nEpidemiological investigations are ongoing.\nThe current risk to the general population in the EU/EEA is assessed as low, particularly as it is not connected to a foodborne exposure.",
+   "assessment": "At present, it remains unclear whether the suspected cases of iatrogenic botulism represent a procedural issue or a therapeutic problem related to the botulinum neuro toxin (BoNT) product itself. While it is considered rare, individuals receiving BoNT injections for cosmetic purposes may develop botulism if they are injected with an excessive dose of BoNT.\nThe current risk to the general population in the EU/EEA is assessed as low, particularly as it is not connected to a foodborne exposure. The risk can be higher for people undergoing cosmetic or therapeutic procedures.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-fwd-00119/2026-12-07",
+   "history": [
+    {
+     "date": "2026-12-07",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-fwd-00119/2026-12-07"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2026-fwd-00122",
+   "disease": "cholera",
+   "title": "Cholera - Dominican Republic - 2026",
+   "kind": "outbreak",
+   "active": true,
+   "updated": "2026-12-07",
+   "countries": [
+    "DO"
+   ],
+   "countryBasis": "title",
+   "facts": "On 3 December 2026 and as of week 46, 2026, the Dominican Republic reported one confirmed case of cholera in La Altagracia Province. In addition, 23 suspected cases of cholera have been reported in 2026.\nThis is the first confirmed case of cholera in the country since 2023.\nNone of the patient's close contacts had symptoms and no secondary cases or increases in consultations for diarrheal diseases have been identified.",
+   "assessment": "Given the limited scale of the event and the information currently available, and provided that travellers follow standard food, water and hand hygiene precautions, the risk to EU/EEA travellers is considered low. Such precautions include drinking bottled or chlorinated water, washing fruit and vegetables before consumption, washing hands regularly with soap, eating thoroughly cooked food, and avoiding raw seafood.\nVaccination should be considered for travellers at higher risk of infection, such as emergency and relief workers who may be directly exposed. Vaccination is generally not recommended for other travellers. Travellers to cholera-endemic areas should seek advice from travel health clinics to assess their personal risk, and apply precautionary sanitary and hygiene measures to prevent infection, as mentioned above.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-fwd-00122/2026-12-07",
+   "history": [
+    {
+     "date": "2026-12-07",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-fwd-00122/2026-12-07"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2026-evd-00016",
+   "disease": "chikungunya",
+   "title": "Seasonal surveillance of chikungunya virus disease in the EU/EEA – 2026",
+   "kind": "monitoring",
+   "active": true,
+   "updated": "2026-12-04",
+   "countries": [
+    "FR",
+    "IT"
+   ],
+   "countryBasis": "mentioned",
+   "facts": "Since the beginning of 2026 and as at 2 December 2026, two countries in Europe have reported locally acquired cases of chikungunya virus disease: France (218 cases) and Italy (1 case).\nSince last week’s update, no new locally acquired chikungunya virus disease cases have been reported.",
+   "assessment": "The current chikungunya virus disease risk assessment for mainland EU/EEA is available on ECDC’s dedicated chikungunya virus disease webpage.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04"
+    },
+    {
+     "date": "2026-11-30",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-11-30"
+    },
+    {
+     "date": "2026-11-20",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-11-20"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2026-evd-00017",
+   "disease": "dengue",
+   "title": "Seasonal surveillance of dengue in the EU/EEA – 2026",
+   "kind": "monitoring",
+   "active": true,
+   "updated": "2026-12-04",
+   "countries": [
+    "IT",
+    "FR"
+   ],
+   "countryBasis": "mentioned",
+   "facts": "Since the beginning of 2026 and as at 2 December 2026, two countries in Europe have reported locally acquired cases of dengue: Italy (76 cases) and France (8 cases).\nSince last week’s update, no new locally acquired dengue cases have been reported.",
+   "assessment": "The current dengue risk assessment for mainland EU/EEA is available on ECDC’s dedicated dengue webpage.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00017/2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00017/2026-12-04"
+    },
+    {
+     "date": "2026-11-30",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00017/2026-11-30"
+    },
+    {
+     "date": "2026-11-20",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00017/2026-11-20"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2026-evd-00019",
+   "disease": "west-nile",
+   "title": "Seasonal surveillance of West Nile Virus infections – 2026",
+   "kind": "monitoring",
+   "active": true,
+   "updated": "2026-12-04",
+   "countries": [],
+   "countryBasis": "mentioned",
+   "facts": "Since the beginning of the 2026 transmission season, and as at 2 December, 236 areas affected by West Nile virus (WNV) have been identified in 20 countries across Europe.\nThese 20 countries have reported 2 070 locally acquired human cases of WNV infection.\nThis week, no area is reported as affected for the first time this season.",
+   "assessment": "No WNV infection cases have been reported with a date of onset in the past month. The latest reported date of symptom onset was on 1 November 2026. As environmental conditions are no longer favourable for vector activity and virus replication in vectors, reports of locally acquired WNV infections indicating ongoing transmission are unlikely in the remainder of 2026.\nPlease note that this is the last seasonal weekly WNV infections report published for 2026. Weekly updates will resume at the beginning of the 2027 season. ECDC will continue to monitor the situation through indicator- and event-based surveillance.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00019/2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00019/2026-12-04"
+    },
+    {
+     "date": "2026-11-30",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00019/2026-11-30"
+    },
+    {
+     "date": "2026-11-20",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00019/2026-11-20"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2024-irv-00003",
+   "disease": "avian-flu",
+   "title": "Avian influenza A(H5N1) human cases – United States – 2024-2026",
+   "kind": "outbreak",
+   "active": true,
+   "updated": "2026-12-02",
+   "countries": [
+    "US"
+   ],
+   "countryBasis": "title",
+   "facts": "Epidemiologically relevant information has been provided by US CDC on a previously reported second individual with an avian influenza A(H5N1) virus infection in Oregon State, US.\nThe individual is an adult worker in a diary cattle farm with known A(H5) infection in cattle.\nThe person developed conjunctivitis in week 46, reported the illness to the local health department where samples were taken for testing.\nGenetic sequencing of the strain from the second case in Oregon is of clade 2.3.4.4b genotype B3.13 and has an identical HA segment and contains the same markers from the first case in Oregon.\nIn October and November 2026, United States (US) authorities have reported five human cases with avian influenza A(H5N1) infection in the states of Washington (n = 3) and Oregon (n = 2), including one death in an individual with underlying health conditions.\nAll five cases were commercial dairy cattle farm workers where influenza A(H5N1) was confirmed in the cattle.\nFour patients had eye irritations, three of them were treated with oseltamivir (treatment information was not provided for the recent case), and were not hospitalised. One patient with underlying health conditions was hospitalised and died on 1 November 2026.\nNo new cases have been detected among close contacts of the cases.\nSince 1 April 2024, and as of 27 November 2026, 76 human cases with avian influenza A(H5) (including the recent case) have been reported from 13 states in the US. Of these, 46 were individuals exposed to dairy cattle known or presumed or confirmed to be infected with A(H5N1), and 24 were workers exposed to outbreaks of HPAI A(H5) at poultry farms. Three people had no known animal exposure and three had exposure to other animals, such as backyard poultry flocks, wild birds, or other mammals.\nAccording to US CDC, the current public health risk from A(H5) viruses is considered low, while for individuals in contact with potentially infected animals, contaminated surfaces or fluids, the risk is considered moderate to high.",
+   "assessment": "To date, there have been no confirmed human cases of influenza A(H5N1) infection in the EU/EEA. ECDC has assessed the risk from the circulating HPAI A(H5N1) clade 2.3.4.4b viruses as low for the general population in the EU/EEA and low-to-moderate for those whose activities expose them to infected animals or contaminated environments (e.g. occupational exposure to infected animals).",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-12-02",
+   "history": [
+    {
+     "date": "2026-12-02",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-12-02"
+    },
+    {
+     "date": "2026-12-01",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-12-01"
+    },
+    {
+     "date": "2026-11-24",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-11-24"
+    },
+    {
+     "date": "2026-11-23",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-11-23"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2026-sti-00021",
+   "disease": "mpox",
+   "title": "Mpox caused by monkeypox virus clade Ia – Germany – 2026",
+   "kind": "outbreak",
+   "active": true,
+   "updated": "2026-12-01",
+   "countries": [
+    "DE"
+   ],
+   "countryBasis": "title",
+   "facts": "Between 28 October and 5 November 2026, Germany reported five mpox cases caused by monkeypox virus (MPXV) clade Ia.\nThe epidemiologically linked cases included one woman and four men.\nMPXV clade Ia has been rarely reported outside endemic African countries. This is the second reported clade Ia event in the EU/EEA, following a travel-associated case reported in Ireland in 2025.",
+   "assessment": "To date, there is no evidence of sustained transmission of MPXV clade Ia in the EU/EEA. Although further cases linked to this event cannot be excluded, the prompt identification of cases including clade typing, contact tracing, monitoring of contacts and targeted vaccination activities implemented by German public health authorities are expected to reduce the likelihood of further spread.\nClear risk communication and engagement with affected communities are important to build trust, facilitate information sharing and reduce underreporting.\nClade-specific vaccine effectiveness evidence is currently lacking, but the third-generation smallpox vaccine (MVA-BN vaccine – Imvanex) is expected to have similar vaccine effectiveness against MPXV clade I, and can be used for both pre-exposure and post-exposure vaccination according to existing national recommendations.\nThe probability of infection for the general population in the EU/EEA is considered very low at this stage. The impact is also assessed as very low, resulting in an overall risk assessed as very low.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-sti-00021/2026-12-01",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-sti-00021/2026-12-01"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2012-eip-00049",
+   "disease": "mers",
+   "title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Multi-country",
+   "kind": "monitoring",
+   "active": true,
+   "updated": "2026-11-30",
+   "countries": [
+    "SA",
+    "QA"
+   ],
+   "countryBasis": "mentioned",
+   "facts": "Since the update of 13 November 2026, and as of 30 November 2026, no new MERS cases have been reported by the World Health Organization (WHO) or by national health authorities.\nSince the beginning of 2026, and as of 30 November 2026, 10 MERS cases, including one fatality, have been reported in Saudi Arabia (8) and Qatar (2).\nThe probability of sustained human-to-human transmission among the general population in Europe remains very low, and the impact of the disease in this population is also considered to be low. The current MERS-CoV situation remains unchanged and poses a low risk to the EU/EEA.",
+   "assessment": "Human MERS cases continue to be reported in the Arabian Peninsula. However, the number of new cases detected and reported through surveillance has dropped to the lowest level since 2014. The probability of sustained human-to-human transmission among the general population in Europe remains very low, and the impact of the disease in this population is considered low. The current MERS-CoV situation remains unchanged and poses a low risk to the EU/EEA, as stated in the Rapid Risk Assessment published by ECDC on 29 August 2018.\nIn October 2019, ECDC published a technical report, 'Health emergency preparedness for imported cases of high-consequence infectious diseases' that is still useful for EU/EEA countries that would like to assess their level of preparedness for a disease such as MERS. ECDC also published 'Risk assessment guidelines for infectious diseases transmitted on aircraft (RAGIDA) – Middle East respiratory syndrome coronavirus (MERS-CoV)' on 22 January 2020.",
+   "figures": {
+    "cases": 10,
+    "deaths": 1,
+    "quote": "Since the beginning of 2026, and as of 30 November 2026, 10 MERS cases, including one fatality, have been reported in Saudi Arabia (8) and Qatar (2).",
+    "country": null
+   },
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2012-eip-00049/2026-11-30",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2012-eip-00049/2026-11-30"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2025-eip-00043",
+   "disease": "chikungunya",
+   "title": "Chikungunya virus disease – Multi-country (World) – Monitoring global outbreaks",
+   "kind": "monitoring",
+   "active": true,
+   "updated": "2026-11-26",
+   "countries": [],
+   "countryBasis": "mentioned",
+   "facts": "Since the previous update and as of 31 October, 10 525 chikungunya virus disease (CHIKVD) cases and three associated deaths have been detected in 12 countries outside of the EU/EEA.\nSince the start of 2026, and as of 31 October, 281 748 chikungunya virus disease (CHIKVD) cases and 116 associated deaths have been detected in 26 countries (not including the EU/EEA).\nCases reported in October (10 525 cases) decreased compared with September, when 20 457 cases were reported. The number of deaths reported in October (three deaths) also decreased compared with the previous month, when 26 deaths were reported.",
+   "assessment": "Since the beginning of 2026 and as of September 2026, France and Italy were the only European countries to report locally acquired chikungunya virus disease transmission.\nThe likelihood of onward transmission of chikungunya virus in mainland Europe is linked to importation of the virus by viraemic travellers into receptive areas with established and active competent mosquito vectors (e.g. Aedes albopictus and Aedes aegypti). Aedes albopictus mosquito is established in a large part of Europe. In Europe and neighbouring areas, the Aedes aegypti mosquito is established in Cyprus, on the eastern shores of the Black Sea, and in the outermost region of Madeira.\nFor the risk related to CHIKVD in mainland EU/EEA, please see the dedicated webpage: Chikungunya virus disease risk assessment for mainland EU/EEA.\nMore information on autochthonous transmission of chikungunya virus in 2026 in the EU/EEA is available on ECDC's website, and in ECDC's factsheets on CHIKVD.\nPreventive measures against mosquito bites are strongly recommended for travellers to countries with reported cases of dengue and chikungunya. Where possible, travellers to areas with active outbreaks or elevated risk should receive appropriate advice on travel health. Pregnant travellers, older adults and people with chronic conditions may be at higher risk of complications associated with these diseases.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2025-eip-00043/2026-11-26",
+   "history": [
+    {
+     "date": "2026-11-26",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2025-eip-00043/2026-11-26"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2023-fwd-00090",
+   "disease": "salmonella",
+   "title": "Multi-country outbreak of Salmonella Strathcona - EU/EEA - 2023-2026",
+   "kind": "outbreak",
+   "active": true,
+   "updated": "2026-11-25",
+   "countries": [
+    "IT",
+    "CA",
+    "RS",
+    "GB",
+    "US",
+    "AT",
+    "BE",
+    "CZ",
+    "DK",
+    "FI",
+    "FR",
+    "DE",
+    "IE",
+    "LU",
+    "NL",
+    "NO",
+    "ES",
+    "SE"
+   ],
+   "countryBasis": "mentioned",
+   "facts": "The prolonged cross-border outbreak of Salmonella (S.) Strathcona ST2559 previously assessed (ECDC-EFSA, 2024 and 2025) remains ongoing in the European Union/European Economic Area (EU/EEA). Genetically close isolates have been detected on a recurring basis since 2011, giving cause for concern in public health. Based on the outbreak assessment published in 2025, epidemiological, microbiological, and traceability investigations have identified small tomatoes from Sicily, Italy as the vehicle of infection.\nBetween 2023 and 2025, approximately 900 confirmed cases of S. Strathcona ST2559 were reported in EU/EEA countries, with additional confirmed cases reported in Canada, Serbia, the United Kingdom and the United States.\nIn 2026, 270 confirmed cases of S. Strathcona have been reported to ECDC from 14 EU/EEA countries (Austria, Belgium, Czech Republic, Denmark, Finland, France, Germany, Ireland, Italy, Luxembourg, the Netherlands, Norway, Spain and Sweden), with additional confirmed cases reported in Canada and the United States. In 2026, the number of reported cases peaked in August, followed by a decline during the autumn.\nRecent investigations have identified a multiserovar dimension to this event. In addition to S. Strathcona, 90 confirmed cases of monophasic S. Typhimurium ST34 and 64 confirmed cases of S. Goldcoast have been reported in 10 EU/EEA countries, with additional cases reported from the United States. Infections with these serovars have also been associated with consumption of small tomatoes and/or travel to Italy.\nThe risk for new infections remains as long as seasonal deliveries of contaminated produce continue, and the source of infection has not been controlled.",
+   "assessment": "The continuous detection of new cases shows ongoing circulation of the outbreak strains, indicating a continued exposure to contaminated food. Therefore, the risk for new infections remains as long as the seasonal distribution of contaminated products continues and the contamination source(s) is not controlled.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2023-fwd-00090/2026-11-25",
+   "history": [
+    {
+     "date": "2026-11-25",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2023-fwd-00090/2026-11-25"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2005-eip-00099",
+   "disease": "avian-flu",
+   "title": "Influenza A(H5N1) – Multi-country (World) – Monitoring human cases",
+   "kind": "monitoring",
+   "active": true,
+   "updated": "2026-11-24",
+   "countries": [
+    "CN",
+    "VN"
+   ],
+   "countryBasis": "mentioned",
+   "facts": "On 20 November 2026, WHO reported a human infection with avian influenza A(H5N1) detected in Guangxi Zhuang Autonomous Region, China, in an adult male resident of Quang Ninh Province, Viet Nam, who regularly travelled between the two countries for commercial activities.\nThe case developed respiratory symptoms on 1 November and tested positive for A(H5N1) following health screening at Dongxing Port, China, on 2 November. Subsequent specimens collected in Viet Nam tested negative, and by 4 November the patient was clinically stable without fever, cough or breathing difficulties.\nNo known exposure to poultry, other potentially infected animals or contaminated environments was identified.\nNo new cases have been reported among close contacts of the case, including two household contacts who remained asymptomatic and tested negative for influenza A, including subtype H5.\nNo evidence of human-to-human transmission has been detected to date.\nThe overall risk related to zoonotic avian influenza due to A(H5N1) virus for the general population in the EU/EEA is considered low.",
+   "assessment": "Sporadic human cases of different avian influenza A(H5) subtypes have previously been reported around the world. Current virological evidence suggests that circulating A(H5N1) viruses retain genetic characteristics consistent with avian-adapted influenza viruses. Despite the widespread transmission of avian influenza viruses in animals, transmission to humans remains infrequent and no sustained transmission between humans has been observed.\nBased on the currently available information, the overall risk related to zoonotic avian influenza due to A(H5N1) virus for the general population in the EU/EEA is considered low.\nDirect contact with birds and other infected animals, their secretions or a contaminated environment is the most likely source of infection. Application of personal protective measures in people exposed to infected animals or their environment can reduce the associated risk. The recent severe cases in Asia and the Americas in children and people exposed to infected, sick or dead backyard poultry underline the risk of unprotected contact with infected birds in backyard farm settings. This underlines the importance of using appropriate personal protective equipment.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2005-eip-00099/2026-11-24",
+   "history": [
+    {
+     "date": "2026-11-24",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2005-eip-00099/2026-11-24"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2006-eip-00031",
+   "disease": "cholera",
+   "title": "Cholera – Multi-country (World) – Monitoring global outbreaks",
+   "kind": "monitoring",
+   "active": true,
+   "updated": "2026-11-24",
+   "countries": [
+    "CD",
+    "NG",
+    "TD",
+    "ZM",
+    "SO"
+   ],
+   "countryBasis": "mentioned",
+   "facts": "Since 1 January 2026, and as of 24 November 2026, 319 272 cholera cases, including 2 953 deaths, have been reported worldwide.\nSince 24 October 2026, and as of 24 November 2026, 10 973 new cholera cases, including 468 new deaths, have been reported worldwide.\nThe five countries reporting the highest number of new cases are Democratic Republic of the Congo (7 396), Nigeria (1 822), Chad (870), Zambia (644), and Somalia (75).\nThe countries reporting new deaths are Democratic Republic of the Congo (380), Chad (46), Nigeria (35), and Zambia (7).\nCholera cases have continued to be reported in Africa, Asia, the Middle East, and the Americas. The risk of cholera infection for travellers visiting these countries remains low, even though sporadic importation of cases to the EU/EEA is possible.",
+   "assessment": "Cholera cases have continued to be reported in Africa and Asia, the Middle East, and the Americas.\nIn this context, although the likelihood of cholera infection for travellers visiting these countries remains low, sporadic importation of cases to the EU/EEA is possible.\nIn the EU/EEA, cholera is rare and primarily associated with travel to endemic countries. Since 2025, only events of locally acquired cholera cases are reported at the EU/EEA level; however, imported and locally acquired cholera cases are reported to the World Health Organization (WHO) on an annual basis. In 2024, 16 imported cases were reported by eight EU/EEA countries, while 12 were reported in 2023, 29 in 2022, two in 2021, and none in 2020. In 2019, 25 cases were reported in EU/EEA countries (including the United Kingdom). All cases had a travel history to cholera-affected areas.\nVaccination should be considered for travellers at higher risk of infection, such as emergency and relief workers who may be directly exposed. Vaccination is generally not recommended for other travellers. Travellers to cholera-endemic areas should seek advice from travel health clinics to assess their personal risk, and apply precautionary sanitary and hygiene measures to prevent infection. Such measures can include drinking bottled water or water treated with chlorine, carefully washing fruit and vegetables with bottled or chlorinated water before consumption, regularly washing hands with soap, eating thoroughly cooked food, and avoiding the consumption of raw seafood products.",
+   "figures": {
+    "cases": 319272,
+    "deaths": 2953,
+    "quote": "Since 1 January 2026, and as of 24 November 2026, 319 272 cholera cases, including 2 953 deaths, have been reported worldwide.",
+    "country": null
+   },
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2006-eip-00031/2026-11-24",
+   "history": [
+    {
+     "date": "2026-11-24",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2006-eip-00031/2026-11-24"
+    }
+   ]
+  }
+ ],
+ "travel": [
+  {
+   "id": "cdc-nipah-india",
+   "level": 1,
+   "disease": "nipah",
+   "title": "Nipah Virus in India",
+   "text": "There is an outbreak of Nipah virus infection in Telangana State, India.",
+   "updated": "2026-12-16",
+   "countries": [
+    "IN"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level1/nipah-india"
+  },
+  {
+   "id": "cdc-dengue-global",
+   "level": 1,
+   "disease": "dengue",
+   "title": "Global Dengue",
+   "text": "Dengue is a year-round risk in many parts of the world, with outbreaks commonly occurring every 2–5 years. Travelers to risk areas should prevent mosquito bites.",
+   "updated": "2026-12-16",
+   "countries": [
+    "CO",
+    "VN",
+    "MV",
+    "BO",
+    "KH",
+    "KE",
+    "MY",
+    "LK",
+    "BD",
+    "CR",
+    "MH",
+    "VU",
+    "CU",
+    "EC",
+    "PA",
+    "TD",
+    "PE",
+    "BF",
+    "SV"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
+  },
+  {
+   "id": "cdc-rmsf-mexico",
+   "level": 1,
+   "disease": "rmsf",
+   "title": "Rocky Mountain Spotted Fever in Mexico",
+   "text": "High rates of illness and death due to Rocky Mountain spotted fever (RMSF) have been reported in the northern region of Mexico along the U.S. border, particularly in Chihuahua, Baja California, Sonora, Coahuila, and Nuevo León states.",
+   "updated": "2026-12-10",
+   "countries": [
+    "MX"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level1/rmsf-mexico"
+  },
+  {
+   "id": "cdc-chikungunya-cuba",
+   "level": 2,
+   "disease": "chikungunya",
+   "title": "Chikungunya in Cuba",
+   "text": "There has been a sharp increase in cases of chikungunya reported in travelers returning from Cuba. Mosquitoes spread the virus that causes chikungunya.",
+   "updated": "2026-12-10",
+   "countries": [
+    "CU"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-cuba"
+  },
+  {
+   "id": "cdc-global-polio",
+   "level": 2,
+   "disease": "polio",
+   "title": "Global Polio",
+   "text": "Some international destinations have circulating poliovirus. Before any international travel, make sure you are up to date on your polio vaccines.",
+   "updated": "2026-12-09",
+   "countries": [
+    "AF",
+    "DZ",
+    "BJ",
+    "TD",
+    "CD",
+    "NE",
+    "NG",
+    "PK",
+    "SO",
+    "YE",
+    "SD",
+    "AO",
+    "ET",
+    "SS",
+    "DE",
+    "GB",
+    "PG",
+    "CF",
+    "TZ",
+    "LA",
+    "NA",
+    "ML",
+    "MW",
+    "ZM",
+    "TG",
+    "AU",
+    "KE",
+    "LY",
+    "MG"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
+  },
+  {
+   "id": "cdc-diphtheria-sub-saharan-africa",
+   "level": 1,
+   "disease": "diphtheria",
+   "title": "Diphtheria in Africa",
+   "text": "There are outbreaks of diphtheria in several countries in Africa. Vaccination against diphtheria is essential to protect against the disease.",
+   "updated": "2026-12-08",
+   "countries": [
+    "TD",
+    "GN",
+    "NE",
+    "NG",
+    "ML",
+    "MR",
+    "SO",
+    "SN",
+    "MA"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
+  },
+  {
+   "id": "cdc-yellow-fever-venezuela",
+   "level": 2,
+   "disease": "yellow-fever",
+   "title": "Yellow Fever in Venezuela",
+   "text": "The Venezuelan Ministry of Health has reported cases of yellow fever in La Guaira, where vaccine was previously not recommended. Travelers to La Guaira are now recommended to get vaccinated against yellow fever.",
+   "updated": "2026-12-02",
+   "countries": [
+    "VE"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-venezuela"
+  },
+  {
+   "id": "cdc-chikungunya-honduras",
+   "level": 2,
+   "disease": "chikungunya",
+   "title": "Chikungunya in Honduras",
+   "text": "There is an outbreak of chikungunya in El Paraíso, Honduras. You can protect yourself by preventing mosquito bites.",
+   "updated": "2026-11-25",
+   "countries": [
+    "HN"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-honduras"
+  },
+  {
+   "id": "cdc-yellow-fever-south-sudan",
+   "level": 2,
+   "disease": "yellow-fever",
+   "title": "Yellow Fever in the Republic of South Sudan",
+   "text": "There is an outbreak of yellow fever in Yei and Morobo Counties of South Sudan.",
+   "updated": "2026-11-25",
+   "countries": [
+    "SS"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-south-sudan"
+  },
+  {
+   "id": "cdc-mdr-typhoid-senegal",
+   "level": 1,
+   "disease": "typhoid",
+   "title": "Multidrug-Resistant Typhoid Fever in Senegal",
+   "text": "Cases of multidrug-resistant (MDR) typhoid fever are being reported among returning travelers from Senegal.",
+   "updated": "2026-11-18",
+   "countries": [
+    "SN"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level1/mdr-typhoid-senegal"
+  },
+  {
+   "id": "cdc-malaria-panama",
+   "level": 2,
+   "disease": "malaria",
+   "title": "Malaria in Panama",
+   "text": "Increased cases of malaria have been reported in areas of Panama that were previously considered no-risk.",
+   "updated": "2026-11-17",
+   "countries": [
+    "PA"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level2/malaria-panama"
+  },
+  {
+   "id": "cdc-yellow-fever-ghana",
+   "level": 2,
+   "disease": "yellow-fever",
+   "title": "Yellow Fever in Burkina Faso, Côte d’Ivoire, and Ghana",
+   "text": "There are outbreaks of yellow fever in the Nando Region of Burkina Faso, Bounkani Region of Côte d’Ivoire, and the Upper West Region of Ghana. Travelers to these regions should take steps to prevent yellow fever by getting vaccinated at least 10 days before travel and taking steps to prevent mosquito bites.",
+   "updated": "2026-11-09",
+   "countries": [
+    "BF",
+    "CI",
+    "GH"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-ghana"
+  },
+  {
+   "id": "cdc-ebola-kenya",
+   "level": 1,
+   "disease": "ebola",
+   "title": "Ebola Bundibugyo Virus Disease in Kenya",
+   "text": "The Kenyan Ministry of Health has confirmed an imported case, as well as other linked cases, of Ebola disease caused by Bundibugyo virus in Nairobi, Kenya.",
+   "updated": "2026-10-19",
+   "countries": [
+    "KE"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level1/ebola-kenya"
+  },
+  {
+   "id": "cdc-yellow-fever-colombia",
+   "level": 2,
+   "disease": "yellow-fever",
+   "title": "Yellow Fever in Colombia",
+   "text": "An increased number of cases of yellow fever have been reported in Colombia.",
+   "updated": "2026-10-16",
+   "countries": [
+    "CO"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-colombia"
+  },
+  {
+   "id": "cdc-hepatitis-a-costa-rica",
+   "level": 1,
+   "disease": "hepatitis-a",
+   "title": "Hepatitis A in Costa Rica",
+   "text": "There is an outbreak of hepatitis A (HAV) in Costa Rica. Most cases have been reported in San José province.",
+   "updated": "2026-09-18",
+   "countries": [
+    "CR"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level1/hepatitis-a-costa-rica"
+  },
+  {
+   "id": "cdc-chikungunya-nicaragua",
+   "level": 2,
+   "disease": "chikungunya",
+   "title": "Chikungunya in Nicaragua",
+   "text": "There is an outbreak of chikungunya in Nicaragua. You can protect yourself by preventing mosquito bites.",
+   "updated": "2026-09-03",
+   "countries": [
+    "NI"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-nicaragua"
+  },
+  {
+   "id": "cdc-ebola-drc-uganda",
+   "level": 2,
+   "disease": "ebola",
+   "title": "Ebola Bundibugyo Virus Disease in the Democratic Republic of the Congo and Uganda",
+   "text": "CDC recommends practicing enhanced precautions for travel to Uganda or to provinces in the Democratic Republic of the Congo (DRC) not affected by the current Bundibugyo virus disease (BVD) outbreak.",
+   "updated": "2026-08-28",
+   "countries": [
+    "CD",
+    "UG"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level2/ebola-drc-uganda"
+  },
+  {
+   "id": "cdc-paratyphoid-fever-yemen",
+   "level": 1,
+   "disease": "typhoid",
+   "title": "Paratyphoid Fever in Yemen",
+   "text": "Cases of paratyphoid fever are being reported in returning travelers from Yemen. You can prevent paratyphoid fever by practicing safe eating and drinking habits.",
+   "updated": "2026-08-26",
+   "countries": [
+    "YE"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level1/paratyphoid-fever-yemen"
+  },
+  {
+   "id": "cdc-zika-indonesia",
+   "level": 2,
+   "disease": "zika",
+   "title": "Zika in Indonesia",
+   "text": "Cases of Zika are being reported in returning travelers from Bali, Indonesia. All travelers to Bali should take steps to prevent mosquito bites and sexual transmission of Zika virus during and after travel.",
+   "updated": "2026-08-07",
+   "countries": [
+    "ID"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level2/zika-indonesia"
+  },
+  {
+   "id": "cdc-ebola-drc-provinces",
+   "level": 4,
+   "disease": "ebola",
+   "title": "Ebola Bundibugyo Virus Disease in Ituri and Nord-Kivu Provinces of the Democratic Republic of the Congo",
+   "text": "CDC recommends avoiding all travel to Ituri and Nord-Kivu (North-Kivu) provinces in the Democratic Republic of the Congo (DRC) due to the current Bundibugyo virus disease (BVD) outbreak unless traveling for humanitarian aid or emergency response.",
+   "updated": "2026-08-04",
+   "countries": [
+    "CD"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level4/ebola-drc-provinces"
+  },
+  {
+   "id": "cdc-ebola-democratic-republic-of-the-congo",
+   "level": 3,
+   "disease": "ebola",
+   "title": "Ebola Bundibugyo Virus Disease in Haut-Uélé and Tshopo Provinces of the Democratic Republic of the Congo",
+   "text": "CDC recommends avoiding nonessential travel to Haut-Uélé and Tshopo provinces in the Democratic Republic of the Congo (DRC) due to the current Bundibugyo virus disease (BVD) outbreak.",
+   "updated": "2026-08-04",
+   "countries": [
+    "CD"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level3/ebola-democratic-republic-of-the-congo"
+  },
+  {
+   "id": "cdc-chikungunya-costa-rica",
+   "level": 2,
+   "disease": "chikungunya",
+   "title": "Chikungunya in Costa Rica",
+   "text": "There is an outbreak of chikungunya in northwest Costa Rica. You can protect yourself by preventing mosquito bites.",
+   "updated": "2026-07-30",
+   "countries": [
+    "CR"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-costa-rica"
+  },
+  {
+   "id": "cdc-diphtheria-haiti",
+   "level": 1,
+   "disease": "diphtheria",
+   "title": "Diphtheria in Haiti",
+   "text": "There is an outbreak of diphtheria in Haiti. Vaccination against diphtheria is essential to protect against the disease.",
+   "updated": "2026-06-25",
+   "countries": [
+    "HT"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-haiti"
+  },
+  {
+   "id": "cdc-hepatitis-a-canada",
+   "level": 1,
+   "disease": "hepatitis-a",
+   "title": "Hepatitis A in Canada",
+   "text": "Manitoba, Canada is currently experiencing a hepatitis A virus (HAV) outbreak. HAV is contagious and spreads through close person-to-person contact and by eating contaminated food or drink.",
+   "updated": "2026-06-04",
+   "countries": [
+    "CA"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level1/hepatitis-a-canada"
+  },
+  {
+   "id": "cdc-chikungunya-french-guiana",
+   "level": 2,
+   "disease": "chikungunya",
+   "title": "Chikungunya in French Guiana",
+   "text": "There is an outbreak of chikungunya in French Guiana. You can protect yourself by preventing mosquito bites.",
+   "updated": "2026-06-04",
+   "countries": [
+    "GF"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-french-guiana"
+  },
+  {
+   "id": "cdc-malaria-mayotte",
+   "level": 2,
+   "disease": "malaria",
+   "title": "Malaria in Mayotte",
+   "text": "Increased cases of malaria have been reported in Mayotte. Malaria is spread by the bite of infected mosquitoes.",
+   "updated": "2026-06-02",
+   "countries": [
+    "YT"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level2/malaria-mayotte"
+  },
+  {
+   "id": "cdc-meningococcal-drc",
+   "level": 2,
+   "disease": "meningococcal",
+   "title": "Meningococcal Disease in the Democratic Republic of the Congo",
+   "text": "There is an outbreak of meningococcal disease in the Mangembo Health Zone of Kongo Central Province. The best way to protect yourself is to get meningococcal vaccination.",
+   "updated": "2026-03-24",
+   "countries": [
+    "CD"
+   ],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level2/meningococcal-drc"
+  },
+  {
+   "id": "cdc-measles-globe",
+   "level": 1,
+   "disease": "measles",
+   "title": "Global Measles",
+   "text": "Measles cases are rising in many countries around the world. All international travelers should be fully vaccinated against measles with the measles-mumps-rubella (MMR) vaccine, according to CDC's measles vaccination recommendations for international travel.",
+   "updated": "2025-05-28",
+   "countries": [],
+   "url": "https://wwwnc.cdc.gov/travel/notices/level1/measles-globe"
+  }
+ ],
+ "news": [
+  {
+   "id": "ec83ce60fa06",
+   "source": "UKHSA",
+   "title": "Latest weekly winter virus surveillance data",
+   "date": "2026-12-24",
+   "disease": "respiratory",
+   "countries": [],
+   "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data"
+  },
+  {
+   "id": "95bae9459939",
+   "source": "CDC",
+   "title": "CDC Releases Plan to Regain U.S. Measles Elimination Status",
+   "date": "2026-12-22",
+   "disease": "measles",
+   "countries": [
+    "US"
+   ],
+   "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=767280"
+  },
+  {
+   "id": "e7cb3245213c",
+   "source": "WHO",
+   "title": "Middle East respiratory syndrome (MERS) - China",
+   "date": "2026-12-20",
+   "disease": "mers",
+   "countries": [
+    "CN"
+   ],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+  },
+  {
+   "id": "98af45b8bb49",
+   "source": "WHO",
+   "title": "Nipah virus infection-India",
+   "date": "2026-12-19",
+   "disease": "nipah",
+   "countries": [
+    "IN"
+   ],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634"
+  },
+  {
+   "id": "87547e810d23",
+   "source": "WHO",
+   "title": "Mpox clade Ia-Germany",
+   "date": "2026-12-18",
+   "disease": "mpox",
+   "countries": [
+    "DE"
+   ],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633"
+  },
+  {
+   "id": "dd8322ecce24",
+   "source": "WHO",
+   "title": "Yellow fever - WHO African Region",
+   "date": "2026-12-18",
+   "disease": "yellow-fever",
+   "countries": [],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637"
+  },
+  {
+   "id": "600341420a7d",
+   "source": "WHO",
+   "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+   "date": "2026-12-18",
+   "disease": "ebola",
+   "countries": [
+    "CD"
+   ],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+  },
+  {
+   "id": "997e484aebc6",
+   "source": "ECDC",
+   "title": "Risk to general population remains low following Shamonda virus antibody detections in blood donations",
+   "date": "2026-12-16",
+   "disease": "shamonda",
+   "countries": [],
+   "url": "https://www.ecdc.europa.eu/en/news-events/risk-general-population-remains-low-following-shamonda-virus-antibody-detections-blood"
+  },
+  {
+   "id": "0d6831076af4",
+   "source": "ECDC",
+   "title": "ECDC urges preventive measures as flu and other respiratory viruses spread across Europe",
+   "date": "2026-12-14",
+   "disease": "respiratory",
+   "countries": [],
+   "url": "https://www.ecdc.europa.eu/en/news-events/ecdc-urges-preventive-measures-flu-and-other-respiratory-viruses-spread-across-europe"
+  },
+  {
+   "id": "af7932c1b5a5",
+   "source": "CDC",
+   "title": "CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths",
+   "date": "2026-12-11",
+   "disease": "measles",
+   "countries": [],
+   "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=767059"
+  },
+  {
+   "id": "ea2a8cc75070",
+   "source": "ECDC",
+   "title": "Salmonella in eggs remains a leading cause of foodborne outbreaks in the EU",
+   "date": "2026-12-10",
+   "disease": "salmonella",
+   "countries": [],
+   "url": "https://www.ecdc.europa.eu/en/news-events/salmonella-eggs-remains-leading-cause-foodborne-outbreaks-eu"
+  },
+  {
+   "id": "70331fe88fbc",
+   "source": "ECDC",
+   "title": "Ebola disease: Multi-country outbreak 2026",
+   "date": "2026-12-04",
+   "disease": "ebola",
+   "countries": [],
+   "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026"
+  },
+  {
+   "id": "473a85d04346",
+   "source": "WHO",
+   "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+   "date": "2026-12-04",
+   "disease": "ebola",
+   "countries": [
+    "CD"
+   ],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+  },
+  {
+   "id": "78d6ac82af0a",
+   "source": "WHO",
+   "title": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
+   "date": "2026-12-03",
+   "disease": "dengue",
+   "countries": [],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
+  },
+  {
+   "id": "684bed7a1512",
+   "source": "UKHSA",
+   "title": "Flu hospitalisations almost double",
+   "date": "2026-12-02",
+   "disease": "respiratory",
+   "countries": [],
+   "url": "https://www.gov.uk/government/news/flu-hospitalisations-almost-double"
+  },
+  {
+   "id": "204fb832dfac",
+   "source": "ECDC",
+   "title": "Shamonda: EFSA and ECDC assess animal- and public health risks",
+   "date": "2026-11-30",
+   "disease": "shamonda",
+   "countries": [],
+   "url": "https://www.ecdc.europa.eu/en/news-events/shamonda-efsa-and-ecdc-assess-animal-and-public-health-risks"
+  },
+  {
+   "id": "9fc277a47503",
+   "source": "UKHSA",
+   "title": "Just a third of people with long-term health conditions vaccinated against flu",
+   "date": "2026-11-27",
+   "disease": "respiratory",
+   "countries": [],
+   "url": "https://www.gov.uk/government/news/just-a-third-of-people-with-long-term-health-conditions-vaccinated-against-flu"
+  },
+  {
+   "id": "ddbbfa24701b",
+   "source": "WHO",
+   "title": "Influenza A(H5N1) - United States of America",
+   "date": "2026-11-24",
+   "disease": "avian-flu",
+   "countries": [
+    "US"
+   ],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629"
+  },
+  {
+   "id": "5960ee1d8b8f",
+   "source": "WHO",
+   "title": "Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic",
+   "date": "2026-11-23",
+   "disease": "polio",
+   "countries": [
+    "SY"
+   ],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628"
+  },
+  {
+   "id": "3822007551ed",
+   "source": "WHO",
+   "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria",
+   "date": "2026-11-20",
+   "disease": "ebola",
+   "countries": [
+    "CD",
+    "KE",
+    "NG"
+   ],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630"
+  },
+  {
+   "id": "41dcc12d0f9e",
+   "source": "UKHSA",
+   "title": "Thousands of young children at risk from flu with just over a third of 2-and-3-year olds vaccinated",
+   "date": "2026-11-19",
+   "disease": "respiratory",
+   "countries": [],
+   "url": "https://www.gov.uk/government/news/thousands-of-young-children-at-risk-from-flu-with-just-over-a-third-of-2-and-3-year-olds-vaccinated"
+  },
+  {
+   "id": "84cd714b0375",
+   "source": "CDC",
+   "title": "Joint Statement: Loss of U.S. Measles Elimination Status",
+   "date": "2026-11-17",
+   "disease": "measles",
+   "countries": [
+    "US"
+   ],
+   "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=766843"
+  },
+  {
+   "id": "038bce1d8837",
+   "source": "WHO",
+   "title": "Chikungunya virus disease - Switzerland",
+   "date": "2026-11-17",
+   "disease": "chikungunya",
+   "countries": [
+    "CH"
+   ],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON627"
+  },
+  {
+   "id": "e40c6a902609",
+   "source": "WHO",
+   "title": "Middle East respiratory syndrome (MERS) – Qatar",
+   "date": "2026-11-13",
+   "disease": "mers",
+   "countries": [
+    "QA"
+   ],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON626"
+  },
+  {
+   "id": "630039af68f6",
+   "source": "WHO",
+   "title": "Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo, Kenya and Nigeria",
+   "date": "2026-11-06",
+   "disease": "ebola",
+   "countries": [
+    "CD",
+    "KE",
+    "NG"
+   ],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON625"
+  },
+  {
+   "id": "6a7ad021443a",
+   "source": "WHO",
+   "title": "Yellow fever - WHO African Region",
+   "date": "2026-11-06",
+   "disease": "yellow-fever",
+   "countries": [],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624"
+  },
+  {
+   "id": "ca09b3506613",
+   "source": "WHO",
+   "title": "Shamonda virus in human - France",
+   "date": "2026-11-02",
+   "disease": "shamonda",
+   "countries": [
+    "FR"
+   ],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON623"
+  },
+  {
+   "id": "da9f539c100a",
+   "source": "WHO",
+   "title": "Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo, Kenya and Nigeria",
+   "date": "2026-10-23",
+   "disease": "ebola",
+   "countries": [
+    "CD",
+    "KE",
+    "NG"
+   ],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON622"
+  },
+  {
+   "id": "466b13c0e1e8",
+   "source": "UKHSA",
+   "title": "Data shows almost half of people with flu-like symptoms miss work or school",
+   "date": "2026-10-15",
+   "disease": "respiratory",
+   "countries": [],
+   "url": "https://www.gov.uk/government/news/data-shows-almost-half-of-people-with-flu-like-symptoms-miss-work-or-school"
+  },
+  {
+   "id": "44e8abd0ef85",
+   "source": "WHO",
+   "title": "Middle East respiratory syndrome coronavirus - Kingdom of Saudi Arabia",
+   "date": "2026-10-15",
+   "disease": "mers",
+   "countries": [
+    "SA"
+   ],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/middle-east-respiratory-syndrome-coronavirus---kingdom-of-saudi-arabia"
+  },
+  {
+   "id": "617fb3dd689d",
+   "source": "UKHSA",
+   "title": "Flu levels low at start of season but higher than previous 4 years",
+   "date": "2026-10-08",
+   "disease": "respiratory",
+   "countries": [],
+   "url": "https://www.gov.uk/government/news/flu-levels-low-at-start-of-season-but-higher-than-previous-4-years"
+  },
+  {
+   "id": "003a6aae4a1c",
+   "source": "WHO",
+   "title": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo",
+   "date": "2026-10-08",
+   "disease": "ebola",
+   "countries": [
+    "CD"
+   ],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON619"
+  },
+  {
+   "id": "00e062786d39",
+   "source": "ECDC",
+   "title": "Chikungunya virus disease worldwide overview",
+   "date": "2026-10-05",
+   "disease": "chikungunya",
+   "countries": [],
+   "url": "https://www.ecdc.europa.eu/en/chikungunya-monthly"
+  },
+  {
+   "id": "a3d826771483",
+   "source": "ECDC",
+   "title": "Dengue worldwide overview",
+   "date": "2026-09-28",
+   "disease": "dengue",
+   "countries": [],
+   "url": "https://www.ecdc.europa.eu/en/dengue-monthly"
+  },
+  {
+   "id": "e45792ab5d2d",
+   "source": "WHO",
+   "title": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo",
+   "date": "2026-09-25",
+   "disease": "ebola",
+   "countries": [
+    "CD"
+   ],
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON621"
+  }
+ ],
+ "season": [
+  {
+   "country": "AT",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2024-W46",
+     "value": 1968.2
+    },
+    {
+     "week": "2024-W47",
+     "value": 2850.8
+    },
+    {
+     "week": "2024-W48",
+     "value": 2054.6
+    },
+    {
+     "week": "2024-W49",
+     "value": 1908.7
+    },
+    {
+     "week": "2024-W50",
+     "value": 2223.6
+    },
+    {
+     "week": "2024-W51",
+     "value": 3426.1
+    },
+    {
+     "week": "2024-W52",
+     "value": 2063.8
+    },
+    {
+     "week": "2025-W01",
+     "value": 2308.8
+    },
+    {
+     "week": "2025-W02",
+     "value": 2561.5
+    },
+    {
+     "week": "2025-W03",
+     "value": 2453.8
+    },
+    {
+     "week": "2025-W04",
+     "value": 3369.6
+    },
+    {
+     "week": "2025-W05",
+     "value": 2843.7
+    },
+    {
+     "week": "2025-W06",
+     "value": 2375.8
+    },
+    {
+     "week": "2025-W07",
+     "value": 2817.1
+    },
+    {
+     "week": "2025-W08",
+     "value": 3240.7
+    },
+    {
+     "week": "2025-W09",
+     "value": 2547.7
+    },
+    {
+     "week": "2025-W10",
+     "value": 2059.3
+    },
+    {
+     "week": "2025-W11",
+     "value": 1706.2
+    },
+    {
+     "week": "2025-W12",
+     "value": 2082.4
+    },
+    {
+     "week": "2025-W13",
+     "value": 1894.2
+    },
+    {
+     "week": "2025-W14",
+     "value": 1724.4
+    },
+    {
+     "week": "2025-W40",
+     "value": 1909.1
+    },
+    {
+     "week": "2025-W41",
+     "value": 1547.5
+    },
+    {
+     "week": "2025-W42",
+     "value": 2143.5
+    },
+    {
+     "week": "2025-W43",
+     "value": 2493.3
+    },
+    {
+     "week": "2025-W44",
+     "value": 1710.9
+    },
+    {
+     "week": "2025-W45",
+     "value": 2049.7
+    },
+    {
+     "week": "2025-W46",
+     "value": 1850.3
+    },
+    {
+     "week": "2025-W47",
+     "value": 2224.8
+    },
+    {
+     "week": "2025-W48",
+     "value": 2716.4
+    },
+    {
+     "week": "2025-W49",
+     "value": 2395.8
+    },
+    {
+     "week": "2025-W50",
+     "value": 3068.2
+    },
+    {
+     "week": "2025-W51",
+     "value": 3739.7
+    },
+    {
+     "week": "2025-W52",
+     "value": 1213.8
+    },
+    {
+     "week": "2026-W01",
+     "value": 2838.1
+    },
+    {
+     "week": "2026-W02",
+     "value": 2970.9
+    },
+    {
+     "week": "2026-W03",
+     "value": 3343.5
+    },
+    {
+     "week": "2026-W04",
+     "value": 2187.9
+    },
+    {
+     "week": "2026-W05",
+     "value": 2708.1
+    },
+    {
+     "week": "2026-W06",
+     "value": 2499.3
+    },
+    {
+     "week": "2026-W07",
+     "value": 2531.9
+    },
+    {
+     "week": "2026-W08",
+     "value": 2464.5
+    },
+    {
+     "week": "2026-W09",
+     "value": 1941.0
+    },
+    {
+     "week": "2026-W10",
+     "value": 2075.9
+    },
+    {
+     "week": "2026-W11",
+     "value": 2581.8
+    },
+    {
+     "week": "2026-W12",
+     "value": 1661.7
+    },
+    {
+     "week": "2026-W13",
+     "value": 2163.4
+    },
+    {
+     "week": "2026-W14",
+     "value": 1748.4
+    },
+    {
+     "week": "2026-W40",
+     "value": 2177.8
+    },
+    {
+     "week": "2026-W41",
+     "value": 1638.7
+    },
+    {
+     "week": "2026-W42",
+     "value": 2241.6
+    },
+    {
+     "week": "2026-W43",
+     "value": 2690.2
+    },
+    {
+     "week": "2026-W44",
+     "value": 1738.2
+    },
+    {
+     "week": "2026-W45",
+     "value": 1937.7
+    },
+    {
+     "week": "2026-W46",
+     "value": 3120.9
+    },
+    {
+     "week": "2026-W47",
+     "value": 3311.5
+    },
+    {
+     "week": "2026-W48",
+     "value": 3838.6
+    },
+    {
+     "week": "2026-W49",
+     "value": 4160.2
+    },
+    {
+     "week": "2026-W50",
+     "value": 3783.7
+    },
+    {
+     "week": "2026-W51",
+     "value": 3671.0
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "BE",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W44",
+     "value": 99.8
+    },
+    {
+     "week": "2025-W45",
+     "value": 118.8
+    },
+    {
+     "week": "2025-W46",
+     "value": 101.6
+    },
+    {
+     "week": "2025-W47",
+     "value": 197.6
+    },
+    {
+     "week": "2025-W48",
+     "value": 116.9
+    },
+    {
+     "week": "2025-W49",
+     "value": 233.8
+    },
+    {
+     "week": "2025-W50",
+     "value": 164.7
+    },
+    {
+     "week": "2025-W51",
+     "value": 148.9
+    },
+    {
+     "week": "2025-W52",
+     "value": 53.1
+    },
+    {
+     "week": "2026-W01",
+     "value": 269.4
+    },
+    {
+     "week": "2026-W02",
+     "value": 379.7
+    },
+    {
+     "week": "2026-W03",
+     "value": 486.9
+    },
+    {
+     "week": "2026-W04",
+     "value": 660.6
+    },
+    {
+     "week": "2026-W05",
+     "value": 598.2
+    },
+    {
+     "week": "2026-W06",
+     "value": 594.6
+    },
+    {
+     "week": "2026-W07",
+     "value": 440.5
+    },
+    {
+     "week": "2026-W08",
+     "value": 162.6
+    },
+    {
+     "week": "2026-W09",
+     "value": 189.3
+    },
+    {
+     "week": "2026-W10",
+     "value": 122.0
+    },
+    {
+     "week": "2026-W11",
+     "value": 70.3
+    },
+    {
+     "week": "2026-W12",
+     "value": 83.9
+    },
+    {
+     "week": "2026-W13",
+     "value": 54.7
+    },
+    {
+     "week": "2026-W14",
+     "value": 72.6
+    },
+    {
+     "week": "2026-W15",
+     "value": 30.1
+    },
+    {
+     "week": "2026-W16",
+     "value": 33.1
+    },
+    {
+     "week": "2026-W17",
+     "value": 22.8
+    },
+    {
+     "week": "2026-W18",
+     "value": 55.2
+    },
+    {
+     "week": "2026-W19",
+     "value": 28.2
+    },
+    {
+     "week": "2026-W20",
+     "value": 16.1
+    },
+    {
+     "week": "2026-W21",
+     "value": 19.9
+    },
+    {
+     "week": "2026-W22",
+     "value": 33.1
+    },
+    {
+     "week": "2026-W23",
+     "value": 55.2
+    },
+    {
+     "week": "2026-W24",
+     "value": 47.1
+    },
+    {
+     "week": "2026-W25",
+     "value": 49.2
+    },
+    {
+     "week": "2026-W26",
+     "value": 23.4
+    },
+    {
+     "week": "2026-W27",
+     "value": 19.7
+    },
+    {
+     "week": "2026-W28",
+     "value": 12.2
+    },
+    {
+     "week": "2026-W29",
+     "value": 11.3
+    },
+    {
+     "week": "2026-W30",
+     "value": 30.0
+    },
+    {
+     "week": "2026-W31",
+     "value": 28.7
+    },
+    {
+     "week": "2026-W32",
+     "value": 21.8
+    },
+    {
+     "week": "2026-W33",
+     "value": 43.5
+    },
+    {
+     "week": "2026-W34",
+     "value": 20.0
+    },
+    {
+     "week": "2026-W35",
+     "value": 52.3
+    },
+    {
+     "week": "2026-W36",
+     "value": 53.6
+    },
+    {
+     "week": "2026-W37",
+     "value": 64.4
+    },
+    {
+     "week": "2026-W38",
+     "value": 31.0
+    },
+    {
+     "week": "2026-W39",
+     "value": 102.4
+    },
+    {
+     "week": "2026-W40",
+     "value": 136.9
+    },
+    {
+     "week": "2026-W41",
+     "value": 150.4
+    },
+    {
+     "week": "2026-W42",
+     "value": 148.2
+    },
+    {
+     "week": "2026-W43",
+     "value": 147.8
+    },
+    {
+     "week": "2026-W44",
+     "value": 143.2
+    },
+    {
+     "week": "2026-W45",
+     "value": 101.3
+    },
+    {
+     "week": "2026-W46",
+     "value": 157.5
+    },
+    {
+     "week": "2026-W47",
+     "value": 215.0
+    },
+    {
+     "week": "2026-W48",
+     "value": 246.1
+    },
+    {
+     "week": "2026-W49",
+     "value": 398.8
+    },
+    {
+     "week": "2026-W50",
+     "value": 535.1
+    },
+    {
+     "week": "2026-W51",
+     "value": 520.8
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "BG",
+   "measure": "ARI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W44",
+     "value": 551.6
+    },
+    {
+     "week": "2025-W45",
+     "value": 838.1
+    },
+    {
+     "week": "2025-W46",
+     "value": 796.3
+    },
+    {
+     "week": "2025-W47",
+     "value": 890.1
+    },
+    {
+     "week": "2025-W48",
+     "value": 922.0
+    },
+    {
+     "week": "2025-W49",
+     "value": 979.3
+    },
+    {
+     "week": "2025-W50",
+     "value": 1027.6
+    },
+    {
+     "week": "2025-W51",
+     "value": 1126.6
+    },
+    {
+     "week": "2025-W52",
+     "value": 594.1
+    },
+    {
+     "week": "2026-W01",
+     "value": 661.4
+    },
+    {
+     "week": "2026-W02",
+     "value": 1331.7
+    },
+    {
+     "week": "2026-W03",
+     "value": 1452.9
+    },
+    {
+     "week": "2026-W04",
+     "value": 1494.6
+    },
+    {
+     "week": "2026-W05",
+     "value": 1473.9
+    },
+    {
+     "week": "2026-W06",
+     "value": 1084.5
+    },
+    {
+     "week": "2026-W07",
+     "value": 1063.8
+    },
+    {
+     "week": "2026-W08",
+     "value": 1023.8
+    },
+    {
+     "week": "2026-W09",
+     "value": 986.2
+    },
+    {
+     "week": "2026-W10",
+     "value": 756.8
+    },
+    {
+     "week": "2026-W11",
+     "value": 881.3
+    },
+    {
+     "week": "2026-W12",
+     "value": 878.7
+    },
+    {
+     "week": "2026-W13",
+     "value": 865.7
+    },
+    {
+     "week": "2026-W14",
+     "value": 776.3
+    },
+    {
+     "week": "2026-W15",
+     "value": 398.1
+    },
+    {
+     "week": "2026-W16",
+     "value": 446.1
+    },
+    {
+     "week": "2026-W17",
+     "value": 472.8
+    },
+    {
+     "week": "2026-W18",
+     "value": 465.1
+    },
+    {
+     "week": "2026-W19",
+     "value": 445.2
+    },
+    {
+     "week": "2026-W20",
+     "value": 392.1
+    },
+    {
+     "week": "2026-W21",
+     "value": 418.5
+    },
+    {
+     "week": "2026-W22",
+     "value": 333.0
+    },
+    {
+     "week": "2026-W23",
+     "value": 319.6
+    },
+    {
+     "week": "2026-W24",
+     "value": 301.2
+    },
+    {
+     "week": "2026-W25",
+     "value": 269.6
+    },
+    {
+     "week": "2026-W26",
+     "value": 291.7
+    },
+    {
+     "week": "2026-W27",
+     "value": 226.8
+    },
+    {
+     "week": "2026-W28",
+     "value": 211.5
+    },
+    {
+     "week": "2026-W29",
+     "value": 199.8
+    },
+    {
+     "week": "2026-W30",
+     "value": 195.5
+    },
+    {
+     "week": "2026-W31",
+     "value": 175.6
+    },
+    {
+     "week": "2026-W32",
+     "value": 177.6
+    },
+    {
+     "week": "2026-W33",
+     "value": 178.8
+    },
+    {
+     "week": "2026-W34",
+     "value": 179.6
+    },
+    {
+     "week": "2026-W35",
+     "value": 193.4
+    },
+    {
+     "week": "2026-W36",
+     "value": 192.9
+    },
+    {
+     "week": "2026-W37",
+     "value": 201.2
+    },
+    {
+     "week": "2026-W38",
+     "value": 248.5
+    },
+    {
+     "week": "2026-W39",
+     "value": 335.7
+    },
+    {
+     "week": "2026-W40",
+     "value": 459.9
+    },
+    {
+     "week": "2026-W41",
+     "value": 528.1
+    },
+    {
+     "week": "2026-W42",
+     "value": 485.8
+    },
+    {
+     "week": "2026-W43",
+     "value": 462.2
+    },
+    {
+     "week": "2026-W44",
+     "value": 487.5
+    },
+    {
+     "week": "2026-W45",
+     "value": 767.9
+    },
+    {
+     "week": "2026-W46",
+     "value": 871.8
+    },
+    {
+     "week": "2026-W47",
+     "value": 921.1
+    },
+    {
+     "week": "2026-W48",
+     "value": 1038.2
+    },
+    {
+     "week": "2026-W49",
+     "value": 1094.9
+    },
+    {
+     "week": "2026-W50",
+     "value": 1118.8
+    },
+    {
+     "week": "2026-W51",
+     "value": 1314.9
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "CY",
+   "measure": "ARI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W42",
+     "value": 12.3
+    },
+    {
+     "week": "2025-W43",
+     "value": 9.3
+    },
+    {
+     "week": "2025-W44",
+     "value": 10.3
+    },
+    {
+     "week": "2025-W45",
+     "value": 8.9
+    },
+    {
+     "week": "2025-W46",
+     "value": 10.0
+    },
+    {
+     "week": "2025-W47",
+     "value": 11.5
+    },
+    {
+     "week": "2025-W48",
+     "value": 13.5
+    },
+    {
+     "week": "2025-W49",
+     "value": 13.9
+    },
+    {
+     "week": "2025-W50",
+     "value": 16.9
+    },
+    {
+     "week": "2025-W51",
+     "value": 18.8
+    },
+    {
+     "week": "2025-W52",
+     "value": 35.9
+    },
+    {
+     "week": "2026-W01",
+     "value": 28.0
+    },
+    {
+     "week": "2026-W02",
+     "value": 21.8
+    },
+    {
+     "week": "2026-W03",
+     "value": 20.7
+    },
+    {
+     "week": "2026-W04",
+     "value": 25.3
+    },
+    {
+     "week": "2026-W05",
+     "value": 27.9
+    },
+    {
+     "week": "2026-W06",
+     "value": 22.2
+    },
+    {
+     "week": "2026-W07",
+     "value": 19.0
+    },
+    {
+     "week": "2026-W08",
+     "value": 18.2
+    },
+    {
+     "week": "2026-W09",
+     "value": 17.5
+    },
+    {
+     "week": "2026-W10",
+     "value": 15.5
+    },
+    {
+     "week": "2026-W11",
+     "value": 14.9
+    },
+    {
+     "week": "2026-W12",
+     "value": 15.1
+    },
+    {
+     "week": "2026-W13",
+     "value": 10.1
+    },
+    {
+     "week": "2026-W14",
+     "value": 13.6
+    },
+    {
+     "week": "2026-W15",
+     "value": 17.0
+    },
+    {
+     "week": "2026-W16",
+     "value": 13.7
+    },
+    {
+     "week": "2026-W17",
+     "value": 9.6
+    },
+    {
+     "week": "2026-W18",
+     "value": 5.7
+    },
+    {
+     "week": "2026-W19",
+     "value": 5.6
+    },
+    {
+     "week": "2026-W20",
+     "value": 6.2
+    },
+    {
+     "week": "2026-W21",
+     "value": 5.6
+    },
+    {
+     "week": "2026-W22",
+     "value": 5.7
+    },
+    {
+     "week": "2026-W23",
+     "value": 4.6
+    },
+    {
+     "week": "2026-W24",
+     "value": 4.1
+    },
+    {
+     "week": "2026-W25",
+     "value": 3.1
+    },
+    {
+     "week": "2026-W26",
+     "value": 3.5
+    },
+    {
+     "week": "2026-W27",
+     "value": 3.7
+    },
+    {
+     "week": "2026-W28",
+     "value": 2.5
+    },
+    {
+     "week": "2026-W29",
+     "value": 3.8
+    },
+    {
+     "week": "2026-W30",
+     "value": 8.8
+    },
+    {
+     "week": "2026-W31",
+     "value": 8.6
+    },
+    {
+     "week": "2026-W32",
+     "value": 10.1
+    },
+    {
+     "week": "2026-W33",
+     "value": 14.1
+    },
+    {
+     "week": "2026-W34",
+     "value": 10.4
+    },
+    {
+     "week": "2026-W35",
+     "value": 7.5
+    },
+    {
+     "week": "2026-W36",
+     "value": 6.8
+    },
+    {
+     "week": "2026-W37",
+     "value": 6.8
+    },
+    {
+     "week": "2026-W38",
+     "value": 11.3
+    },
+    {
+     "week": "2026-W39",
+     "value": 11.9
+    },
+    {
+     "week": "2026-W40",
+     "value": 13.2
+    },
+    {
+     "week": "2026-W41",
+     "value": 10.3
+    },
+    {
+     "week": "2026-W42",
+     "value": 11.7
+    },
+    {
+     "week": "2026-W43",
+     "value": 12.4
+    },
+    {
+     "week": "2026-W44",
+     "value": 14.3
+    },
+    {
+     "week": "2026-W45",
+     "value": 9.9
+    },
+    {
+     "week": "2026-W46",
+     "value": 11.3
+    },
+    {
+     "week": "2026-W47",
+     "value": 10.8
+    },
+    {
+     "week": "2026-W48",
+     "value": 14.0
+    },
+    {
+     "week": "2026-W49",
+     "value": 9.1
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "CZ",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W26",
+     "value": 6.2
+    },
+    {
+     "week": "2025-W27",
+     "value": 6.1
+    },
+    {
+     "week": "2025-W28",
+     "value": 5.3
+    },
+    {
+     "week": "2025-W29",
+     "value": 4.4
+    },
+    {
+     "week": "2025-W30",
+     "value": 4.6
+    },
+    {
+     "week": "2025-W31",
+     "value": 5.1
+    },
+    {
+     "week": "2025-W32",
+     "value": 4.6
+    },
+    {
+     "week": "2025-W33",
+     "value": 4.5
+    },
+    {
+     "week": "2025-W34",
+     "value": 4.5
+    },
+    {
+     "week": "2025-W35",
+     "value": 4.9
+    },
+    {
+     "week": "2025-W36",
+     "value": 6.4
+    },
+    {
+     "week": "2025-W37",
+     "value": 8.6
+    },
+    {
+     "week": "2025-W38",
+     "value": 11.2
+    },
+    {
+     "week": "2025-W39",
+     "value": 13.8
+    },
+    {
+     "week": "2025-W40",
+     "value": 14.2
+    },
+    {
+     "week": "2025-W41",
+     "value": 14.8
+    },
+    {
+     "week": "2025-W42",
+     "value": 11.4
+    },
+    {
+     "week": "2025-W43",
+     "value": 14.6
+    },
+    {
+     "week": "2025-W44",
+     "value": 9.8
+    },
+    {
+     "week": "2025-W45",
+     "value": 12.7
+    },
+    {
+     "week": "2025-W46",
+     "value": 10.9
+    },
+    {
+     "week": "2025-W47",
+     "value": 10.5
+    },
+    {
+     "week": "2025-W48",
+     "value": 15.5
+    },
+    {
+     "week": "2025-W49",
+     "value": 28.4
+    },
+    {
+     "week": "2025-W50",
+     "value": 58.5
+    },
+    {
+     "week": "2025-W51",
+     "value": 77.8
+    },
+    {
+     "week": "2025-W52",
+     "value": 48.4
+    },
+    {
+     "week": "2026-W01",
+     "value": 36.8
+    },
+    {
+     "week": "2026-W02",
+     "value": 55.9
+    },
+    {
+     "week": "2026-W03",
+     "value": 49.8
+    },
+    {
+     "week": "2026-W04",
+     "value": 54.3
+    },
+    {
+     "week": "2026-W05",
+     "value": 53.4
+    },
+    {
+     "week": "2026-W06",
+     "value": 50.0
+    },
+    {
+     "week": "2026-W07",
+     "value": 43.4
+    },
+    {
+     "week": "2026-W08",
+     "value": 31.9
+    },
+    {
+     "week": "2026-W09",
+     "value": 24.8
+    },
+    {
+     "week": "2026-W10",
+     "value": 20.6
+    },
+    {
+     "week": "2026-W11",
+     "value": 16.8
+    },
+    {
+     "week": "2026-W12",
+     "value": 13.8
+    },
+    {
+     "week": "2026-W13",
+     "value": 12.5
+    },
+    {
+     "week": "2026-W14",
+     "value": 11.6
+    },
+    {
+     "week": "2026-W15",
+     "value": 8.0
+    },
+    {
+     "week": "2026-W16",
+     "value": 11.0
+    },
+    {
+     "week": "2026-W17",
+     "value": 9.5
+    },
+    {
+     "week": "2026-W18",
+     "value": 10.3
+    },
+    {
+     "week": "2026-W19",
+     "value": 7.0
+    },
+    {
+     "week": "2026-W20",
+     "value": 7.0
+    },
+    {
+     "week": "2026-W36",
+     "value": 5.1
+    },
+    {
+     "week": "2026-W40",
+     "value": 15.1
+    },
+    {
+     "week": "2026-W41",
+     "value": 18.1
+    },
+    {
+     "week": "2026-W42",
+     "value": 18.8
+    },
+    {
+     "week": "2026-W43",
+     "value": 18.7
+    },
+    {
+     "week": "2026-W44",
+     "value": 14.4
+    },
+    {
+     "week": "2026-W45",
+     "value": 23.3
+    },
+    {
+     "week": "2026-W46",
+     "value": 26.5
+    },
+    {
+     "week": "2026-W47",
+     "value": 25.5
+    },
+    {
+     "week": "2026-W48",
+     "value": 35.0
+    },
+    {
+     "week": "2026-W49",
+     "value": 45.9
+    },
+    {
+     "week": "2026-W50",
+     "value": 67.3
+    },
+    {
+     "week": "2026-W51",
+     "value": 89.6
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "DE",
+   "measure": "ARI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W44",
+     "value": 1309.0
+    },
+    {
+     "week": "2025-W45",
+     "value": 1318.9
+    },
+    {
+     "week": "2025-W46",
+     "value": 1314.0
+    },
+    {
+     "week": "2025-W47",
+     "value": 1396.0
+    },
+    {
+     "week": "2025-W48",
+     "value": 1561.0
+    },
+    {
+     "week": "2025-W49",
+     "value": 1633.0
+    },
+    {
+     "week": "2025-W50",
+     "value": 1677.0
+    },
+    {
+     "week": "2025-W51",
+     "value": 1572.0
+    },
+    {
+     "week": "2025-W52",
+     "value": 520.0
+    },
+    {
+     "week": "2026-W01",
+     "value": 833.9
+    },
+    {
+     "week": "2026-W02",
+     "value": 1736.9
+    },
+    {
+     "week": "2026-W03",
+     "value": 1562.0
+    },
+    {
+     "week": "2026-W04",
+     "value": 1615.9
+    },
+    {
+     "week": "2026-W05",
+     "value": 1940.0
+    },
+    {
+     "week": "2026-W06",
+     "value": 2043.9
+    },
+    {
+     "week": "2026-W07",
+     "value": 1875.0
+    },
+    {
+     "week": "2026-W08",
+     "value": 1745.0
+    },
+    {
+     "week": "2026-W09",
+     "value": 1654.9
+    },
+    {
+     "week": "2026-W10",
+     "value": 1372.9
+    },
+    {
+     "week": "2026-W11",
+     "value": 1218.9
+    },
+    {
+     "week": "2026-W12",
+     "value": 1156.0
+    },
+    {
+     "week": "2026-W13",
+     "value": 1128.0
+    },
+    {
+     "week": "2026-W14",
+     "value": 906.9
+    },
+    {
+     "week": "2026-W15",
+     "value": 858.0
+    },
+    {
+     "week": "2026-W16",
+     "value": 1065.0
+    },
+    {
+     "week": "2026-W17",
+     "value": 928.9
+    },
+    {
+     "week": "2026-W18",
+     "value": 796.9
+    },
+    {
+     "week": "2026-W19",
+     "value": 887.9
+    },
+    {
+     "week": "2026-W20",
+     "value": 627.0
+    },
+    {
+     "week": "2026-W21",
+     "value": 924.9
+    },
+    {
+     "week": "2026-W22",
+     "value": 576.0
+    },
+    {
+     "week": "2026-W23",
+     "value": 544.0
+    },
+    {
+     "week": "2026-W24",
+     "value": 701.9
+    },
+    {
+     "week": "2026-W25",
+     "value": 659.9
+    },
+    {
+     "week": "2026-W26",
+     "value": 532.9
+    },
+    {
+     "week": "2026-W27",
+     "value": 613.0
+    },
+    {
+     "week": "2026-W28",
+     "value": 613.9
+    },
+    {
+     "week": "2026-W29",
+     "value": 555.0
+    },
+    {
+     "week": "2026-W30",
+     "value": 547.9
+    },
+    {
+     "week": "2026-W31",
+     "value": 483.0
+    },
+    {
+     "week": "2026-W32",
+     "value": 405.0
+    },
+    {
+     "week": "2026-W33",
+     "value": 441.0
+    },
+    {
+     "week": "2026-W34",
+     "value": 438.0
+    },
+    {
+     "week": "2026-W35",
+     "value": 545.0
+    },
+    {
+     "week": "2026-W36",
+     "value": 631.0
+    },
+    {
+     "week": "2026-W37",
+     "value": 836.9
+    },
+    {
+     "week": "2026-W38",
+     "value": 976.9
+    },
+    {
+     "week": "2026-W39",
+     "value": 1215.9
+    },
+    {
+     "week": "2026-W40",
+     "value": 1286.0
+    },
+    {
+     "week": "2026-W41",
+     "value": 1311.9
+    },
+    {
+     "week": "2026-W42",
+     "value": 1340.0
+    },
+    {
+     "week": "2026-W43",
+     "value": 1302.0
+    },
+    {
+     "week": "2026-W44",
+     "value": 1336.9
+    },
+    {
+     "week": "2026-W45",
+     "value": 1352.9
+    },
+    {
+     "week": "2026-W46",
+     "value": 1417.0
+    },
+    {
+     "week": "2026-W47",
+     "value": 1556.8
+    },
+    {
+     "week": "2026-W48",
+     "value": 1510.0
+    },
+    {
+     "week": "2026-W49",
+     "value": 1689.0
+    },
+    {
+     "week": "2026-W50",
+     "value": 1909.0
+    },
+    {
+     "week": "2026-W51",
+     "value": 1836.0
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "DK",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W43",
+     "value": 113.6
+    },
+    {
+     "week": "2025-W44",
+     "value": 115.6
+    },
+    {
+     "week": "2025-W45",
+     "value": 89.2
+    },
+    {
+     "week": "2025-W46",
+     "value": 81.5
+    },
+    {
+     "week": "2025-W47",
+     "value": 105.1
+    },
+    {
+     "week": "2025-W48",
+     "value": 127.2
+    },
+    {
+     "week": "2025-W49",
+     "value": 118.7
+    },
+    {
+     "week": "2025-W50",
+     "value": 147.9
+    },
+    {
+     "week": "2025-W51",
+     "value": 156.0
+    },
+    {
+     "week": "2025-W52",
+     "value": 104.8
+    },
+    {
+     "week": "2026-W01",
+     "value": 125.2
+    },
+    {
+     "week": "2026-W02",
+     "value": 165.0
+    },
+    {
+     "week": "2026-W03",
+     "value": 149.8
+    },
+    {
+     "week": "2026-W04",
+     "value": 177.2
+    },
+    {
+     "week": "2026-W05",
+     "value": 214.1
+    },
+    {
+     "week": "2026-W06",
+     "value": 235.5
+    },
+    {
+     "week": "2026-W07",
+     "value": 192.3
+    },
+    {
+     "week": "2026-W08",
+     "value": 157.6
+    },
+    {
+     "week": "2026-W09",
+     "value": 161.6
+    },
+    {
+     "week": "2026-W10",
+     "value": 129.1
+    },
+    {
+     "week": "2026-W11",
+     "value": 122.9
+    },
+    {
+     "week": "2026-W12",
+     "value": 103.7
+    },
+    {
+     "week": "2026-W13",
+     "value": 100.7
+    },
+    {
+     "week": "2026-W14",
+     "value": 77.4
+    },
+    {
+     "week": "2026-W15",
+     "value": 103.3
+    },
+    {
+     "week": "2026-W16",
+     "value": 94.9
+    },
+    {
+     "week": "2026-W17",
+     "value": 87.1
+    },
+    {
+     "week": "2026-W18",
+     "value": 67.2
+    },
+    {
+     "week": "2026-W19",
+     "value": 61.0
+    },
+    {
+     "week": "2026-W20",
+     "value": 71.7
+    },
+    {
+     "week": "2026-W21",
+     "value": 71.0
+    },
+    {
+     "week": "2026-W22",
+     "value": 78.0
+    },
+    {
+     "week": "2026-W23",
+     "value": 64.6
+    },
+    {
+     "week": "2026-W24",
+     "value": 109.1
+    },
+    {
+     "week": "2026-W25",
+     "value": 76.8
+    },
+    {
+     "week": "2026-W26",
+     "value": 82.3
+    },
+    {
+     "week": "2026-W27",
+     "value": 78.4
+    },
+    {
+     "week": "2026-W28",
+     "value": 77.8
+    },
+    {
+     "week": "2026-W29",
+     "value": 149.2
+    },
+    {
+     "week": "2026-W30",
+     "value": 58.0
+    },
+    {
+     "week": "2026-W31",
+     "value": 83.1
+    },
+    {
+     "week": "2026-W32",
+     "value": 72.5
+    },
+    {
+     "week": "2026-W33",
+     "value": 58.0
+    },
+    {
+     "week": "2026-W34",
+     "value": 69.3
+    },
+    {
+     "week": "2026-W35",
+     "value": 80.0
+    },
+    {
+     "week": "2026-W36",
+     "value": 72.5
+    },
+    {
+     "week": "2026-W37",
+     "value": 84.7
+    },
+    {
+     "week": "2026-W38",
+     "value": 94.9
+    },
+    {
+     "week": "2026-W39",
+     "value": 97.2
+    },
+    {
+     "week": "2026-W40",
+     "value": 88.2
+    },
+    {
+     "week": "2026-W41",
+     "value": 95.8
+    },
+    {
+     "week": "2026-W42",
+     "value": 126.2
+    },
+    {
+     "week": "2026-W43",
+     "value": 104.0
+    },
+    {
+     "week": "2026-W44",
+     "value": 84.3
+    },
+    {
+     "week": "2026-W45",
+     "value": 110.5
+    },
+    {
+     "week": "2026-W46",
+     "value": 99.8
+    },
+    {
+     "week": "2026-W47",
+     "value": 125.8
+    },
+    {
+     "week": "2026-W48",
+     "value": 128.9
+    },
+    {
+     "week": "2026-W49",
+     "value": 105.6
+    },
+    {
+     "week": "2026-W50",
+     "value": 129.4
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "EE",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W44",
+     "value": 205.2
+    },
+    {
+     "week": "2025-W45",
+     "value": 203.4
+    },
+    {
+     "week": "2025-W46",
+     "value": 205.2
+    },
+    {
+     "week": "2025-W47",
+     "value": 233.0
+    },
+    {
+     "week": "2025-W48",
+     "value": 264.3
+    },
+    {
+     "week": "2025-W49",
+     "value": 313.6
+    },
+    {
+     "week": "2025-W50",
+     "value": 352.1
+    },
+    {
+     "week": "2025-W51",
+     "value": 442.6
+    },
+    {
+     "week": "2025-W52",
+     "value": 283.1
+    },
+    {
+     "week": "2026-W01",
+     "value": 484.7
+    },
+    {
+     "week": "2026-W02",
+     "value": 311.8
+    },
+    {
+     "week": "2026-W03",
+     "value": 295.7
+    },
+    {
+     "week": "2026-W04",
+     "value": 342.3
+    },
+    {
+     "week": "2026-W05",
+     "value": 424.7
+    },
+    {
+     "week": "2026-W06",
+     "value": 451.6
+    },
+    {
+     "week": "2026-W07",
+     "value": 424.7
+    },
+    {
+     "week": "2026-W08",
+     "value": 119.2
+    },
+    {
+     "week": "2026-W09",
+     "value": 319.0
+    },
+    {
+     "week": "2026-W10",
+     "value": 89.6
+    },
+    {
+     "week": "2026-W11",
+     "value": 253.6
+    },
+    {
+     "week": "2026-W12",
+     "value": 224.0
+    },
+    {
+     "week": "2026-W13",
+     "value": 187.3
+    },
+    {
+     "week": "2026-W14",
+     "value": 173.8
+    },
+    {
+     "week": "2026-W15",
+     "value": 175.6
+    },
+    {
+     "week": "2026-W16",
+     "value": 162.2
+    },
+    {
+     "week": "2026-W17",
+     "value": 68.1
+    },
+    {
+     "week": "2026-W18",
+     "value": 171.1
+    },
+    {
+     "week": "2026-W19",
+     "value": 148.7
+    },
+    {
+     "week": "2026-W20",
+     "value": 142.5
+    },
+    {
+     "week": "2026-W21",
+     "value": 131.7
+    },
+    {
+     "week": "2026-W22",
+     "value": 59.1
+    },
+    {
+     "week": "2026-W23",
+     "value": 54.7
+    },
+    {
+     "week": "2026-W24",
+     "value": 69.0
+    },
+    {
+     "week": "2026-W25",
+     "value": 4.5
+    },
+    {
+     "week": "2026-W26",
+     "value": 45.7
+    },
+    {
+     "week": "2026-W27",
+     "value": 93.2
+    },
+    {
+     "week": "2026-W28",
+     "value": 44.8
+    },
+    {
+     "week": "2026-W29",
+     "value": 81.5
+    },
+    {
+     "week": "2026-W30",
+     "value": 33.2
+    },
+    {
+     "week": "2026-W31",
+     "value": 36.7
+    },
+    {
+     "week": "2026-W32",
+     "value": 44.8
+    },
+    {
+     "week": "2026-W33",
+     "value": 9.0
+    },
+    {
+     "week": "2026-W34",
+     "value": 55.6
+    },
+    {
+     "week": "2026-W35",
+     "value": 124.5
+    },
+    {
+     "week": "2026-W36",
+     "value": 75.3
+    },
+    {
+     "week": "2026-W37",
+     "value": 87.8
+    },
+    {
+     "week": "2026-W38",
+     "value": 194.4
+    },
+    {
+     "week": "2026-W39",
+     "value": 215.9
+    },
+    {
+     "week": "2026-W40",
+     "value": 105.7
+    },
+    {
+     "week": "2026-W41",
+     "value": 193.5
+    },
+    {
+     "week": "2026-W42",
+     "value": 232.1
+    },
+    {
+     "week": "2026-W43",
+     "value": 98.6
+    },
+    {
+     "week": "2026-W44",
+     "value": 83.3
+    },
+    {
+     "week": "2026-W45",
+     "value": 212.3
+    },
+    {
+     "week": "2026-W46",
+     "value": 219.5
+    },
+    {
+     "week": "2026-W47",
+     "value": 180.1
+    },
+    {
+     "week": "2026-W48",
+     "value": 248.2
+    },
+    {
+     "week": "2026-W49",
+     "value": 294.8
+    },
+    {
+     "week": "2026-W50",
+     "value": 250.9
+    },
+    {
+     "week": "2026-W51",
+     "value": 352.1
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "ES",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W44",
+     "value": 18.6
+    },
+    {
+     "week": "2025-W45",
+     "value": 23.3
+    },
+    {
+     "week": "2025-W46",
+     "value": 29.3
+    },
+    {
+     "week": "2025-W47",
+     "value": 38.2
+    },
+    {
+     "week": "2025-W48",
+     "value": 67.8
+    },
+    {
+     "week": "2025-W49",
+     "value": 147.6
+    },
+    {
+     "week": "2025-W50",
+     "value": 182.4
+    },
+    {
+     "week": "2025-W51",
+     "value": 193.6
+    },
+    {
+     "week": "2025-W52",
+     "value": 107.7
+    },
+    {
+     "week": "2026-W01",
+     "value": 89.2
+    },
+    {
+     "week": "2026-W02",
+     "value": 75.3
+    },
+    {
+     "week": "2026-W03",
+     "value": 58.1
+    },
+    {
+     "week": "2026-W04",
+     "value": 38.4
+    },
+    {
+     "week": "2026-W05",
+     "value": 29.8
+    },
+    {
+     "week": "2026-W06",
+     "value": 23.9
+    },
+    {
+     "week": "2026-W07",
+     "value": 18.8
+    },
+    {
+     "week": "2026-W08",
+     "value": 15.9
+    },
+    {
+     "week": "2026-W09",
+     "value": 15.3
+    },
+    {
+     "week": "2026-W10",
+     "value": 14.9
+    },
+    {
+     "week": "2026-W11",
+     "value": 13.9
+    },
+    {
+     "week": "2026-W12",
+     "value": 12.9
+    },
+    {
+     "week": "2026-W13",
+     "value": 12.5
+    },
+    {
+     "week": "2026-W14",
+     "value": 8.9
+    },
+    {
+     "week": "2026-W15",
+     "value": 9.8
+    },
+    {
+     "week": "2026-W16",
+     "value": 9.1
+    },
+    {
+     "week": "2026-W17",
+     "value": 7.7
+    },
+    {
+     "week": "2026-W18",
+     "value": 6.6
+    },
+    {
+     "week": "2026-W19",
+     "value": 8.3
+    },
+    {
+     "week": "2026-W20",
+     "value": 8.1
+    },
+    {
+     "week": "2026-W21",
+     "value": 7.6
+    },
+    {
+     "week": "2026-W22",
+     "value": 5.6
+    },
+    {
+     "week": "2026-W23",
+     "value": 5.0
+    },
+    {
+     "week": "2026-W24",
+     "value": 4.4
+    },
+    {
+     "week": "2026-W25",
+     "value": 3.9
+    },
+    {
+     "week": "2026-W26",
+     "value": 3.0
+    },
+    {
+     "week": "2026-W27",
+     "value": 3.3
+    },
+    {
+     "week": "2026-W28",
+     "value": 2.9
+    },
+    {
+     "week": "2026-W29",
+     "value": 3.0
+    },
+    {
+     "week": "2026-W30",
+     "value": 4.2
+    },
+    {
+     "week": "2026-W31",
+     "value": 4.7
+    },
+    {
+     "week": "2026-W32",
+     "value": 5.5
+    },
+    {
+     "week": "2026-W33",
+     "value": 6.9
+    },
+    {
+     "week": "2026-W34",
+     "value": 8.3
+    },
+    {
+     "week": "2026-W35",
+     "value": 10.0
+    },
+    {
+     "week": "2026-W36",
+     "value": 11.8
+    },
+    {
+     "week": "2026-W37",
+     "value": 10.5
+    },
+    {
+     "week": "2026-W38",
+     "value": 13.8
+    },
+    {
+     "week": "2026-W39",
+     "value": 17.3
+    },
+    {
+     "week": "2026-W40",
+     "value": 19.6
+    },
+    {
+     "week": "2026-W41",
+     "value": 18.3
+    },
+    {
+     "week": "2026-W42",
+     "value": 18.0
+    },
+    {
+     "week": "2026-W43",
+     "value": 19.7
+    },
+    {
+     "week": "2026-W44",
+     "value": 19.9
+    },
+    {
+     "week": "2026-W45",
+     "value": 21.3
+    },
+    {
+     "week": "2026-W46",
+     "value": 20.4
+    },
+    {
+     "week": "2026-W47",
+     "value": 20.4
+    },
+    {
+     "week": "2026-W48",
+     "value": 21.7
+    },
+    {
+     "week": "2026-W49",
+     "value": 28.3
+    },
+    {
+     "week": "2026-W50",
+     "value": 32.4
+    },
+    {
+     "week": "2026-W51",
+     "value": 53.3
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "FI",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W42",
+     "value": 5.7
+    },
+    {
+     "week": "2025-W43",
+     "value": 4.0
+    },
+    {
+     "week": "2025-W44",
+     "value": 6.6
+    },
+    {
+     "week": "2025-W45",
+     "value": 8.6
+    },
+    {
+     "week": "2025-W46",
+     "value": 8.9
+    },
+    {
+     "week": "2025-W47",
+     "value": 12.3
+    },
+    {
+     "week": "2025-W48",
+     "value": 24.5
+    },
+    {
+     "week": "2025-W49",
+     "value": 49.3
+    },
+    {
+     "week": "2025-W50",
+     "value": 73.9
+    },
+    {
+     "week": "2025-W51",
+     "value": 101.5
+    },
+    {
+     "week": "2025-W52",
+     "value": 128.6
+    },
+    {
+     "week": "2026-W01",
+     "value": 123.5
+    },
+    {
+     "week": "2026-W02",
+     "value": 88.8
+    },
+    {
+     "week": "2026-W03",
+     "value": 80.5
+    },
+    {
+     "week": "2026-W04",
+     "value": 95.4
+    },
+    {
+     "week": "2026-W05",
+     "value": 104.1
+    },
+    {
+     "week": "2026-W06",
+     "value": 115.3
+    },
+    {
+     "week": "2026-W07",
+     "value": 141.3
+    },
+    {
+     "week": "2026-W08",
+     "value": 142.8
+    },
+    {
+     "week": "2026-W09",
+     "value": 118.3
+    },
+    {
+     "week": "2026-W10",
+     "value": 70.2
+    },
+    {
+     "week": "2026-W11",
+     "value": 41.6
+    },
+    {
+     "week": "2026-W12",
+     "value": 28.2
+    },
+    {
+     "week": "2026-W13",
+     "value": 15.9
+    },
+    {
+     "week": "2026-W14",
+     "value": 12.3
+    },
+    {
+     "week": "2026-W15",
+     "value": 8.2
+    },
+    {
+     "week": "2026-W16",
+     "value": 6.0
+    },
+    {
+     "week": "2026-W17",
+     "value": 6.4
+    },
+    {
+     "week": "2026-W18",
+     "value": 3.9
+    },
+    {
+     "week": "2026-W19",
+     "value": 4.7
+    },
+    {
+     "week": "2026-W20",
+     "value": 3.2
+    },
+    {
+     "week": "2026-W21",
+     "value": 3.3
+    },
+    {
+     "week": "2026-W22",
+     "value": 2.5
+    },
+    {
+     "week": "2026-W23",
+     "value": 4.3
+    },
+    {
+     "week": "2026-W24",
+     "value": 1.5
+    },
+    {
+     "week": "2026-W25",
+     "value": 1.3
+    },
+    {
+     "week": "2026-W26",
+     "value": 1.5
+    },
+    {
+     "week": "2026-W27",
+     "value": 1.0
+    },
+    {
+     "week": "2026-W29",
+     "value": 1.0
+    },
+    {
+     "week": "2026-W30",
+     "value": 0.6
+    },
+    {
+     "week": "2026-W31",
+     "value": 1.0
+    },
+    {
+     "week": "2026-W32",
+     "value": 1.5
+    },
+    {
+     "week": "2026-W34",
+     "value": 1.0
+    },
+    {
+     "week": "2026-W35",
+     "value": 0.9
+    },
+    {
+     "week": "2026-W36",
+     "value": 1.5
+    },
+    {
+     "week": "2026-W37",
+     "value": 2.7
+    },
+    {
+     "week": "2026-W38",
+     "value": 2.4
+    },
+    {
+     "week": "2026-W39",
+     "value": 2.4
+    },
+    {
+     "week": "2026-W40",
+     "value": 2.8
+    },
+    {
+     "week": "2026-W41",
+     "value": 3.3
+    },
+    {
+     "week": "2026-W42",
+     "value": 4.9
+    },
+    {
+     "week": "2026-W43",
+     "value": 5.4
+    },
+    {
+     "week": "2026-W44",
+     "value": 6.2
+    },
+    {
+     "week": "2026-W45",
+     "value": 6.2
+    },
+    {
+     "week": "2026-W46",
+     "value": 8.4
+    },
+    {
+     "week": "2026-W47",
+     "value": 11.6
+    },
+    {
+     "week": "2026-W48",
+     "value": 15.2
+    },
+    {
+     "week": "2026-W49",
+     "value": 28.2
+    },
+    {
+     "week": "2026-W50",
+     "value": 50.3
+    },
+    {
+     "week": "2026-W51",
+     "value": 88.9
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "FR",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W37",
+     "value": 70.1
+    },
+    {
+     "week": "2025-W38",
+     "value": 92.9
+    },
+    {
+     "week": "2025-W39",
+     "value": 110.3
+    },
+    {
+     "week": "2025-W40",
+     "value": 119.7
+    },
+    {
+     "week": "2025-W41",
+     "value": 131.3
+    },
+    {
+     "week": "2025-W42",
+     "value": 113.8
+    },
+    {
+     "week": "2025-W43",
+     "value": 83.8
+    },
+    {
+     "week": "2025-W44",
+     "value": 67.8
+    },
+    {
+     "week": "2025-W45",
+     "value": 72.0
+    },
+    {
+     "week": "2025-W46",
+     "value": 61.5
+    },
+    {
+     "week": "2025-W47",
+     "value": 89.0
+    },
+    {
+     "week": "2025-W48",
+     "value": 124.9
+    },
+    {
+     "week": "2025-W49",
+     "value": 201.2
+    },
+    {
+     "week": "2025-W50",
+     "value": 268.1
+    },
+    {
+     "week": "2025-W51",
+     "value": 343.6
+    },
+    {
+     "week": "2025-W52",
+     "value": 285.6
+    },
+    {
+     "week": "2026-W01",
+     "value": 285.7
+    },
+    {
+     "week": "2026-W02",
+     "value": 269.9
+    },
+    {
+     "week": "2026-W03",
+     "value": 248.0
+    },
+    {
+     "week": "2026-W04",
+     "value": 247.7
+    },
+    {
+     "week": "2026-W05",
+     "value": 227.5
+    },
+    {
+     "week": "2026-W06",
+     "value": 203.1
+    },
+    {
+     "week": "2026-W07",
+     "value": 139.2
+    },
+    {
+     "week": "2026-W08",
+     "value": 89.5
+    },
+    {
+     "week": "2026-W09",
+     "value": 58.8
+    },
+    {
+     "week": "2026-W10",
+     "value": 43.1
+    },
+    {
+     "week": "2026-W11",
+     "value": 45.4
+    },
+    {
+     "week": "2026-W12",
+     "value": 47.6
+    },
+    {
+     "week": "2026-W13",
+     "value": 53.4
+    },
+    {
+     "week": "2026-W14",
+     "value": 45.1
+    },
+    {
+     "week": "2026-W15",
+     "value": 32.1
+    },
+    {
+     "week": "2026-W16",
+     "value": 33.0
+    },
+    {
+     "week": "2026-W17",
+     "value": 22.3
+    },
+    {
+     "week": "2026-W18",
+     "value": 17.9
+    },
+    {
+     "week": "2026-W19",
+     "value": 15.4
+    },
+    {
+     "week": "2026-W20",
+     "value": 20.8
+    },
+    {
+     "week": "2026-W21",
+     "value": 21.1
+    },
+    {
+     "week": "2026-W22",
+     "value": 16.9
+    },
+    {
+     "week": "2026-W23",
+     "value": 23.5
+    },
+    {
+     "week": "2026-W24",
+     "value": 25.4
+    },
+    {
+     "week": "2026-W31",
+     "value": 10.6
+    },
+    {
+     "week": "2026-W32",
+     "value": 11.9
+    },
+    {
+     "week": "2026-W33",
+     "value": 10.8
+    },
+    {
+     "week": "2026-W34",
+     "value": 19.2
+    },
+    {
+     "week": "2026-W35",
+     "value": 27.2
+    },
+    {
+     "week": "2026-W36",
+     "value": 38.5
+    },
+    {
+     "week": "2026-W37",
+     "value": 55.8
+    },
+    {
+     "week": "2026-W38",
+     "value": 77.8
+    },
+    {
+     "week": "2026-W39",
+     "value": 89.8
+    },
+    {
+     "week": "2026-W40",
+     "value": 95.6
+    },
+    {
+     "week": "2026-W41",
+     "value": 93.7
+    },
+    {
+     "week": "2026-W42",
+     "value": 86.0
+    },
+    {
+     "week": "2026-W43",
+     "value": 85.2
+    },
+    {
+     "week": "2026-W44",
+     "value": 81.5
+    },
+    {
+     "week": "2026-W45",
+     "value": 80.8
+    },
+    {
+     "week": "2026-W46",
+     "value": 90.3
+    },
+    {
+     "week": "2026-W47",
+     "value": 124.6
+    },
+    {
+     "week": "2026-W48",
+     "value": 150.7
+    },
+    {
+     "week": "2026-W49",
+     "value": 176.4
+    },
+    {
+     "week": "2026-W50",
+     "value": 267.2
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "GR",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W44",
+     "value": 568.9
+    },
+    {
+     "week": "2025-W45",
+     "value": 557.5
+    },
+    {
+     "week": "2025-W46",
+     "value": 531.2
+    },
+    {
+     "week": "2025-W47",
+     "value": 574.6
+    },
+    {
+     "week": "2025-W48",
+     "value": 469.0
+    },
+    {
+     "week": "2025-W49",
+     "value": 653.4
+    },
+    {
+     "week": "2025-W50",
+     "value": 759.6
+    },
+    {
+     "week": "2025-W51",
+     "value": 930.5
+    },
+    {
+     "week": "2025-W52",
+     "value": 1316.7
+    },
+    {
+     "week": "2026-W01",
+     "value": 1502.8
+    },
+    {
+     "week": "2026-W02",
+     "value": 1534.8
+    },
+    {
+     "week": "2026-W03",
+     "value": 1224.1
+    },
+    {
+     "week": "2026-W04",
+     "value": 1150.3
+    },
+    {
+     "week": "2026-W05",
+     "value": 963.0
+    },
+    {
+     "week": "2026-W06",
+     "value": 922.5
+    },
+    {
+     "week": "2026-W07",
+     "value": 702.5
+    },
+    {
+     "week": "2026-W08",
+     "value": 832.7
+    },
+    {
+     "week": "2026-W09",
+     "value": 701.7
+    },
+    {
+     "week": "2026-W10",
+     "value": 690.3
+    },
+    {
+     "week": "2026-W11",
+     "value": 679.0
+    },
+    {
+     "week": "2026-W12",
+     "value": 710.3
+    },
+    {
+     "week": "2026-W13",
+     "value": 590.6
+    },
+    {
+     "week": "2026-W14",
+     "value": 575.8
+    },
+    {
+     "week": "2026-W15",
+     "value": 552.3
+    },
+    {
+     "week": "2026-W16",
+     "value": 678.9
+    },
+    {
+     "week": "2026-W17",
+     "value": 550.3
+    },
+    {
+     "week": "2026-W18",
+     "value": 411.2
+    },
+    {
+     "week": "2026-W19",
+     "value": 457.6
+    },
+    {
+     "week": "2026-W20",
+     "value": 428.5
+    },
+    {
+     "week": "2026-W21",
+     "value": 496.6
+    },
+    {
+     "week": "2026-W22",
+     "value": 386.5
+    },
+    {
+     "week": "2026-W23",
+     "value": 325.3
+    },
+    {
+     "week": "2026-W24",
+     "value": 274.6
+    },
+    {
+     "week": "2026-W25",
+     "value": 233.0
+    },
+    {
+     "week": "2026-W26",
+     "value": 212.2
+    },
+    {
+     "week": "2026-W27",
+     "value": 205.5
+    },
+    {
+     "week": "2026-W28",
+     "value": 222.1
+    },
+    {
+     "week": "2026-W29",
+     "value": 286.3
+    },
+    {
+     "week": "2026-W30",
+     "value": 249.1
+    },
+    {
+     "week": "2026-W31",
+     "value": 224.2
+    },
+    {
+     "week": "2026-W32",
+     "value": 271.9
+    },
+    {
+     "week": "2026-W33",
+     "value": 324.0
+    },
+    {
+     "week": "2026-W34",
+     "value": 393.6
+    },
+    {
+     "week": "2026-W35",
+     "value": 269.0
+    },
+    {
+     "week": "2026-W36",
+     "value": 226.2
+    },
+    {
+     "week": "2026-W37",
+     "value": 244.2
+    },
+    {
+     "week": "2026-W38",
+     "value": 281.6
+    },
+    {
+     "week": "2026-W39",
+     "value": 360.0
+    },
+    {
+     "week": "2026-W40",
+     "value": 443.4
+    },
+    {
+     "week": "2026-W41",
+     "value": 512.8
+    },
+    {
+     "week": "2026-W42",
+     "value": 541.5
+    },
+    {
+     "week": "2026-W43",
+     "value": 628.5
+    },
+    {
+     "week": "2026-W44",
+     "value": 543.0
+    },
+    {
+     "week": "2026-W45",
+     "value": 620.5
+    },
+    {
+     "week": "2026-W46",
+     "value": 748.6
+    },
+    {
+     "week": "2026-W47",
+     "value": 615.1
+    },
+    {
+     "week": "2026-W48",
+     "value": 621.1
+    },
+    {
+     "week": "2026-W49",
+     "value": 643.2
+    },
+    {
+     "week": "2026-W50",
+     "value": 975.0
+    },
+    {
+     "week": "2026-W51",
+     "value": 1455.6
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "HR",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W43",
+     "value": 4.4
+    },
+    {
+     "week": "2025-W44",
+     "value": 6.9
+    },
+    {
+     "week": "2025-W45",
+     "value": 10.3
+    },
+    {
+     "week": "2025-W46",
+     "value": 14.3
+    },
+    {
+     "week": "2025-W47",
+     "value": 20.2
+    },
+    {
+     "week": "2025-W48",
+     "value": 31.9
+    },
+    {
+     "week": "2025-W49",
+     "value": 85.4
+    },
+    {
+     "week": "2025-W50",
+     "value": 182.5
+    },
+    {
+     "week": "2025-W51",
+     "value": 260.4
+    },
+    {
+     "week": "2025-W52",
+     "value": 122.0
+    },
+    {
+     "week": "2026-W01",
+     "value": 97.1
+    },
+    {
+     "week": "2026-W02",
+     "value": 54.4
+    },
+    {
+     "week": "2026-W03",
+     "value": 38.3
+    },
+    {
+     "week": "2026-W04",
+     "value": 26.2
+    },
+    {
+     "week": "2026-W05",
+     "value": 17.1
+    },
+    {
+     "week": "2026-W06",
+     "value": 10.1
+    },
+    {
+     "week": "2026-W07",
+     "value": 6.0
+    },
+    {
+     "week": "2026-W08",
+     "value": 2.9
+    },
+    {
+     "week": "2026-W09",
+     "value": 2.1
+    },
+    {
+     "week": "2026-W10",
+     "value": 1.5
+    },
+    {
+     "week": "2026-W11",
+     "value": 0.5
+    },
+    {
+     "week": "2026-W12",
+     "value": 0.2
+    },
+    {
+     "week": "2026-W13",
+     "value": 0.3
+    },
+    {
+     "week": "2026-W14",
+     "value": 0.3
+    },
+    {
+     "week": "2026-W15",
+     "value": 0.3
+    },
+    {
+     "week": "2026-W16",
+     "value": 0.3
+    },
+    {
+     "week": "2026-W17",
+     "value": 0.2
+    },
+    {
+     "week": "2026-W18",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W19",
+     "value": 0.1
+    },
+    {
+     "week": "2026-W20",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W21",
+     "value": 0.3
+    },
+    {
+     "week": "2026-W22",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W23",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W24",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W25",
+     "value": 0.1
+    },
+    {
+     "week": "2026-W26",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W27",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W28",
+     "value": 0.2
+    },
+    {
+     "week": "2026-W29",
+     "value": 0.2
+    },
+    {
+     "week": "2026-W30",
+     "value": 0.1
+    },
+    {
+     "week": "2026-W31",
+     "value": 0.2
+    },
+    {
+     "week": "2026-W32",
+     "value": 0.1
+    },
+    {
+     "week": "2026-W33",
+     "value": 0.3
+    },
+    {
+     "week": "2026-W34",
+     "value": 0.2
+    },
+    {
+     "week": "2026-W35",
+     "value": 0.5
+    },
+    {
+     "week": "2026-W36",
+     "value": 2.1
+    },
+    {
+     "week": "2026-W37",
+     "value": 2.0
+    },
+    {
+     "week": "2026-W38",
+     "value": 2.4
+    },
+    {
+     "week": "2026-W39",
+     "value": 1.3
+    },
+    {
+     "week": "2026-W40",
+     "value": 1.0
+    },
+    {
+     "week": "2026-W41",
+     "value": 1.8
+    },
+    {
+     "week": "2026-W42",
+     "value": 1.9
+    },
+    {
+     "week": "2026-W43",
+     "value": 2.2
+    },
+    {
+     "week": "2026-W44",
+     "value": 3.1
+    },
+    {
+     "week": "2026-W45",
+     "value": 5.1
+    },
+    {
+     "week": "2026-W46",
+     "value": 8.5
+    },
+    {
+     "week": "2026-W47",
+     "value": 6.4
+    },
+    {
+     "week": "2026-W48",
+     "value": 8.8
+    },
+    {
+     "week": "2026-W49",
+     "value": 18.0
+    },
+    {
+     "week": "2026-W50",
+     "value": 45.5
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "HU",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W43",
+     "value": 182.1
+    },
+    {
+     "week": "2025-W44",
+     "value": 189.1
+    },
+    {
+     "week": "2025-W45",
+     "value": 202.1
+    },
+    {
+     "week": "2025-W46",
+     "value": 205.0
+    },
+    {
+     "week": "2025-W47",
+     "value": 232.2
+    },
+    {
+     "week": "2025-W48",
+     "value": 275.0
+    },
+    {
+     "week": "2025-W49",
+     "value": 310.6
+    },
+    {
+     "week": "2025-W50",
+     "value": 399.7
+    },
+    {
+     "week": "2025-W51",
+     "value": 480.3
+    },
+    {
+     "week": "2026-W01",
+     "value": 177.8
+    },
+    {
+     "week": "2026-W02",
+     "value": 443.0
+    },
+    {
+     "week": "2026-W03",
+     "value": 476.8
+    },
+    {
+     "week": "2026-W04",
+     "value": 630.8
+    },
+    {
+     "week": "2026-W05",
+     "value": 810.2
+    },
+    {
+     "week": "2026-W06",
+     "value": 801.1
+    },
+    {
+     "week": "2026-W07",
+     "value": 697.6
+    },
+    {
+     "week": "2026-W08",
+     "value": 580.9
+    },
+    {
+     "week": "2026-W09",
+     "value": 472.9
+    },
+    {
+     "week": "2026-W10",
+     "value": 369.9
+    },
+    {
+     "week": "2026-W11",
+     "value": 301.8
+    },
+    {
+     "week": "2026-W12",
+     "value": 264.3
+    },
+    {
+     "week": "2026-W13",
+     "value": 221.3
+    },
+    {
+     "week": "2026-W14",
+     "value": 136.3
+    },
+    {
+     "week": "2026-W15",
+     "value": 106.9
+    },
+    {
+     "week": "2026-W16",
+     "value": 116.9
+    },
+    {
+     "week": "2026-W17",
+     "value": 109.2
+    },
+    {
+     "week": "2026-W18",
+     "value": 85.9
+    },
+    {
+     "week": "2026-W19",
+     "value": 96.4
+    },
+    {
+     "week": "2026-W20",
+     "value": 94.1
+    },
+    {
+     "week": "2026-W21",
+     "value": 84.4
+    },
+    {
+     "week": "2026-W22",
+     "value": 58.7
+    },
+    {
+     "week": "2026-W23",
+     "value": 67.9
+    },
+    {
+     "week": "2026-W24",
+     "value": 72.6
+    },
+    {
+     "week": "2026-W25",
+     "value": 64.8
+    },
+    {
+     "week": "2026-W26",
+     "value": 35.7
+    },
+    {
+     "week": "2026-W27",
+     "value": 32.5
+    },
+    {
+     "week": "2026-W28",
+     "value": 39.3
+    },
+    {
+     "week": "2026-W29",
+     "value": 33.5
+    },
+    {
+     "week": "2026-W30",
+     "value": 42.0
+    },
+    {
+     "week": "2026-W31",
+     "value": 24.4
+    },
+    {
+     "week": "2026-W32",
+     "value": 16.8
+    },
+    {
+     "week": "2026-W33",
+     "value": 17.7
+    },
+    {
+     "week": "2026-W34",
+     "value": 24.2
+    },
+    {
+     "week": "2026-W35",
+     "value": 43.0
+    },
+    {
+     "week": "2026-W36",
+     "value": 31.9
+    },
+    {
+     "week": "2026-W37",
+     "value": 87.3
+    },
+    {
+     "week": "2026-W38",
+     "value": 100.8
+    },
+    {
+     "week": "2026-W39",
+     "value": 134.7
+    },
+    {
+     "week": "2026-W40",
+     "value": 157.8
+    },
+    {
+     "week": "2026-W41",
+     "value": 179.4
+    },
+    {
+     "week": "2026-W42",
+     "value": 168.1
+    },
+    {
+     "week": "2026-W43",
+     "value": 142.5
+    },
+    {
+     "week": "2026-W44",
+     "value": 134.4
+    },
+    {
+     "week": "2026-W45",
+     "value": 174.9
+    },
+    {
+     "week": "2026-W46",
+     "value": 210.9
+    },
+    {
+     "week": "2026-W47",
+     "value": 230.9
+    },
+    {
+     "week": "2026-W48",
+     "value": 265.3
+    },
+    {
+     "week": "2026-W49",
+     "value": 340.5
+    },
+    {
+     "week": "2026-W50",
+     "value": 482.2
+    },
+    {
+     "week": "2026-W51",
+     "value": 581.0
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "IE",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W44",
+     "value": 6.6
+    },
+    {
+     "week": "2025-W45",
+     "value": 13.3
+    },
+    {
+     "week": "2025-W46",
+     "value": 15.9
+    },
+    {
+     "week": "2025-W47",
+     "value": 23.7
+    },
+    {
+     "week": "2025-W48",
+     "value": 48.3
+    },
+    {
+     "week": "2025-W49",
+     "value": 71.0
+    },
+    {
+     "week": "2025-W50",
+     "value": 105.6
+    },
+    {
+     "week": "2025-W51",
+     "value": 95.2
+    },
+    {
+     "week": "2025-W52",
+     "value": 38.9
+    },
+    {
+     "week": "2026-W01",
+     "value": 60.0
+    },
+    {
+     "week": "2026-W02",
+     "value": 57.5
+    },
+    {
+     "week": "2026-W03",
+     "value": 33.6
+    },
+    {
+     "week": "2026-W04",
+     "value": 28.5
+    },
+    {
+     "week": "2026-W05",
+     "value": 22.8
+    },
+    {
+     "week": "2026-W06",
+     "value": 10.6
+    },
+    {
+     "week": "2026-W07",
+     "value": 10.4
+    },
+    {
+     "week": "2026-W08",
+     "value": 6.8
+    },
+    {
+     "week": "2026-W09",
+     "value": 7.1
+    },
+    {
+     "week": "2026-W10",
+     "value": 4.7
+    },
+    {
+     "week": "2026-W11",
+     "value": 5.7
+    },
+    {
+     "week": "2026-W12",
+     "value": 3.5
+    },
+    {
+     "week": "2026-W13",
+     "value": 4.1
+    },
+    {
+     "week": "2026-W14",
+     "value": 4.9
+    },
+    {
+     "week": "2026-W15",
+     "value": 2.4
+    },
+    {
+     "week": "2026-W16",
+     "value": 3.3
+    },
+    {
+     "week": "2026-W17",
+     "value": 3.6
+    },
+    {
+     "week": "2026-W18",
+     "value": 2.0
+    },
+    {
+     "week": "2026-W19",
+     "value": 1.8
+    },
+    {
+     "week": "2026-W20",
+     "value": 2.9
+    },
+    {
+     "week": "2026-W21",
+     "value": 2.6
+    },
+    {
+     "week": "2026-W22",
+     "value": 1.1
+    },
+    {
+     "week": "2026-W23",
+     "value": 0.5
+    },
+    {
+     "week": "2026-W24",
+     "value": 1.1
+    },
+    {
+     "week": "2026-W25",
+     "value": 2.0
+    },
+    {
+     "week": "2026-W26",
+     "value": 0.9
+    },
+    {
+     "week": "2026-W27",
+     "value": 1.1
+    },
+    {
+     "week": "2026-W28",
+     "value": 1.1
+    },
+    {
+     "week": "2026-W29",
+     "value": 1.1
+    },
+    {
+     "week": "2026-W30",
+     "value": 0.4
+    },
+    {
+     "week": "2026-W31",
+     "value": 0.4
+    },
+    {
+     "week": "2026-W32",
+     "value": 0.7
+    },
+    {
+     "week": "2026-W33",
+     "value": 1.5
+    },
+    {
+     "week": "2026-W34",
+     "value": 0.4
+    },
+    {
+     "week": "2026-W35",
+     "value": 0.7
+    },
+    {
+     "week": "2026-W36",
+     "value": 1.5
+    },
+    {
+     "week": "2026-W37",
+     "value": 4.0
+    },
+    {
+     "week": "2026-W38",
+     "value": 5.1
+    },
+    {
+     "week": "2026-W39",
+     "value": 6.0
+    },
+    {
+     "week": "2026-W40",
+     "value": 8.1
+    },
+    {
+     "week": "2026-W41",
+     "value": 10.2
+    },
+    {
+     "week": "2026-W42",
+     "value": 9.9
+    },
+    {
+     "week": "2026-W43",
+     "value": 8.8
+    },
+    {
+     "week": "2026-W44",
+     "value": 9.9
+    },
+    {
+     "week": "2026-W45",
+     "value": 14.0
+    },
+    {
+     "week": "2026-W46",
+     "value": 11.2
+    },
+    {
+     "week": "2026-W47",
+     "value": 14.4
+    },
+    {
+     "week": "2026-W48",
+     "value": 23.9
+    },
+    {
+     "week": "2026-W49",
+     "value": 30.6
+    },
+    {
+     "week": "2026-W50",
+     "value": 35.0
+    },
+    {
+     "week": "2026-W51",
+     "value": 38.4
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "IS",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W44",
+     "value": 2.3
+    },
+    {
+     "week": "2025-W45",
+     "value": 9.2
+    },
+    {
+     "week": "2025-W46",
+     "value": 11.0
+    },
+    {
+     "week": "2025-W47",
+     "value": 30.0
+    },
+    {
+     "week": "2025-W48",
+     "value": 28.0
+    },
+    {
+     "week": "2025-W49",
+     "value": 37.7
+    },
+    {
+     "week": "2025-W50",
+     "value": 43.1
+    },
+    {
+     "week": "2025-W51",
+     "value": 33.6
+    },
+    {
+     "week": "2025-W52",
+     "value": 12.8
+    },
+    {
+     "week": "2026-W01",
+     "value": 7.4
+    },
+    {
+     "week": "2026-W02",
+     "value": 10.0
+    },
+    {
+     "week": "2026-W03",
+     "value": 4.6
+    },
+    {
+     "week": "2026-W04",
+     "value": 4.6
+    },
+    {
+     "week": "2026-W05",
+     "value": 2.8
+    },
+    {
+     "week": "2026-W06",
+     "value": 2.8
+    },
+    {
+     "week": "2026-W07",
+     "value": 3.6
+    },
+    {
+     "week": "2026-W08",
+     "value": 2.6
+    },
+    {
+     "week": "2026-W09",
+     "value": 1.5
+    },
+    {
+     "week": "2026-W10",
+     "value": 2.3
+    },
+    {
+     "week": "2026-W11",
+     "value": 1.8
+    },
+    {
+     "week": "2026-W12",
+     "value": 3.0
+    },
+    {
+     "week": "2026-W13",
+     "value": 1.0
+    },
+    {
+     "week": "2026-W14",
+     "value": 1.5
+    },
+    {
+     "week": "2026-W15",
+     "value": 3.0
+    },
+    {
+     "week": "2026-W16",
+     "value": 3.0
+    },
+    {
+     "week": "2026-W17",
+     "value": 1.5
+    },
+    {
+     "week": "2026-W18",
+     "value": 1.3
+    },
+    {
+     "week": "2026-W19",
+     "value": 1.0
+    },
+    {
+     "week": "2026-W20",
+     "value": 0.8
+    },
+    {
+     "week": "2026-W21",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W22",
+     "value": 0.5
+    },
+    {
+     "week": "2026-W23",
+     "value": 1.5
+    },
+    {
+     "week": "2026-W24",
+     "value": 0.3
+    },
+    {
+     "week": "2026-W25",
+     "value": 0.3
+    },
+    {
+     "week": "2026-W26",
+     "value": 0.3
+    },
+    {
+     "week": "2026-W27",
+     "value": 0.5
+    },
+    {
+     "week": "2026-W28",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W29",
+     "value": 0.3
+    },
+    {
+     "week": "2026-W30",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W31",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W32",
+     "value": 0.3
+    },
+    {
+     "week": "2026-W33",
+     "value": 0.5
+    },
+    {
+     "week": "2026-W34",
+     "value": 0.5
+    },
+    {
+     "week": "2026-W35",
+     "value": 0.3
+    },
+    {
+     "week": "2026-W36",
+     "value": 0.5
+    },
+    {
+     "week": "2026-W37",
+     "value": 0.3
+    },
+    {
+     "week": "2026-W38",
+     "value": 0.8
+    },
+    {
+     "week": "2026-W39",
+     "value": 1.8
+    },
+    {
+     "week": "2026-W40",
+     "value": 3.6
+    },
+    {
+     "week": "2026-W41",
+     "value": 2.0
+    },
+    {
+     "week": "2026-W42",
+     "value": 2.8
+    },
+    {
+     "week": "2026-W43",
+     "value": 2.3
+    },
+    {
+     "week": "2026-W44",
+     "value": 3.8
+    },
+    {
+     "week": "2026-W45",
+     "value": 5.6
+    },
+    {
+     "week": "2026-W46",
+     "value": 2.3
+    },
+    {
+     "week": "2026-W47",
+     "value": 5.8
+    },
+    {
+     "week": "2026-W48",
+     "value": 7.6
+    },
+    {
+     "week": "2026-W49",
+     "value": 4.6
+    },
+    {
+     "week": "2026-W50",
+     "value": 12.4
+    },
+    {
+     "week": "2026-W51",
+     "value": 9.4
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "IT",
+   "measure": "ARI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W42",
+     "value": 727.3
+    },
+    {
+     "week": "2025-W43",
+     "value": 740.2
+    },
+    {
+     "week": "2025-W44",
+     "value": 758.2
+    },
+    {
+     "week": "2025-W45",
+     "value": 809.6
+    },
+    {
+     "week": "2025-W46",
+     "value": 873.7
+    },
+    {
+     "week": "2025-W47",
+     "value": 965.9
+    },
+    {
+     "week": "2025-W48",
+     "value": 1104.6
+    },
+    {
+     "week": "2025-W49",
+     "value": 1332.9
+    },
+    {
+     "week": "2025-W50",
+     "value": 1519.9
+    },
+    {
+     "week": "2025-W51",
+     "value": 1769.5
+    },
+    {
+     "week": "2025-W52",
+     "value": 1533.0
+    },
+    {
+     "week": "2026-W01",
+     "value": 1540.3
+    },
+    {
+     "week": "2026-W02",
+     "value": 1448.9
+    },
+    {
+     "week": "2026-W03",
+     "value": 1325.8
+    },
+    {
+     "week": "2026-W04",
+     "value": 1195.0
+    },
+    {
+     "week": "2026-W05",
+     "value": 1092.9
+    },
+    {
+     "week": "2026-W06",
+     "value": 1000.9
+    },
+    {
+     "week": "2026-W07",
+     "value": 901.3
+    },
+    {
+     "week": "2026-W08",
+     "value": 801.0
+    },
+    {
+     "week": "2026-W09",
+     "value": 749.2
+    },
+    {
+     "week": "2026-W10",
+     "value": 714.4
+    },
+    {
+     "week": "2026-W11",
+     "value": 652.7
+    },
+    {
+     "week": "2026-W12",
+     "value": 628.6
+    },
+    {
+     "week": "2026-W13",
+     "value": 603.9
+    },
+    {
+     "week": "2026-W14",
+     "value": 541.7
+    },
+    {
+     "week": "2026-W15",
+     "value": 496.6
+    },
+    {
+     "week": "2026-W16",
+     "value": 469.1
+    },
+    {
+     "week": "2026-W17",
+     "value": 424.1
+    },
+    {
+     "week": "2026-W42",
+     "value": 684.2
+    },
+    {
+     "week": "2026-W43",
+     "value": 731.8
+    },
+    {
+     "week": "2026-W44",
+     "value": 781.6
+    },
+    {
+     "week": "2026-W45",
+     "value": 861.1
+    },
+    {
+     "week": "2026-W46",
+     "value": 901.3
+    },
+    {
+     "week": "2026-W47",
+     "value": 968.9
+    },
+    {
+     "week": "2026-W48",
+     "value": 1032.4
+    },
+    {
+     "week": "2026-W49",
+     "value": 1103.6
+    },
+    {
+     "week": "2026-W50",
+     "value": 1195.8
+    },
+    {
+     "week": "2026-W51",
+     "value": 1468.0
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "LT",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W44",
+     "value": 11.3
+    },
+    {
+     "week": "2025-W45",
+     "value": 12.5
+    },
+    {
+     "week": "2025-W46",
+     "value": 8.5
+    },
+    {
+     "week": "2025-W47",
+     "value": 19.7
+    },
+    {
+     "week": "2025-W48",
+     "value": 63.3
+    },
+    {
+     "week": "2025-W49",
+     "value": 202.7
+    },
+    {
+     "week": "2025-W50",
+     "value": 427.9
+    },
+    {
+     "week": "2025-W51",
+     "value": 478.8
+    },
+    {
+     "week": "2025-W52",
+     "value": 365.6
+    },
+    {
+     "week": "2026-W01",
+     "value": 290.3
+    },
+    {
+     "week": "2026-W02",
+     "value": 202.3
+    },
+    {
+     "week": "2026-W03",
+     "value": 256.2
+    },
+    {
+     "week": "2026-W04",
+     "value": 394.0
+    },
+    {
+     "week": "2026-W05",
+     "value": 426.2
+    },
+    {
+     "week": "2026-W06",
+     "value": 317.1
+    },
+    {
+     "week": "2026-W07",
+     "value": 278.4
+    },
+    {
+     "week": "2026-W08",
+     "value": 111.8
+    },
+    {
+     "week": "2026-W09",
+     "value": 82.9
+    },
+    {
+     "week": "2026-W10",
+     "value": 59.2
+    },
+    {
+     "week": "2026-W11",
+     "value": 29.5
+    },
+    {
+     "week": "2026-W12",
+     "value": 17.7
+    },
+    {
+     "week": "2026-W13",
+     "value": 13.5
+    },
+    {
+     "week": "2026-W14",
+     "value": 8.4
+    },
+    {
+     "week": "2026-W15",
+     "value": 4.4
+    },
+    {
+     "week": "2026-W16",
+     "value": 4.7
+    },
+    {
+     "week": "2026-W17",
+     "value": 3.6
+    },
+    {
+     "week": "2026-W18",
+     "value": 3.1
+    },
+    {
+     "week": "2026-W19",
+     "value": 2.7
+    },
+    {
+     "week": "2026-W20",
+     "value": 1.7
+    },
+    {
+     "week": "2026-W21",
+     "value": 1.3
+    },
+    {
+     "week": "2026-W22",
+     "value": 1.5
+    },
+    {
+     "week": "2026-W23",
+     "value": 0.8
+    },
+    {
+     "week": "2026-W24",
+     "value": 0.7
+    },
+    {
+     "week": "2026-W25",
+     "value": 1.0
+    },
+    {
+     "week": "2026-W26",
+     "value": 0.6
+    },
+    {
+     "week": "2026-W27",
+     "value": 0.4
+    },
+    {
+     "week": "2026-W28",
+     "value": 0.6
+    },
+    {
+     "week": "2026-W29",
+     "value": 0.6
+    },
+    {
+     "week": "2026-W30",
+     "value": 0.7
+    },
+    {
+     "week": "2026-W31",
+     "value": 1.1
+    },
+    {
+     "week": "2026-W32",
+     "value": 0.6
+    },
+    {
+     "week": "2026-W33",
+     "value": 0.9
+    },
+    {
+     "week": "2026-W34",
+     "value": 1.1
+    },
+    {
+     "week": "2026-W35",
+     "value": 1.6
+    },
+    {
+     "week": "2026-W36",
+     "value": 1.8
+    },
+    {
+     "week": "2026-W37",
+     "value": 2.5
+    },
+    {
+     "week": "2026-W38",
+     "value": 3.4
+    },
+    {
+     "week": "2026-W39",
+     "value": 2.9
+    },
+    {
+     "week": "2026-W40",
+     "value": 2.4
+    },
+    {
+     "week": "2026-W41",
+     "value": 2.4
+    },
+    {
+     "week": "2026-W42",
+     "value": 2.8
+    },
+    {
+     "week": "2026-W43",
+     "value": 4.5
+    },
+    {
+     "week": "2026-W44",
+     "value": 4.4
+    },
+    {
+     "week": "2026-W45",
+     "value": 3.9
+    },
+    {
+     "week": "2026-W46",
+     "value": 7.4
+    },
+    {
+     "week": "2026-W47",
+     "value": 12.5
+    },
+    {
+     "week": "2026-W48",
+     "value": 17.9
+    },
+    {
+     "week": "2026-W49",
+     "value": 36.6
+    },
+    {
+     "week": "2026-W50",
+     "value": 76.6
+    },
+    {
+     "week": "2026-W51",
+     "value": 106.5
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "LU",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2026-W21",
+     "value": 0.5
+    },
+    {
+     "week": "2026-W23",
+     "value": 0.4
+    },
+    {
+     "week": "2026-W24",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W25",
+     "value": 0.6
+    },
+    {
+     "week": "2026-W26",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W27",
+     "value": 0.8
+    },
+    {
+     "week": "2026-W28",
+     "value": 1.0
+    },
+    {
+     "week": "2026-W29",
+     "value": 0.5
+    },
+    {
+     "week": "2026-W30",
+     "value": 1.4
+    },
+    {
+     "week": "2026-W31",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W32",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W33",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W34",
+     "value": 2.2
+    },
+    {
+     "week": "2026-W35",
+     "value": 1.1
+    },
+    {
+     "week": "2026-W36",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W37",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W38",
+     "value": 0.5
+    },
+    {
+     "week": "2026-W39",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W40",
+     "value": 1.4
+    },
+    {
+     "week": "2026-W41",
+     "value": 2.7
+    },
+    {
+     "week": "2026-W42",
+     "value": 1.3
+    },
+    {
+     "week": "2026-W43",
+     "value": 2.1
+    },
+    {
+     "week": "2026-W44",
+     "value": 1.4
+    },
+    {
+     "week": "2026-W45",
+     "value": 1.3
+    },
+    {
+     "week": "2026-W46",
+     "value": 3.1
+    },
+    {
+     "week": "2026-W47",
+     "value": 1.7
+    },
+    {
+     "week": "2026-W48",
+     "value": 2.9
+    },
+    {
+     "week": "2026-W49",
+     "value": 3.5
+    },
+    {
+     "week": "2026-W50",
+     "value": 5.9
+    },
+    {
+     "week": "2026-W51",
+     "value": 5.1
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "LV",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W06",
+     "value": 312.6
+    },
+    {
+     "week": "2025-W07",
+     "value": 407.3
+    },
+    {
+     "week": "2025-W08",
+     "value": 514.1
+    },
+    {
+     "week": "2025-W09",
+     "value": 648.1
+    },
+    {
+     "week": "2025-W10",
+     "value": 702.6
+    },
+    {
+     "week": "2025-W11",
+     "value": 523.4
+    },
+    {
+     "week": "2025-W12",
+     "value": 430.2
+    },
+    {
+     "week": "2025-W13",
+     "value": 298.3
+    },
+    {
+     "week": "2025-W14",
+     "value": 190.7
+    },
+    {
+     "week": "2025-W15",
+     "value": 136.2
+    },
+    {
+     "week": "2025-W16",
+     "value": 90.3
+    },
+    {
+     "week": "2025-W17",
+     "value": 41.3
+    },
+    {
+     "week": "2025-W18",
+     "value": 26.5
+    },
+    {
+     "week": "2025-W19",
+     "value": 25.8
+    },
+    {
+     "week": "2025-W20",
+     "value": 25.8
+    },
+    {
+     "week": "2025-W40",
+     "value": 9.9
+    },
+    {
+     "week": "2025-W41",
+     "value": 4.2
+    },
+    {
+     "week": "2025-W42",
+     "value": 4.3
+    },
+    {
+     "week": "2025-W43",
+     "value": 5.9
+    },
+    {
+     "week": "2025-W44",
+     "value": 5.9
+    },
+    {
+     "week": "2025-W45",
+     "value": 28.8
+    },
+    {
+     "week": "2025-W46",
+     "value": 45.7
+    },
+    {
+     "week": "2025-W47",
+     "value": 64.8
+    },
+    {
+     "week": "2025-W48",
+     "value": 125.3
+    },
+    {
+     "week": "2025-W49",
+     "value": 332.7
+    },
+    {
+     "week": "2025-W50",
+     "value": 746.0
+    },
+    {
+     "week": "2025-W51",
+     "value": 795.0
+    },
+    {
+     "week": "2025-W52",
+     "value": 432.8
+    },
+    {
+     "week": "2026-W01",
+     "value": 316.4
+    },
+    {
+     "week": "2026-W02",
+     "value": 268.5
+    },
+    {
+     "week": "2026-W03",
+     "value": 303.9
+    },
+    {
+     "week": "2026-W04",
+     "value": 411.9
+    },
+    {
+     "week": "2026-W05",
+     "value": 455.8
+    },
+    {
+     "week": "2026-W06",
+     "value": 311.1
+    },
+    {
+     "week": "2026-W07",
+     "value": 291.9
+    },
+    {
+     "week": "2026-W08",
+     "value": 250.6
+    },
+    {
+     "week": "2026-W09",
+     "value": 190.4
+    },
+    {
+     "week": "2026-W10",
+     "value": 110.6
+    },
+    {
+     "week": "2026-W11",
+     "value": 57.6
+    },
+    {
+     "week": "2026-W12",
+     "value": 34.6
+    },
+    {
+     "week": "2026-W13",
+     "value": 18.1
+    },
+    {
+     "week": "2026-W14",
+     "value": 19.1
+    },
+    {
+     "week": "2026-W15",
+     "value": 7.2
+    },
+    {
+     "week": "2026-W16",
+     "value": 10.1
+    },
+    {
+     "week": "2026-W17",
+     "value": 1.5
+    },
+    {
+     "week": "2026-W18",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W19",
+     "value": 2.9
+    },
+    {
+     "week": "2026-W20",
+     "value": 1.4
+    },
+    {
+     "week": "2026-W40",
+     "value": 3.9
+    },
+    {
+     "week": "2026-W41",
+     "value": 6.4
+    },
+    {
+     "week": "2026-W42",
+     "value": 8.0
+    },
+    {
+     "week": "2026-W43",
+     "value": 9.2
+    },
+    {
+     "week": "2026-W44",
+     "value": 15.0
+    },
+    {
+     "week": "2026-W45",
+     "value": 15.4
+    },
+    {
+     "week": "2026-W46",
+     "value": 29.5
+    },
+    {
+     "week": "2026-W47",
+     "value": 12.8
+    },
+    {
+     "week": "2026-W48",
+     "value": 40.6
+    },
+    {
+     "week": "2026-W49",
+     "value": 59.1
+    },
+    {
+     "week": "2026-W50",
+     "value": 126.9
+    },
+    {
+     "week": "2026-W51",
+     "value": 136.8
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "MT",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W43",
+     "value": 7.6
+    },
+    {
+     "week": "2025-W44",
+     "value": 5.1
+    },
+    {
+     "week": "2025-W45",
+     "value": 6.6
+    },
+    {
+     "week": "2025-W46",
+     "value": 6.9
+    },
+    {
+     "week": "2025-W47",
+     "value": 7.6
+    },
+    {
+     "week": "2025-W48",
+     "value": 8.1
+    },
+    {
+     "week": "2025-W49",
+     "value": 9.9
+    },
+    {
+     "week": "2025-W50",
+     "value": 12.0
+    },
+    {
+     "week": "2025-W51",
+     "value": 16.4
+    },
+    {
+     "week": "2025-W52",
+     "value": 11.7
+    },
+    {
+     "week": "2026-W01",
+     "value": 14.7
+    },
+    {
+     "week": "2026-W02",
+     "value": 10.7
+    },
+    {
+     "week": "2026-W03",
+     "value": 8.2
+    },
+    {
+     "week": "2026-W04",
+     "value": 11.0
+    },
+    {
+     "week": "2026-W05",
+     "value": 10.3
+    },
+    {
+     "week": "2026-W06",
+     "value": 7.6
+    },
+    {
+     "week": "2026-W07",
+     "value": 7.2
+    },
+    {
+     "week": "2026-W08",
+     "value": 6.1
+    },
+    {
+     "week": "2026-W09",
+     "value": 5.8
+    },
+    {
+     "week": "2026-W10",
+     "value": 3.6
+    },
+    {
+     "week": "2026-W11",
+     "value": 4.6
+    },
+    {
+     "week": "2026-W12",
+     "value": 3.3
+    },
+    {
+     "week": "2026-W13",
+     "value": 5.4
+    },
+    {
+     "week": "2026-W14",
+     "value": 4.4
+    },
+    {
+     "week": "2026-W15",
+     "value": 2.8
+    },
+    {
+     "week": "2026-W16",
+     "value": 2.6
+    },
+    {
+     "week": "2026-W17",
+     "value": 3.0
+    },
+    {
+     "week": "2026-W18",
+     "value": 2.8
+    },
+    {
+     "week": "2026-W19",
+     "value": 1.2
+    },
+    {
+     "week": "2026-W20",
+     "value": 0.9
+    },
+    {
+     "week": "2026-W21",
+     "value": 0.5
+    },
+    {
+     "week": "2026-W22",
+     "value": 1.6
+    },
+    {
+     "week": "2026-W23",
+     "value": 3.1
+    },
+    {
+     "week": "2026-W24",
+     "value": 2.4
+    },
+    {
+     "week": "2026-W25",
+     "value": 0.8
+    },
+    {
+     "week": "2026-W26",
+     "value": 1.7
+    },
+    {
+     "week": "2026-W27",
+     "value": 1.0
+    },
+    {
+     "week": "2026-W28",
+     "value": 1.2
+    },
+    {
+     "week": "2026-W29",
+     "value": 1.6
+    },
+    {
+     "week": "2026-W30",
+     "value": 2.8
+    },
+    {
+     "week": "2026-W31",
+     "value": 2.0
+    },
+    {
+     "week": "2026-W32",
+     "value": 4.7
+    },
+    {
+     "week": "2026-W33",
+     "value": 4.6
+    },
+    {
+     "week": "2026-W34",
+     "value": 8.0
+    },
+    {
+     "week": "2026-W35",
+     "value": 7.3
+    },
+    {
+     "week": "2026-W36",
+     "value": 5.9
+    },
+    {
+     "week": "2026-W37",
+     "value": 8.3
+    },
+    {
+     "week": "2026-W38",
+     "value": 9.7
+    },
+    {
+     "week": "2026-W39",
+     "value": 4.7
+    },
+    {
+     "week": "2026-W40",
+     "value": 4.2
+    },
+    {
+     "week": "2026-W41",
+     "value": 7.6
+    },
+    {
+     "week": "2026-W42",
+     "value": 7.2
+    },
+    {
+     "week": "2026-W43",
+     "value": 8.2
+    },
+    {
+     "week": "2026-W44",
+     "value": 5.9
+    },
+    {
+     "week": "2026-W45",
+     "value": 6.2
+    },
+    {
+     "week": "2026-W46",
+     "value": 8.6
+    },
+    {
+     "week": "2026-W47",
+     "value": 6.5
+    },
+    {
+     "week": "2026-W48",
+     "value": 5.8
+    },
+    {
+     "week": "2026-W49",
+     "value": 8.1
+    },
+    {
+     "week": "2026-W50",
+     "value": 12.9
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "NL",
+   "measure": "ARI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W44",
+     "value": 142.4
+    },
+    {
+     "week": "2025-W45",
+     "value": 142.0
+    },
+    {
+     "week": "2025-W46",
+     "value": 145.1
+    },
+    {
+     "week": "2025-W47",
+     "value": 146.7
+    },
+    {
+     "week": "2025-W48",
+     "value": 165.9
+    },
+    {
+     "week": "2025-W49",
+     "value": 176.8
+    },
+    {
+     "week": "2025-W50",
+     "value": 191.0
+    },
+    {
+     "week": "2025-W51",
+     "value": 203.1
+    },
+    {
+     "week": "2025-W52",
+     "value": 132.0
+    },
+    {
+     "week": "2026-W01",
+     "value": 187.1
+    },
+    {
+     "week": "2026-W02",
+     "value": 243.3
+    },
+    {
+     "week": "2026-W03",
+     "value": 215.4
+    },
+    {
+     "week": "2026-W04",
+     "value": 206.5
+    },
+    {
+     "week": "2026-W05",
+     "value": 234.9
+    },
+    {
+     "week": "2026-W06",
+     "value": 266.5
+    },
+    {
+     "week": "2026-W07",
+     "value": 264.9
+    },
+    {
+     "week": "2026-W08",
+     "value": 225.9
+    },
+    {
+     "week": "2026-W09",
+     "value": 241.3
+    },
+    {
+     "week": "2026-W10",
+     "value": 204.6
+    },
+    {
+     "week": "2026-W11",
+     "value": 162.2
+    },
+    {
+     "week": "2026-W12",
+     "value": 150.0
+    },
+    {
+     "week": "2026-W13",
+     "value": 151.3
+    },
+    {
+     "week": "2026-W14",
+     "value": 141.0
+    },
+    {
+     "week": "2026-W15",
+     "value": 124.3
+    },
+    {
+     "week": "2026-W16",
+     "value": 147.2
+    },
+    {
+     "week": "2026-W17",
+     "value": 125.7
+    },
+    {
+     "week": "2026-W18",
+     "value": 103.8
+    },
+    {
+     "week": "2026-W19",
+     "value": 119.6
+    },
+    {
+     "week": "2026-W20",
+     "value": 91.0
+    },
+    {
+     "week": "2026-W21",
+     "value": 110.8
+    },
+    {
+     "week": "2026-W22",
+     "value": 93.0
+    },
+    {
+     "week": "2026-W23",
+     "value": 104.0
+    },
+    {
+     "week": "2026-W24",
+     "value": 100.7
+    },
+    {
+     "week": "2026-W25",
+     "value": 102.6
+    },
+    {
+     "week": "2026-W26",
+     "value": 92.2
+    },
+    {
+     "week": "2026-W27",
+     "value": 94.8
+    },
+    {
+     "week": "2026-W28",
+     "value": 91.8
+    },
+    {
+     "week": "2026-W29",
+     "value": 85.4
+    },
+    {
+     "week": "2026-W30",
+     "value": 81.6
+    },
+    {
+     "week": "2026-W31",
+     "value": 73.5
+    },
+    {
+     "week": "2026-W32",
+     "value": 73.4
+    },
+    {
+     "week": "2026-W33",
+     "value": 73.8
+    },
+    {
+     "week": "2026-W34",
+     "value": 77.5
+    },
+    {
+     "week": "2026-W35",
+     "value": 82.9
+    },
+    {
+     "week": "2026-W36",
+     "value": 98.3
+    },
+    {
+     "week": "2026-W37",
+     "value": 112.7
+    },
+    {
+     "week": "2026-W38",
+     "value": 117.3
+    },
+    {
+     "week": "2026-W39",
+     "value": 122.4
+    },
+    {
+     "week": "2026-W40",
+     "value": 136.9
+    },
+    {
+     "week": "2026-W41",
+     "value": 134.0
+    },
+    {
+     "week": "2026-W42",
+     "value": 139.0
+    },
+    {
+     "week": "2026-W43",
+     "value": 134.8
+    },
+    {
+     "week": "2026-W44",
+     "value": 144.7
+    },
+    {
+     "week": "2026-W45",
+     "value": 154.3
+    },
+    {
+     "week": "2026-W46",
+     "value": 160.3
+    },
+    {
+     "week": "2026-W47",
+     "value": 177.9
+    },
+    {
+     "week": "2026-W48",
+     "value": 174.0
+    },
+    {
+     "week": "2026-W49",
+     "value": 208.6
+    },
+    {
+     "week": "2026-W50",
+     "value": 229.4
+    },
+    {
+     "week": "2026-W51",
+     "value": 227.1
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "NO",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W43",
+     "value": 23.4
+    },
+    {
+     "week": "2025-W44",
+     "value": 25.9
+    },
+    {
+     "week": "2025-W45",
+     "value": 33.9
+    },
+    {
+     "week": "2025-W46",
+     "value": 36.1
+    },
+    {
+     "week": "2025-W47",
+     "value": 47.0
+    },
+    {
+     "week": "2025-W48",
+     "value": 70.3
+    },
+    {
+     "week": "2025-W49",
+     "value": 100.7
+    },
+    {
+     "week": "2025-W50",
+     "value": 146.3
+    },
+    {
+     "week": "2025-W51",
+     "value": 165.6
+    },
+    {
+     "week": "2025-W52",
+     "value": 59.7
+    },
+    {
+     "week": "2026-W01",
+     "value": 71.1
+    },
+    {
+     "week": "2026-W02",
+     "value": 115.6
+    },
+    {
+     "week": "2026-W03",
+     "value": 89.6
+    },
+    {
+     "week": "2026-W04",
+     "value": 78.5
+    },
+    {
+     "week": "2026-W05",
+     "value": 75.6
+    },
+    {
+     "week": "2026-W06",
+     "value": 76.9
+    },
+    {
+     "week": "2026-W07",
+     "value": 76.0
+    },
+    {
+     "week": "2026-W08",
+     "value": 66.8
+    },
+    {
+     "week": "2026-W09",
+     "value": 58.6
+    },
+    {
+     "week": "2026-W10",
+     "value": 45.4
+    },
+    {
+     "week": "2026-W11",
+     "value": 35.3
+    },
+    {
+     "week": "2026-W12",
+     "value": 31.2
+    },
+    {
+     "week": "2026-W13",
+     "value": 25.5
+    },
+    {
+     "week": "2026-W14",
+     "value": 9.0
+    },
+    {
+     "week": "2026-W15",
+     "value": 16.6
+    },
+    {
+     "week": "2026-W16",
+     "value": 17.9
+    },
+    {
+     "week": "2026-W17",
+     "value": 13.7
+    },
+    {
+     "week": "2026-W18",
+     "value": 11.2
+    },
+    {
+     "week": "2026-W19",
+     "value": 11.7
+    },
+    {
+     "week": "2026-W20",
+     "value": 9.7
+    },
+    {
+     "week": "2026-W21",
+     "value": 12.1
+    },
+    {
+     "week": "2026-W22",
+     "value": 9.4
+    },
+    {
+     "week": "2026-W23",
+     "value": 10.3
+    },
+    {
+     "week": "2026-W24",
+     "value": 10.1
+    },
+    {
+     "week": "2026-W25",
+     "value": 9.7
+    },
+    {
+     "week": "2026-W26",
+     "value": 8.4
+    },
+    {
+     "week": "2026-W27",
+     "value": 6.9
+    },
+    {
+     "week": "2026-W28",
+     "value": 6.6
+    },
+    {
+     "week": "2026-W29",
+     "value": 5.9
+    },
+    {
+     "week": "2026-W30",
+     "value": 5.5
+    },
+    {
+     "week": "2026-W31",
+     "value": 6.3
+    },
+    {
+     "week": "2026-W32",
+     "value": 7.6
+    },
+    {
+     "week": "2026-W33",
+     "value": 8.3
+    },
+    {
+     "week": "2026-W34",
+     "value": 9.3
+    },
+    {
+     "week": "2026-W35",
+     "value": 11.6
+    },
+    {
+     "week": "2026-W36",
+     "value": 12.8
+    },
+    {
+     "week": "2026-W37",
+     "value": 15.3
+    },
+    {
+     "week": "2026-W38",
+     "value": 15.6
+    },
+    {
+     "week": "2026-W39",
+     "value": 17.5
+    },
+    {
+     "week": "2026-W40",
+     "value": 17.5
+    },
+    {
+     "week": "2026-W41",
+     "value": 17.4
+    },
+    {
+     "week": "2026-W42",
+     "value": 18.7
+    },
+    {
+     "week": "2026-W43",
+     "value": 21.8
+    },
+    {
+     "week": "2026-W44",
+     "value": 23.1
+    },
+    {
+     "week": "2026-W45",
+     "value": 27.9
+    },
+    {
+     "week": "2026-W46",
+     "value": 34.2
+    },
+    {
+     "week": "2026-W47",
+     "value": 46.1
+    },
+    {
+     "week": "2026-W48",
+     "value": 61.2
+    },
+    {
+     "week": "2026-W50",
+     "value": 107.5
+    },
+    {
+     "week": "2026-W51",
+     "value": 107.2
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "PL",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W44",
+     "value": 260.6
+    },
+    {
+     "week": "2025-W45",
+     "value": 259.0
+    },
+    {
+     "week": "2025-W46",
+     "value": 210.1
+    },
+    {
+     "week": "2025-W47",
+     "value": 235.0
+    },
+    {
+     "week": "2025-W48",
+     "value": 265.6
+    },
+    {
+     "week": "2025-W49",
+     "value": 291.0
+    },
+    {
+     "week": "2025-W50",
+     "value": 361.4
+    },
+    {
+     "week": "2025-W51",
+     "value": 356.6
+    },
+    {
+     "week": "2025-W52",
+     "value": 187.9
+    },
+    {
+     "week": "2026-W01",
+     "value": 268.5
+    },
+    {
+     "week": "2026-W02",
+     "value": 268.5
+    },
+    {
+     "week": "2026-W03",
+     "value": 339.4
+    },
+    {
+     "week": "2026-W04",
+     "value": 515.9
+    },
+    {
+     "week": "2026-W05",
+     "value": 684.4
+    },
+    {
+     "week": "2026-W06",
+     "value": 784.3
+    },
+    {
+     "week": "2026-W07",
+     "value": 628.4
+    },
+    {
+     "week": "2026-W08",
+     "value": 485.0
+    },
+    {
+     "week": "2026-W09",
+     "value": 383.5
+    },
+    {
+     "week": "2026-W10",
+     "value": 326.5
+    },
+    {
+     "week": "2026-W11",
+     "value": 330.5
+    },
+    {
+     "week": "2026-W12",
+     "value": 310.5
+    },
+    {
+     "week": "2026-W13",
+     "value": 289.9
+    },
+    {
+     "week": "2026-W14",
+     "value": 339.1
+    },
+    {
+     "week": "2026-W15",
+     "value": 224.1
+    },
+    {
+     "week": "2026-W16",
+     "value": 225.8
+    },
+    {
+     "week": "2026-W17",
+     "value": 298.2
+    },
+    {
+     "week": "2026-W18",
+     "value": 191.1
+    },
+    {
+     "week": "2026-W19",
+     "value": 207.4
+    },
+    {
+     "week": "2026-W20",
+     "value": 196.7
+    },
+    {
+     "week": "2026-W21",
+     "value": 219.2
+    },
+    {
+     "week": "2026-W22",
+     "value": 197.2
+    },
+    {
+     "week": "2026-W23",
+     "value": 150.9
+    },
+    {
+     "week": "2026-W24",
+     "value": 149.9
+    },
+    {
+     "week": "2026-W25",
+     "value": 144.3
+    },
+    {
+     "week": "2026-W26",
+     "value": 121.5
+    },
+    {
+     "week": "2026-W27",
+     "value": 115.0
+    },
+    {
+     "week": "2026-W28",
+     "value": 99.1
+    },
+    {
+     "week": "2026-W29",
+     "value": 97.7
+    },
+    {
+     "week": "2026-W30",
+     "value": 110.8
+    },
+    {
+     "week": "2026-W31",
+     "value": 99.4
+    },
+    {
+     "week": "2026-W32",
+     "value": 84.3
+    },
+    {
+     "week": "2026-W33",
+     "value": 75.6
+    },
+    {
+     "week": "2026-W34",
+     "value": 75.1
+    },
+    {
+     "week": "2026-W35",
+     "value": 85.7
+    },
+    {
+     "week": "2026-W36",
+     "value": 94.7
+    },
+    {
+     "week": "2026-W37",
+     "value": 198.5
+    },
+    {
+     "week": "2026-W38",
+     "value": 235.1
+    },
+    {
+     "week": "2026-W39",
+     "value": 322.5
+    },
+    {
+     "week": "2026-W40",
+     "value": 325.7
+    },
+    {
+     "week": "2026-W41",
+     "value": 294.8
+    },
+    {
+     "week": "2026-W42",
+     "value": 266.0
+    },
+    {
+     "week": "2026-W43",
+     "value": 287.1
+    },
+    {
+     "week": "2026-W44",
+     "value": 296.0
+    },
+    {
+     "week": "2026-W45",
+     "value": 272.3
+    },
+    {
+     "week": "2026-W46",
+     "value": 288.1
+    },
+    {
+     "week": "2026-W47",
+     "value": 293.3
+    },
+    {
+     "week": "2026-W48",
+     "value": 297.4
+    },
+    {
+     "week": "2026-W49",
+     "value": 324.1
+    },
+    {
+     "week": "2026-W50",
+     "value": 360.1
+    },
+    {
+     "week": "2026-W51",
+     "value": 524.6
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "RO",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W18",
+     "value": 6.2
+    },
+    {
+     "week": "2025-W19",
+     "value": 0.5
+    },
+    {
+     "week": "2025-W20",
+     "value": 0.5
+    },
+    {
+     "week": "2025-W21",
+     "value": 0.5
+    },
+    {
+     "week": "2025-W22",
+     "value": 0.5
+    },
+    {
+     "week": "2025-W23",
+     "value": 0.7
+    },
+    {
+     "week": "2025-W24",
+     "value": 0.7
+    },
+    {
+     "week": "2025-W25",
+     "value": 1.9
+    },
+    {
+     "week": "2025-W26",
+     "value": 0.2
+    },
+    {
+     "week": "2025-W27",
+     "value": 0.0
+    },
+    {
+     "week": "2025-W28",
+     "value": 1.2
+    },
+    {
+     "week": "2025-W29",
+     "value": 0.0
+    },
+    {
+     "week": "2025-W30",
+     "value": 0.5
+    },
+    {
+     "week": "2025-W31",
+     "value": 0.0
+    },
+    {
+     "week": "2025-W32",
+     "value": 0.0
+    },
+    {
+     "week": "2025-W33",
+     "value": 0.0
+    },
+    {
+     "week": "2025-W34",
+     "value": 0.0
+    },
+    {
+     "week": "2025-W35",
+     "value": 2.1
+    },
+    {
+     "week": "2025-W36",
+     "value": 0.0
+    },
+    {
+     "week": "2025-W37",
+     "value": 1.2
+    },
+    {
+     "week": "2025-W38",
+     "value": 0.0
+    },
+    {
+     "week": "2025-W39",
+     "value": 3.3
+    },
+    {
+     "week": "2025-W40",
+     "value": 0.9
+    },
+    {
+     "week": "2025-W41",
+     "value": 0.4
+    },
+    {
+     "week": "2025-W42",
+     "value": 0.9
+    },
+    {
+     "week": "2025-W43",
+     "value": 1.4
+    },
+    {
+     "week": "2025-W44",
+     "value": 1.4
+    },
+    {
+     "week": "2025-W45",
+     "value": 2.9
+    },
+    {
+     "week": "2025-W46",
+     "value": 1.6
+    },
+    {
+     "week": "2025-W47",
+     "value": 4.3
+    },
+    {
+     "week": "2025-W48",
+     "value": 7.9
+    },
+    {
+     "week": "2025-W49",
+     "value": 6.9
+    },
+    {
+     "week": "2025-W50",
+     "value": 18.5
+    },
+    {
+     "week": "2025-W51",
+     "value": 34.1
+    },
+    {
+     "week": "2025-W52",
+     "value": 29.1
+    },
+    {
+     "week": "2026-W01",
+     "value": 23.6
+    },
+    {
+     "week": "2026-W02",
+     "value": 20.3
+    },
+    {
+     "week": "2026-W03",
+     "value": 27.7
+    },
+    {
+     "week": "2026-W04",
+     "value": 37.7
+    },
+    {
+     "week": "2026-W05",
+     "value": 45.4
+    },
+    {
+     "week": "2026-W06",
+     "value": 20.0
+    },
+    {
+     "week": "2026-W07",
+     "value": 21.2
+    },
+    {
+     "week": "2026-W08",
+     "value": 18.2
+    },
+    {
+     "week": "2026-W09",
+     "value": 11.8
+    },
+    {
+     "week": "2026-W10",
+     "value": 20.5
+    },
+    {
+     "week": "2026-W11",
+     "value": 12.5
+    },
+    {
+     "week": "2026-W12",
+     "value": 10.1
+    },
+    {
+     "week": "2026-W13",
+     "value": 14.9
+    },
+    {
+     "week": "2026-W14",
+     "value": 9.5
+    },
+    {
+     "week": "2026-W15",
+     "value": 3.2
+    },
+    {
+     "week": "2026-W16",
+     "value": 5.1
+    },
+    {
+     "week": "2026-W17",
+     "value": 3.8
+    },
+    {
+     "week": "2026-W18",
+     "value": 1.8
+    },
+    {
+     "week": "2026-W21",
+     "value": 1.3
+    },
+    {
+     "week": "2026-W22",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W23",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W48",
+     "value": 5.2
+    },
+    {
+     "week": "2026-W49",
+     "value": 2.6
+    },
+    {
+     "week": "2026-W50",
+     "value": 7.5
+    },
+    {
+     "week": "2026-W51",
+     "value": 20.9
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "SI",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W44",
+     "value": 7.6
+    },
+    {
+     "week": "2025-W45",
+     "value": 3.2
+    },
+    {
+     "week": "2025-W46",
+     "value": 13.2
+    },
+    {
+     "week": "2025-W47",
+     "value": 75.0
+    },
+    {
+     "week": "2025-W48",
+     "value": 125.8
+    },
+    {
+     "week": "2025-W49",
+     "value": 455.7
+    },
+    {
+     "week": "2025-W50",
+     "value": 521.6
+    },
+    {
+     "week": "2025-W51",
+     "value": 438.4
+    },
+    {
+     "week": "2025-W52",
+     "value": 284.6
+    },
+    {
+     "week": "2026-W01",
+     "value": 163.4
+    },
+    {
+     "week": "2026-W02",
+     "value": 117.2
+    },
+    {
+     "week": "2026-W03",
+     "value": 55.6
+    },
+    {
+     "week": "2026-W04",
+     "value": 21.6
+    },
+    {
+     "week": "2026-W05",
+     "value": 11.6
+    },
+    {
+     "week": "2026-W06",
+     "value": 5.7
+    },
+    {
+     "week": "2026-W07",
+     "value": 5.6
+    },
+    {
+     "week": "2026-W08",
+     "value": 2.5
+    },
+    {
+     "week": "2026-W09",
+     "value": 30.9
+    },
+    {
+     "week": "2026-W10",
+     "value": 3.3
+    },
+    {
+     "week": "2026-W11",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W12",
+     "value": 2.4
+    },
+    {
+     "week": "2026-W13",
+     "value": 2.4
+    },
+    {
+     "week": "2026-W14",
+     "value": 3.7
+    },
+    {
+     "week": "2026-W15",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W16",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W17",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W18",
+     "value": 1.6
+    },
+    {
+     "week": "2026-W19",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W20",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W21",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W22",
+     "value": 0.6
+    },
+    {
+     "week": "2026-W23",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W24",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W25",
+     "value": 1.7
+    },
+    {
+     "week": "2026-W26",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W27",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W28",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W29",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W30",
+     "value": 0.8
+    },
+    {
+     "week": "2026-W31",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W32",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W33",
+     "value": 0.9
+    },
+    {
+     "week": "2026-W34",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W35",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W36",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W37",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W38",
+     "value": 0.7
+    },
+    {
+     "week": "2026-W39",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W40",
+     "value": 1.1
+    },
+    {
+     "week": "2026-W41",
+     "value": 1.1
+    },
+    {
+     "week": "2026-W42",
+     "value": 0.0
+    },
+    {
+     "week": "2026-W43",
+     "value": 11.8
+    },
+    {
+     "week": "2026-W44",
+     "value": 2.4
+    },
+    {
+     "week": "2026-W45",
+     "value": 6.6
+    },
+    {
+     "week": "2026-W46",
+     "value": 5.6
+    },
+    {
+     "week": "2026-W47",
+     "value": 13.3
+    },
+    {
+     "week": "2026-W48",
+     "value": 11.2
+    },
+    {
+     "week": "2026-W49",
+     "value": 30.3
+    },
+    {
+     "week": "2026-W50",
+     "value": 23.7
+    },
+    {
+     "week": "2026-W51",
+     "value": 73.7
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "SK",
+   "measure": "ILI",
+   "unit": "per100k",
+   "points": [
+    {
+     "week": "2025-W44",
+     "value": 167.9
+    },
+    {
+     "week": "2025-W45",
+     "value": 161.4
+    },
+    {
+     "week": "2025-W46",
+     "value": 161.1
+    },
+    {
+     "week": "2025-W47",
+     "value": 166.7
+    },
+    {
+     "week": "2025-W48",
+     "value": 177.3
+    },
+    {
+     "week": "2025-W49",
+     "value": 175.5
+    },
+    {
+     "week": "2025-W50",
+     "value": 268.3
+    },
+    {
+     "week": "2025-W51",
+     "value": 332.9
+    },
+    {
+     "week": "2025-W52",
+     "value": 115.6
+    },
+    {
+     "week": "2026-W01",
+     "value": 143.7
+    },
+    {
+     "week": "2026-W02",
+     "value": 232.9
+    },
+    {
+     "week": "2026-W03",
+     "value": 258.3
+    },
+    {
+     "week": "2026-W04",
+     "value": 288.4
+    },
+    {
+     "week": "2026-W05",
+     "value": 365.1
+    },
+    {
+     "week": "2026-W06",
+     "value": 338.4
+    },
+    {
+     "week": "2026-W07",
+     "value": 327.3
+    },
+    {
+     "week": "2026-W08",
+     "value": 294.7
+    },
+    {
+     "week": "2026-W09",
+     "value": 240.8
+    },
+    {
+     "week": "2026-W10",
+     "value": 190.2
+    },
+    {
+     "week": "2026-W11",
+     "value": 155.6
+    },
+    {
+     "week": "2026-W12",
+     "value": 166.5
+    },
+    {
+     "week": "2026-W13",
+     "value": 166.7
+    },
+    {
+     "week": "2026-W14",
+     "value": 111.8
+    },
+    {
+     "week": "2026-W15",
+     "value": 113.7
+    },
+    {
+     "week": "2026-W16",
+     "value": 134.3
+    },
+    {
+     "week": "2026-W17",
+     "value": 125.5
+    },
+    {
+     "week": "2026-W18",
+     "value": 106.5
+    },
+    {
+     "week": "2026-W19",
+     "value": 102.5
+    },
+    {
+     "week": "2026-W20",
+     "value": 98.8
+    },
+    {
+     "week": "2026-W21",
+     "value": 89.1
+    },
+    {
+     "week": "2026-W22",
+     "value": 95.9
+    },
+    {
+     "week": "2026-W23",
+     "value": 80.9
+    },
+    {
+     "week": "2026-W24",
+     "value": 84.0
+    },
+    {
+     "week": "2026-W25",
+     "value": 73.9
+    },
+    {
+     "week": "2026-W26",
+     "value": 66.0
+    },
+    {
+     "week": "2026-W27",
+     "value": 47.8
+    },
+    {
+     "week": "2026-W28",
+     "value": 43.8
+    },
+    {
+     "week": "2026-W29",
+     "value": 32.2
+    },
+    {
+     "week": "2026-W30",
+     "value": 34.4
+    },
+    {
+     "week": "2026-W31",
+     "value": 35.5
+    },
+    {
+     "week": "2026-W32",
+     "value": 28.5
+    },
+    {
+     "week": "2026-W33",
+     "value": 31.7
+    },
+    {
+     "week": "2026-W34",
+     "value": 42.5
+    },
+    {
+     "week": "2026-W35",
+     "value": 40.4
+    },
+    {
+     "week": "2026-W36",
+     "value": 45.6
+    },
+    {
+     "week": "2026-W37",
+     "value": 63.2
+    },
+    {
+     "week": "2026-W38",
+     "value": 101.7
+    },
+    {
+     "week": "2026-W39",
+     "value": 113.3
+    },
+    {
+     "week": "2026-W40",
+     "value": 109.5
+    },
+    {
+     "week": "2026-W41",
+     "value": 129.4
+    },
+    {
+     "week": "2026-W42",
+     "value": 150.2
+    },
+    {
+     "week": "2026-W43",
+     "value": 159.6
+    },
+    {
+     "week": "2026-W44",
+     "value": 142.2
+    },
+    {
+     "week": "2026-W45",
+     "value": 182.4
+    },
+    {
+     "week": "2026-W46",
+     "value": 161.3
+    },
+    {
+     "week": "2026-W47",
+     "value": 170.5
+    },
+    {
+     "week": "2026-W48",
+     "value": 203.2
+    },
+    {
+     "week": "2026-W49",
+     "value": 207.7
+    },
+    {
+     "week": "2026-W50",
+     "value": 269.9
+    },
+    {
+     "week": "2026-W51",
+     "value": 333.4
+    }
+   ],
+   "source": "ECDC"
+  },
+  {
+   "country": "US",
+   "measure": "ED",
+   "unit": "percent",
+   "points": [
+    {
+     "week": "2025-W45",
+     "value": 0.92
+    },
+    {
+     "week": "2025-W46",
+     "value": 1.15
+    },
+    {
+     "week": "2025-W47",
+     "value": 1.61
+    },
+    {
+     "week": "2025-W48",
+     "value": 2.19
+    },
+    {
+     "week": "2025-W49",
+     "value": 2.52
+    },
+    {
+     "week": "2025-W50",
+     "value": 4.09
+    },
+    {
+     "week": "2025-W51",
+     "value": 7.16
+    },
+    {
+     "week": "2025-W52",
+     "value": 10.15
+    },
+    {
+     "week": "2026-W01",
+     "value": 7.51
+    },
+    {
+     "week": "2026-W02",
+     "value": 5.18
+    },
+    {
+     "week": "2026-W03",
+     "value": 4.45
+    },
+    {
+     "week": "2026-W04",
+     "value": 4.82
+    },
+    {
+     "week": "2026-W05",
+     "value": 4.58
+    },
+    {
+     "week": "2026-W06",
+     "value": 4.58
+    },
+    {
+     "week": "2026-W07",
+     "value": 4.77
+    },
+    {
+     "week": "2026-W08",
+     "value": 4.39
+    },
+    {
+     "week": "2026-W09",
+     "value": 3.73
+    },
+    {
+     "week": "2026-W10",
+     "value": 3.46
+    },
+    {
+     "week": "2026-W11",
+     "value": 2.81
+    },
+    {
+     "week": "2026-W12",
+     "value": 2.35
+    },
+    {
+     "week": "2026-W13",
+     "value": 2.01
+    },
+    {
+     "week": "2026-W14",
+     "value": 1.67
+    },
+    {
+     "week": "2026-W15",
+     "value": 1.26
+    },
+    {
+     "week": "2026-W16",
+     "value": 0.93
+    },
+    {
+     "week": "2026-W17",
+     "value": 0.73
+    },
+    {
+     "week": "2026-W18",
+     "value": 0.62
+    },
+    {
+     "week": "2026-W19",
+     "value": 0.55
+    },
+    {
+     "week": "2026-W20",
+     "value": 0.48
+    },
+    {
+     "week": "2026-W21",
+     "value": 0.42
+    },
+    {
+     "week": "2026-W22",
+     "value": 0.37
+    },
+    {
+     "week": "2026-W23",
+     "value": 0.32
+    },
+    {
+     "week": "2026-W24",
+     "value": 0.27
+    },
+    {
+     "week": "2026-W25",
+     "value": 0.25
+    },
+    {
+     "week": "2026-W26",
+     "value": 0.24
+    },
+    {
+     "week": "2026-W27",
+     "value": 0.25
+    },
+    {
+     "week": "2026-W28",
+     "value": 0.25
+    },
+    {
+     "week": "2026-W29",
+     "value": 0.28
+    },
+    {
+     "week": "2026-W30",
+     "value": 0.32
+    },
+    {
+     "week": "2026-W31",
+     "value": 0.38
+    },
+    {
+     "week": "2026-W32",
+     "value": 0.44
+    },
+    {
+     "week": "2026-W33",
+     "value": 0.53
+    },
+    {
+     "week": "2026-W34",
+     "value": 0.7
+    },
+    {
+     "week": "2026-W35",
+     "value": 0.84
+    },
+    {
+     "week": "2026-W36",
+     "value": 0.87
+    },
+    {
+     "week": "2026-W37",
+     "value": 0.94
+    },
+    {
+     "week": "2026-W38",
+     "value": 0.95
+    },
+    {
+     "week": "2026-W39",
+     "value": 1.06
+    },
+    {
+     "week": "2026-W40",
+     "value": 1.18
+    },
+    {
+     "week": "2026-W41",
+     "value": 1.35
+    },
+    {
+     "week": "2026-W42",
+     "value": 1.51
+    },
+    {
+     "week": "2026-W43",
+     "value": 1.88
+    },
+    {
+     "week": "2026-W44",
+     "value": 2.44
+    },
+    {
+     "week": "2026-W45",
+     "value": 2.97
+    },
+    {
+     "week": "2026-W46",
+     "value": 3.25
+    },
+    {
+     "week": "2026-W47",
+     "value": 4.0
+    },
+    {
+     "week": "2026-W48",
+     "value": 4.9
+    },
+    {
+     "week": "2026-W49",
+     "value": 4.77
+    },
+    {
+     "week": "2026-W50",
+     "value": 4.93
+    }
+   ],
+   "source": "CDC"
+  }
+ ]
+}

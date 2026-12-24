@@ -1,0 +1,4 @@
+{
+  "2026-eip-00026": {"exclude": ["CH"], "why": "Switzerland only received a medical evacuation"},
+  "2024-irv-00003": {"noFigures": true, "why": "The matching sentence covers two months, not the whole event"}
+}

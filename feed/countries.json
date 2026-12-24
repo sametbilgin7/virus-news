@@ -1,0 +1,1954 @@
+{
+"AD": {
+"match": [
+"Andorra"
+],
+"lat": 42.55,
+"lon": 1.54,
+"region": "Europe",
+"cdc": "andorra"
+},
+"AE": {
+"match": [
+"United Arab Emirates",
+"UAE"
+],
+"lat": 23.47,
+"lon": 54.55,
+"region": "Asia",
+"cdc": "united-arab-emirates"
+},
+"AF": {
+"match": [
+"Afghanistan"
+],
+"lat": 34.16,
+"lon": 66.5,
+"region": "Asia",
+"cdc": "afghanistan"
+},
+"AG": {
+"match": [
+"Antigua and Barbuda"
+],
+"lat": 17.35,
+"lon": -61.79,
+"region": "North America",
+"cdc": "antigua-and-barbuda"
+},
+"AL": {
+"match": [
+"Albania"
+],
+"lat": 40.65,
+"lon": 20.11,
+"region": "Europe",
+"cdc": "albania"
+},
+"AM": {
+"match": [
+"Armenia"
+],
+"lat": 40.46,
+"lon": 44.8,
+"region": "Asia",
+"cdc": "armenia"
+},
+"AO": {
+"match": [
+"Angola"
+],
+"lat": -12.18,
+"lon": 17.98,
+"region": "Africa",
+"cdc": "angola"
+},
+"AR": {
+"match": [
+"Argentina"
+],
+"lat": -33.5,
+"lon": -64.17,
+"region": "South America",
+"cdc": "argentina"
+},
+"AT": {
+"match": [
+"Austria"
+],
+"lat": 47.52,
+"lon": 14.13,
+"region": "Europe",
+"cdc": "austria"
+},
+"AU": {
+"match": [
+"Australia"
+],
+"lat": -24.13,
+"lon": 134.05,
+"region": "Oceania",
+"cdc": "australia"
+},
+"AW": {
+"match": [
+"Aruba"
+],
+"lat": 12.52,
+"lon": -69.97,
+"region": "North America",
+"cdc": "aruba"
+},
+"AX": {
+"match": [
+"Åland",
+"Åland Islands"
+],
+"lat": 60.16,
+"lon": 19.87,
+"region": "Europe"
+},
+"AZ": {
+"match": [
+"Azerbaijan"
+],
+"lat": 40.4,
+"lon": 47.21,
+"region": "Asia",
+"cdc": "azerbaijan"
+},
+"BA": {
+"match": [
+"Bosnia and Herzegovina"
+],
+"lat": 44.09,
+"lon": 18.07,
+"region": "Europe",
+"cdc": "bosnia-and-herzegovina"
+},
+"BB": {
+"match": [
+"Barbados"
+],
+"lat": 13.16,
+"lon": -59.57,
+"region": "North America",
+"cdc": "barbados"
+},
+"BD": {
+"match": [
+"Bangladesh"
+],
+"lat": 24.21,
+"lon": 89.68,
+"region": "Asia",
+"cdc": "bangladesh"
+},
+"BE": {
+"match": [
+"Belgium"
+],
+"lat": 50.79,
+"lon": 4.8,
+"region": "Europe",
+"cdc": "belgium"
+},
+"BF": {
+"match": [
+"Burkina Faso"
+],
+"lat": 12.67,
+"lon": -1.36,
+"region": "Africa",
+"cdc": "burkina-faso"
+},
+"BG": {
+"match": [
+"Bulgaria"
+],
+"lat": 42.51,
+"lon": 25.16,
+"region": "Europe",
+"cdc": "bulgaria"
+},
+"BH": {
+"match": [
+"Bahrain"
+],
+"lat": 26.06,
+"lon": 50.55,
+"region": "Asia",
+"cdc": "bahrain"
+},
+"BI": {
+"match": [
+"Burundi"
+],
+"lat": -3.33,
+"lon": 29.92,
+"region": "Africa",
+"cdc": "burundi"
+},
+"BJ": {
+"match": [
+"Benin"
+],
+"lat": 10.32,
+"lon": 2.35,
+"region": "Africa",
+"cdc": "benin"
+},
+"BN": {
+"match": [
+"Brunei",
+"Brunei Darussalam"
+],
+"lat": 4.45,
+"lon": 114.55,
+"region": "Asia",
+"cdc": "brunei"
+},
+"BO": {
+"match": [
+"Bolivia"
+],
+"lat": -16.67,
+"lon": -64.59,
+"region": "South America",
+"cdc": "bolivia"
+},
+"BR": {
+"match": [
+"Brazil"
+],
+"lat": -12.1,
+"lon": -49.56,
+"region": "South America",
+"cdc": "brazil"
+},
+"BS": {
+"match": [
+"Bahamas"
+],
+"lat": 26.4,
+"lon": -77.15,
+"region": "North America",
+"cdc": "the-bahamas"
+},
+"BT": {
+"match": [
+"Bhutan"
+],
+"lat": 27.54,
+"lon": 90.04,
+"region": "Asia",
+"cdc": "bhutan"
+},
+"BW": {
+"match": [
+"Botswana"
+],
+"lat": -22.1,
+"lon": 24.18,
+"region": "Africa",
+"cdc": "botswana"
+},
+"BY": {
+"match": [
+"Belarus"
+],
+"lat": 53.82,
+"lon": 28.42,
+"region": "Europe",
+"cdc": "belarus"
+},
+"BZ": {
+"match": [
+"Belize"
+],
+"lat": 17.2,
+"lon": -88.71,
+"region": "North America",
+"cdc": "belize"
+},
+"CA": {
+"match": [
+"Canada"
+],
+"lat": 60.32,
+"lon": -101.91,
+"region": "North America",
+"cdc": "canada"
+},
+"CD": {
+"match": [
+"Democratic Republic of the Congo",
+"DRC"
+],
+"lat": -1.86,
+"lon": 23.46,
+"region": "Africa",
+"cdc": "democratic-republic-of-congo"
+},
+"CF": {
+"match": [
+"Central African Republic"
+],
+"lat": 6.99,
+"lon": 20.91,
+"region": "Africa",
+"cdc": "central-african-republic"
+},
+"CG": {
+"match": [
+"Republic of the Congo",
+"Congo Republic"
+],
+"lat": 0.14,
+"lon": 15.9,
+"region": "Africa"
+},
+"CH": {
+"match": [
+"Switzerland"
+],
+"lat": 46.72,
+"lon": 7.46,
+"region": "Europe",
+"cdc": "switzerland"
+},
+"CI": {
+"match": [
+"Côte d'Ivoire",
+"Côte d’Ivoire",
+"Ivory Coast"
+],
+"lat": 7.49,
+"lon": -5.57,
+"region": "Africa",
+"cdc": "ivory-coast"
+},
+"CL": {
+"match": [
+"Chile"
+],
+"lat": -38.15,
+"lon": -72.32,
+"region": "South America",
+"cdc": "chile"
+},
+"CM": {
+"match": [
+"Cameroon"
+],
+"lat": 4.59,
+"lon": 12.47,
+"region": "Africa",
+"cdc": "cameroon"
+},
+"CN": {
+"match": [
+"China"
+],
+"lat": 32.5,
+"lon": 106.34,
+"region": "Asia",
+"cdc": "china"
+},
+"CO": {
+"match": [
+"Colombia"
+],
+"lat": 3.37,
+"lon": -73.17,
+"region": "South America",
+"cdc": "colombia"
+},
+"CR": {
+"match": [
+"Costa Rica"
+],
+"lat": 10.07,
+"lon": -84.08,
+"region": "North America",
+"cdc": "costa-rica"
+},
+"CU": {
+"match": [
+"Cuba"
+],
+"lat": 21.33,
+"lon": -77.98,
+"region": "North America",
+"cdc": "cuba"
+},
+"CV": {
+"match": [
+"Cabo Verde",
+"Cape Verde"
+],
+"lat": 15.07,
+"lon": -23.64,
+"region": "Africa",
+"cdc": "cape-verde"
+},
+"CW": {
+"match": [
+"Curaçao"
+],
+"lat": 12.15,
+"lon": -68.92,
+"region": "North America",
+"cdc": "curacao"
+},
+"CY": {
+"match": [
+"Cyprus"
+],
+"lat": 34.91,
+"lon": 33.08,
+"region": "Asia",
+"cdc": "cyprus"
+},
+"CZ": {
+"match": [
+"Czechia",
+"Czech Republic"
+],
+"lat": 49.88,
+"lon": 15.38,
+"region": "Europe",
+"cdc": "czechia"
+},
+"DE": {
+"match": [
+"Germany"
+],
+"lat": 50.96,
+"lon": 9.68,
+"region": "Europe",
+"cdc": "germany"
+},
+"DJ": {
+"match": [
+"Djibouti"
+],
+"lat": 11.98,
+"lon": 42.5,
+"region": "Africa",
+"cdc": "djibouti"
+},
+"DK": {
+"match": [
+"Denmark"
+],
+"lat": 55.97,
+"lon": 9.02,
+"region": "Europe",
+"cdc": "denmark"
+},
+"DM": {
+"match": [
+"Dominica"
+],
+"lat": 15.46,
+"lon": -61.34,
+"region": "North America",
+"cdc": "dominica"
+},
+"DO": {
+"match": [
+"Dominican Republic"
+],
+"lat": 19.1,
+"lon": -70.65,
+"region": "North America",
+"cdc": "dominican-republic"
+},
+"DZ": {
+"match": [
+"Algeria"
+],
+"lat": 27.4,
+"lon": 2.81,
+"region": "Africa",
+"cdc": "algeria"
+},
+"EC": {
+"match": [
+"Ecuador"
+],
+"lat": -1.26,
+"lon": -78.19,
+"region": "South America",
+"cdc": "ecuador"
+},
+"EE": {
+"match": [
+"Estonia"
+],
+"lat": 58.72,
+"lon": 25.87,
+"region": "Europe",
+"cdc": "estonia"
+},
+"EG": {
+"match": [
+"Egypt"
+],
+"lat": 26.19,
+"lon": 29.45,
+"region": "Africa",
+"cdc": "egypt"
+},
+"ER": {
+"match": [
+"Eritrea"
+],
+"lat": 15.79,
+"lon": 38.29,
+"region": "Africa",
+"cdc": "eritrea"
+},
+"ES": {
+"match": [
+"Spain"
+],
+"lat": 40.09,
+"lon": -3.46,
+"region": "Europe",
+"cdc": "spain"
+},
+"ET": {
+"match": [
+"Ethiopia"
+],
+"lat": 8.03,
+"lon": 39.09,
+"region": "Africa",
+"cdc": "ethiopia"
+},
+"FI": {
+"match": [
+"Finland"
+],
+"lat": 63.25,
+"lon": 27.28,
+"region": "Europe",
+"cdc": "finland"
+},
+"FJ": {
+"match": [
+"Fiji"
+],
+"lat": -17.83,
+"lon": 177.98,
+"region": "Oceania",
+"cdc": "fiji"
+},
+"FK": {
+"match": [
+"Falkland Islands",
+"Falkland Islands / Malvinas"
+],
+"lat": -51.61,
+"lon": -58.74,
+"region": "South America",
+"cdc": "falkland-islands"
+},
+"FM": {
+"match": [
+"Federated States of Micronesia"
+],
+"lat": 6.89,
+"lon": 158.23,
+"region": "Oceania"
+},
+"FR": {
+"match": [
+"France"
+],
+"lat": 46.7,
+"lon": 2.55,
+"region": "Europe",
+"cdc": "france"
+},
+"GA": {
+"match": [
+"Gabon"
+],
+"lat": -0.44,
+"lon": 11.84,
+"region": "Africa",
+"cdc": "gabon"
+},
+"GB": {
+"match": [
+"United Kingdom",
+"UK",
+"Northern Ireland",
+"England",
+"Scotland",
+"Wales"
+],
+"lat": 54.4,
+"lon": -2.12,
+"region": "Europe",
+"cdc": "united-kingdom"
+},
+"GD": {
+"match": [
+"Grenada"
+],
+"lat": 12.11,
+"lon": -61.68,
+"region": "North America",
+"cdc": "grenada"
+},
+"GE": {
+"match": [
+"Georgia"
+],
+"lat": 41.87,
+"lon": 43.74,
+"region": "Asia",
+"cdc": "georgia"
+},
+"GF": {
+"match": [
+"French Guiana"
+],
+"lat": 4,
+"lon": -53,
+"region": "Overseas",
+"cdc": "french-guiana"
+},
+"GG": {
+"match": [
+"Guernsey"
+],
+"lat": 49.46,
+"lon": -2.56,
+"region": "Europe"
+},
+"GH": {
+"match": [
+"Ghana"
+],
+"lat": 7.72,
+"lon": -1.04,
+"region": "Africa",
+"cdc": "ghana"
+},
+"GL": {
+"match": [
+"Greenland"
+],
+"lat": 74.32,
+"lon": -39.34,
+"region": "North America",
+"cdc": "greenland"
+},
+"GM": {
+"match": [
+"Gambia"
+],
+"lat": 13.64,
+"lon": -15.0,
+"region": "Africa",
+"cdc": "the-gambia"
+},
+"GN": {
+"match": [
+"Guinea"
+],
+"lat": 10.62,
+"lon": -10.02,
+"region": "Africa",
+"cdc": "guinea"
+},
+"GP": {
+"match": [
+"Guadeloupe"
+],
+"lat": 16.2,
+"lon": -61.5,
+"region": "Overseas",
+"cdc": "guadeloupe"
+},
+"GQ": {
+"match": [
+"Equatorial Guinea"
+],
+"lat": 2.33,
+"lon": 8.99,
+"region": "Africa",
+"cdc": "equatorial-guinea"
+},
+"GR": {
+"match": [
+"Greece"
+],
+"lat": 39.49,
+"lon": 21.73,
+"region": "Europe",
+"cdc": "greece"
+},
+"GT": {
+"match": [
+"Guatemala"
+],
+"lat": 14.98,
+"lon": -90.5,
+"region": "North America",
+"cdc": "guatemala"
+},
+"GW": {
+"match": [
+"Guinea-Bissau"
+],
+"lat": 12.16,
+"lon": -14.52,
+"region": "Africa",
+"cdc": "guinea-bissau"
+},
+"GY": {
+"match": [
+"Guyana"
+],
+"lat": 5.12,
+"lon": -58.94,
+"region": "South America",
+"cdc": "guyana"
+},
+"HK": {
+"match": [
+"Hong Kong"
+],
+"lat": 22.45,
+"lon": 114.1,
+"region": "Asia",
+"cdc": "hong-kong-sar"
+},
+"HN": {
+"match": [
+"Honduras"
+],
+"lat": 14.79,
+"lon": -86.89,
+"region": "North America",
+"cdc": "honduras"
+},
+"HR": {
+"match": [
+"Croatia"
+],
+"lat": 45.81,
+"lon": 16.37,
+"region": "Europe",
+"cdc": "croatia"
+},
+"HT": {
+"match": [
+"Haiti"
+],
+"lat": 19.26,
+"lon": -72.22,
+"region": "North America",
+"cdc": "haiti"
+},
+"HU": {
+"match": [
+"Hungary"
+],
+"lat": 47.09,
+"lon": 19.45,
+"region": "Europe",
+"cdc": "hungary"
+},
+"ID": {
+"match": [
+"Indonesia"
+],
+"lat": -0.95,
+"lon": 101.89,
+"region": "Asia",
+"cdc": "indonesia"
+},
+"IE": {
+"match": [
+"Ireland"
+],
+"lat": 53.08,
+"lon": -7.8,
+"region": "Europe",
+"cdc": "ireland"
+},
+"IL": {
+"match": [
+"Israel"
+],
+"lat": 30.91,
+"lon": 34.85,
+"region": "Asia",
+"cdc": "israel"
+},
+"IM": {
+"match": [
+"Isle of Man"
+],
+"lat": 54.22,
+"lon": -4.53,
+"region": "Europe"
+},
+"IN": {
+"match": [
+"India"
+],
+"lat": 22.69,
+"lon": 79.36,
+"region": "Asia",
+"cdc": "india"
+},
+"IO": {
+"match": [
+"British Indian Ocean Territory"
+],
+"lat": -6.19,
+"lon": 71.35,
+"region": "Seven seas (open ocean)",
+"cdc": "british-indian-ocean-territory"
+},
+"IQ": {
+"match": [
+"Iraq"
+],
+"lat": 33.09,
+"lon": 43.26,
+"region": "Asia",
+"cdc": "iraq"
+},
+"IR": {
+"match": [
+"Iran"
+],
+"lat": 32.17,
+"lon": 54.93,
+"region": "Asia",
+"cdc": "iran"
+},
+"IS": {
+"match": [
+"Iceland"
+],
+"lat": 64.78,
+"lon": -18.67,
+"region": "Europe",
+"cdc": "iceland"
+},
+"IT": {
+"match": [
+"Italy"
+],
+"lat": 44.73,
+"lon": 11.08,
+"region": "Europe",
+"cdc": "italy"
+},
+"JE": {
+"match": [
+"Jersey"
+],
+"lat": 49.22,
+"lon": -2.09,
+"region": "Europe"
+},
+"JM": {
+"match": [
+"Jamaica"
+],
+"lat": 18.14,
+"lon": -77.32,
+"region": "North America",
+"cdc": "jamaica"
+},
+"JO": {
+"match": [
+"Jordan"
+],
+"lat": 30.81,
+"lon": 36.38,
+"region": "Asia",
+"cdc": "jordan"
+},
+"JP": {
+"match": [
+"Japan"
+],
+"lat": 36.14,
+"lon": 138.44,
+"region": "Asia",
+"cdc": "japan"
+},
+"KE": {
+"match": [
+"Kenya"
+],
+"lat": 0.55,
+"lon": 37.91,
+"region": "Africa",
+"cdc": "kenya"
+},
+"KG": {
+"match": [
+"Kyrgyzstan"
+],
+"lat": 41.67,
+"lon": 74.53,
+"region": "Asia",
+"cdc": "kyrgyzstan"
+},
+"KH": {
+"match": [
+"Cambodia"
+],
+"lat": 12.65,
+"lon": 104.5,
+"region": "Asia",
+"cdc": "cambodia"
+},
+"KI": {
+"match": [
+"Kiribati"
+],
+"lat": 1.82,
+"lon": -157.38,
+"region": "Oceania",
+"cdc": "kiribati"
+},
+"KM": {
+"match": [
+"Comoros"
+],
+"lat": -11.73,
+"lon": 43.32,
+"region": "Africa",
+"cdc": "comoros"
+},
+"KN": {
+"match": [
+"Saint Kitts and Nevis"
+],
+"lat": 17.34,
+"lon": -62.76,
+"region": "North America",
+"cdc": "st-kitts-and-nevis"
+},
+"KP": {
+"match": [
+"Democratic People's Republic of Korea",
+"North Korea"
+],
+"lat": 39.89,
+"lon": 126.44,
+"region": "Asia",
+"cdc": "north-korea"
+},
+"KR": {
+"match": [
+"Republic of Korea",
+"South Korea"
+],
+"lat": 36.38,
+"lon": 128.13,
+"region": "Asia",
+"cdc": "south-korea"
+},
+"KW": {
+"match": [
+"Kuwait"
+],
+"lat": 29.41,
+"lon": 47.31,
+"region": "Asia",
+"cdc": "kuwait"
+},
+"KZ": {
+"match": [
+"Kazakhstan"
+],
+"lat": 49.05,
+"lon": 68.69,
+"region": "Asia",
+"cdc": "kazakhstan"
+},
+"LA": {
+"match": [
+"Laos",
+"Lao People's Democratic Republic"
+],
+"lat": 19.43,
+"lon": 102.53,
+"region": "Asia",
+"cdc": "laos"
+},
+"LB": {
+"match": [
+"Lebanon"
+],
+"lat": 34.13,
+"lon": 35.99,
+"region": "Asia",
+"cdc": "lebanon"
+},
+"LC": {
+"match": [
+"Saint Lucia"
+],
+"lat": 13.89,
+"lon": -60.98,
+"region": "North America",
+"cdc": "saint-lucia"
+},
+"LI": {
+"match": [
+"Liechtenstein"
+],
+"lat": 47.11,
+"lon": 9.56,
+"region": "Europe",
+"cdc": "liechtenstein"
+},
+"LK": {
+"match": [
+"Sri Lanka"
+],
+"lat": 7.58,
+"lon": 80.7,
+"region": "Asia",
+"cdc": "sri-lanka"
+},
+"LR": {
+"match": [
+"Liberia"
+],
+"lat": 6.45,
+"lon": -9.46,
+"region": "Africa",
+"cdc": "liberia"
+},
+"LS": {
+"match": [
+"Lesotho"
+],
+"lat": -29.48,
+"lon": 28.25,
+"region": "Africa",
+"cdc": "lesotho"
+},
+"LT": {
+"match": [
+"Lithuania"
+],
+"lat": 55.1,
+"lon": 24.09,
+"region": "Europe",
+"cdc": "lithuania"
+},
+"LU": {
+"match": [
+"Luxembourg"
+],
+"lat": 49.73,
+"lon": 6.08,
+"region": "Europe",
+"cdc": "luxembourg"
+},
+"LV": {
+"match": [
+"Latvia"
+],
+"lat": 57.07,
+"lon": 25.46,
+"region": "Europe",
+"cdc": "latvia"
+},
+"LY": {
+"match": [
+"Libya"
+],
+"lat": 26.64,
+"lon": 18.01,
+"region": "Africa",
+"cdc": "libya"
+},
+"MA": {
+"match": [
+"Morocco"
+],
+"lat": 31.65,
+"lon": -7.19,
+"region": "Africa",
+"cdc": "morocco"
+},
+"MC": {
+"match": [
+"Monaco"
+],
+"lat": 43.74,
+"lon": 7.4,
+"region": "Europe",
+"cdc": "monaco"
+},
+"MD": {
+"match": [
+"Moldova"
+],
+"lat": 47.43,
+"lon": 28.49,
+"region": "Europe",
+"cdc": "moldova"
+},
+"ME": {
+"match": [
+"Montenegro"
+],
+"lat": 42.8,
+"lon": 19.14,
+"region": "Europe",
+"cdc": "montenegro"
+},
+"MG": {
+"match": [
+"Madagascar"
+],
+"lat": -18.63,
+"lon": 46.7,
+"region": "Africa",
+"cdc": "madagascar"
+},
+"MH": {
+"match": [
+"Marshall Islands"
+],
+"lat": 7.08,
+"lon": 171.19,
+"region": "Oceania",
+"cdc": "marshall-islands"
+},
+"MK": {
+"match": [
+"North Macedonia"
+],
+"lat": 41.56,
+"lon": 21.56,
+"region": "Europe",
+"cdc": "north-macedonia"
+},
+"ML": {
+"match": [
+"Mali"
+],
+"lat": 18.69,
+"lon": -2.04,
+"region": "Africa",
+"cdc": "mali"
+},
+"MM": {
+"match": [
+"Myanmar"
+],
+"lat": 21.57,
+"lon": 95.8,
+"region": "Asia",
+"cdc": "burma"
+},
+"MN": {
+"match": [
+"Mongolia"
+],
+"lat": 46.0,
+"lon": 104.15,
+"region": "Asia",
+"cdc": "mongolia"
+},
+"MO": {
+"match": [
+"Macao",
+"Macau"
+],
+"lat": 22.13,
+"lon": 113.56,
+"region": "Asia",
+"cdc": "macau-sar"
+},
+"MQ": {
+"match": [
+"Martinique"
+],
+"lat": 14.65,
+"lon": -61,
+"region": "Overseas",
+"cdc": "martinique"
+},
+"MR": {
+"match": [
+"Mauritania"
+],
+"lat": 19.59,
+"lon": -9.74,
+"region": "Africa",
+"cdc": "mauritania"
+},
+"MT": {
+"match": [
+"Malta"
+],
+"lat": 35.89,
+"lon": 14.43,
+"region": "Europe",
+"cdc": "malta"
+},
+"MU": {
+"match": [
+"Mauritius"
+],
+"lat": -20.3,
+"lon": 57.57,
+"region": "Seven seas (open ocean)",
+"cdc": "mauritius"
+},
+"MV": {
+"match": [
+"Maldives"
+],
+"lat": 4.17,
+"lon": 73.51,
+"region": "Seven seas (open ocean)",
+"cdc": "maldives"
+},
+"MW": {
+"match": [
+"Malawi"
+],
+"lat": -13.39,
+"lon": 33.61,
+"region": "Africa",
+"cdc": "malawi"
+},
+"MX": {
+"match": [
+"Mexico"
+],
+"lat": 23.92,
+"lon": -102.29,
+"region": "North America",
+"cdc": "mexico"
+},
+"MY": {
+"match": [
+"Malaysia"
+],
+"lat": 2.53,
+"lon": 113.84,
+"region": "Asia",
+"cdc": "malaysia"
+},
+"MZ": {
+"match": [
+"Mozambique"
+],
+"lat": -13.94,
+"lon": 37.84,
+"region": "Africa",
+"cdc": "mozambique"
+},
+"NA": {
+"match": [
+"Namibia"
+],
+"lat": -20.58,
+"lon": 17.11,
+"region": "Africa",
+"cdc": "namibia"
+},
+"NE": {
+"match": [
+"Niger"
+],
+"lat": 17.45,
+"lon": 9.5,
+"region": "Africa",
+"cdc": "niger"
+},
+"NG": {
+"match": [
+"Nigeria"
+],
+"lat": 9.44,
+"lon": 7.5,
+"region": "Africa",
+"cdc": "nigeria"
+},
+"NI": {
+"match": [
+"Nicaragua"
+],
+"lat": 12.67,
+"lon": -85.07,
+"region": "North America",
+"cdc": "nicaragua"
+},
+"NL": {
+"match": [
+"Netherlands"
+],
+"lat": 52.42,
+"lon": 5.61,
+"region": "Europe",
+"cdc": "netherlands"
+},
+"NO": {
+"match": [
+"Norway"
+],
+"lat": 61.36,
+"lon": 9.68,
+"region": "Europe",
+"cdc": "norway"
+},
+"NP": {
+"match": [
+"Nepal"
+],
+"lat": 28.3,
+"lon": 83.64,
+"region": "Asia",
+"cdc": "nepal"
+},
+"NR": {
+"match": [
+"Nauru"
+],
+"lat": -0.52,
+"lon": 166.93,
+"region": "Oceania",
+"cdc": "nauru"
+},
+"NZ": {
+"match": [
+"New Zealand"
+],
+"lat": -39.76,
+"lon": 172.79,
+"region": "Oceania",
+"cdc": "new-zealand"
+},
+"OM": {
+"match": [
+"Oman"
+],
+"lat": 22.12,
+"lon": 57.34,
+"region": "Asia",
+"cdc": "oman"
+},
+"PA": {
+"match": [
+"Panama"
+],
+"lat": 8.72,
+"lon": -80.35,
+"region": "North America",
+"cdc": "panama"
+},
+"PE": {
+"match": [
+"Peru"
+],
+"lat": -12.98,
+"lon": -72.9,
+"region": "South America",
+"cdc": "peru"
+},
+"PG": {
+"match": [
+"Papua New Guinea"
+],
+"lat": -5.7,
+"lon": 143.91,
+"region": "Oceania",
+"cdc": "papua-new-guinea"
+},
+"PH": {
+"match": [
+"Philippines"
+],
+"lat": 11.2,
+"lon": 122.47,
+"region": "Asia",
+"cdc": "philippines"
+},
+"PK": {
+"match": [
+"Pakistan"
+],
+"lat": 29.33,
+"lon": 68.55,
+"region": "Asia",
+"cdc": "pakistan"
+},
+"PL": {
+"match": [
+"Poland"
+],
+"lat": 51.99,
+"lon": 19.49,
+"region": "Europe",
+"cdc": "poland"
+},
+"PS": {
+"match": [
+"Palestine",
+"Gaza"
+],
+"lat": 32.05,
+"lon": 35.29,
+"region": "Asia"
+},
+"PT": {
+"match": [
+"Portugal"
+],
+"lat": 39.61,
+"lon": -8.27,
+"region": "Europe",
+"cdc": "portugal"
+},
+"PW": {
+"match": [
+"Palau"
+],
+"lat": 7.52,
+"lon": 134.58,
+"region": "Oceania",
+"cdc": "palau"
+},
+"PY": {
+"match": [
+"Paraguay"
+],
+"lat": -21.67,
+"lon": -60.15,
+"region": "South America",
+"cdc": "paraguay"
+},
+"QA": {
+"match": [
+"Qatar"
+],
+"lat": 25.24,
+"lon": 51.14,
+"region": "Asia",
+"cdc": "qatar"
+},
+"RE": {
+"match": [
+"Réunion",
+"Reunion"
+],
+"lat": -21.1,
+"lon": 55.5,
+"region": "Overseas",
+"cdc": "reunion"
+},
+"RO": {
+"match": [
+"Romania"
+],
+"lat": 45.73,
+"lon": 24.97,
+"region": "Europe",
+"cdc": "romania"
+},
+"RS": {
+"match": [
+"Serbia"
+],
+"lat": 44.19,
+"lon": 20.79,
+"region": "Europe",
+"cdc": "serbia"
+},
+"RU": {
+"match": [
+"Russian Federation",
+"Russia"
+],
+"lat": 58.25,
+"lon": 44.69,
+"region": "Europe",
+"cdc": "russia"
+},
+"RW": {
+"match": [
+"Rwanda"
+],
+"lat": -1.9,
+"lon": 30.1,
+"region": "Africa",
+"cdc": "rwanda"
+},
+"SA": {
+"match": [
+"Saudi Arabia"
+],
+"lat": 23.81,
+"lon": 44.7,
+"region": "Asia",
+"cdc": "saudi-arabia"
+},
+"SB": {
+"match": [
+"Solomon Islands"
+],
+"lat": -8.03,
+"lon": 159.17,
+"region": "Oceania",
+"cdc": "solomon-islands"
+},
+"SC": {
+"match": [
+"Seychelles"
+],
+"lat": -4.68,
+"lon": 55.48,
+"region": "Seven seas (open ocean)",
+"cdc": "seychelles"
+},
+"SD": {
+"match": [
+"Sudan"
+],
+"lat": 16.33,
+"lon": 29.26,
+"region": "Africa",
+"cdc": "sudan"
+},
+"SE": {
+"match": [
+"Sweden"
+],
+"lat": 65.86,
+"lon": 19.02,
+"region": "Europe",
+"cdc": "sweden"
+},
+"SG": {
+"match": [
+"Singapore"
+],
+"lat": 1.37,
+"lon": 103.82,
+"region": "Asia",
+"cdc": "singapore"
+},
+"SI": {
+"match": [
+"Slovenia"
+],
+"lat": 46.06,
+"lon": 14.92,
+"region": "Europe",
+"cdc": "slovenia"
+},
+"SK": {
+"match": [
+"Slovakia"
+],
+"lat": 48.73,
+"lon": 19.05,
+"region": "Europe",
+"cdc": "slovakia"
+},
+"SL": {
+"match": [
+"Sierra Leone"
+],
+"lat": 8.62,
+"lon": -11.76,
+"region": "Africa",
+"cdc": "sierra-leone"
+},
+"SM": {
+"match": [
+"San Marino"
+],
+"lat": 43.93,
+"lon": 12.44,
+"region": "Europe",
+"cdc": "san-marino"
+},
+"SN": {
+"match": [
+"Senegal"
+],
+"lat": 15.14,
+"lon": -14.78,
+"region": "Africa",
+"cdc": "senegal"
+},
+"SO": {
+"match": [
+"Somalia"
+],
+"lat": 3.57,
+"lon": 45.19,
+"region": "Africa",
+"cdc": "somalia"
+},
+"SR": {
+"match": [
+"Suriname"
+],
+"lat": 4.14,
+"lon": -55.91,
+"region": "South America",
+"cdc": "suriname"
+},
+"SS": {
+"match": [
+"South Sudan"
+],
+"lat": 7.23,
+"lon": 30.39,
+"region": "Africa",
+"cdc": "south-sudan"
+},
+"ST": {
+"match": [
+"São Tomé and Príncipe",
+"São Tomé and Principe"
+],
+"lat": 0.97,
+"lon": 7.02,
+"region": "Africa",
+"cdc": "sao-tome-and-principe"
+},
+"SV": {
+"match": [
+"El Salvador"
+],
+"lat": 13.69,
+"lon": -88.89,
+"region": "North America",
+"cdc": "el-salvador"
+},
+"SX": {
+"match": [
+"Sint Maarten"
+],
+"lat": 18.04,
+"lon": -63.07,
+"region": "North America",
+"cdc": "sint-maarten"
+},
+"SY": {
+"match": [
+"Syrian Arab Republic",
+"Syria"
+],
+"lat": 35.01,
+"lon": 38.28,
+"region": "Asia",
+"cdc": "syria"
+},
+"SZ": {
+"match": [
+"Eswatini"
+],
+"lat": -26.53,
+"lon": 31.47,
+"region": "Africa",
+"cdc": "eswatini"
+},
+"TD": {
+"match": [
+"Chad"
+],
+"lat": 15.14,
+"lon": 18.65,
+"region": "Africa",
+"cdc": "chad"
+},
+"TG": {
+"match": [
+"Togo"
+],
+"lat": 8.81,
+"lon": 1.06,
+"region": "Africa",
+"cdc": "togo"
+},
+"TH": {
+"match": [
+"Thailand"
+],
+"lat": 15.46,
+"lon": 101.07,
+"region": "Asia",
+"cdc": "thailand"
+},
+"TJ": {
+"match": [
+"Tajikistan"
+],
+"lat": 38.2,
+"lon": 72.59,
+"region": "Asia",
+"cdc": "tajikistan"
+},
+"TL": {
+"match": [
+"Timor-Leste"
+],
+"lat": -8.8,
+"lon": 125.85,
+"region": "Asia",
+"cdc": "east-timor"
+},
+"TM": {
+"match": [
+"Turkmenistan"
+],
+"lat": 39.86,
+"lon": 58.68,
+"region": "Asia",
+"cdc": "turkmenistan"
+},
+"TN": {
+"match": [
+"Tunisia"
+],
+"lat": 33.69,
+"lon": 9.01,
+"region": "Africa",
+"cdc": "tunisia"
+},
+"TO": {
+"match": [
+"Tonga"
+],
+"lat": -21.21,
+"lon": -175.16,
+"region": "Oceania",
+"cdc": "tonga"
+},
+"TR": {
+"match": [
+"Türkiye",
+"Turkey"
+],
+"lat": 39.35,
+"lon": 34.51,
+"region": "Asia",
+"cdc": "turkey"
+},
+"TT": {
+"match": [
+"Trinidad and Tobago"
+],
+"lat": 11.0,
+"lon": -60.92,
+"region": "North America",
+"cdc": "trinidad-and-tobago"
+},
+"TV": {
+"match": [
+"Tuvalu"
+],
+"lat": -8.51,
+"lon": 179.21,
+"region": "Oceania",
+"cdc": "tuvalu"
+},
+"TW": {
+"match": [
+"Taiwan"
+],
+"lat": 23.65,
+"lon": 120.87,
+"region": "Asia",
+"cdc": "taiwan"
+},
+"TZ": {
+"match": [
+"Tanzania"
+],
+"lat": -6.05,
+"lon": 34.96,
+"region": "Africa",
+"cdc": "tanzania"
+},
+"UA": {
+"match": [
+"Ukraine"
+],
+"lat": 49.72,
+"lon": 32.14,
+"region": "Europe",
+"cdc": "ukraine"
+},
+"UG": {
+"match": [
+"Uganda"
+],
+"lat": 1.97,
+"lon": 32.95,
+"region": "Africa",
+"cdc": "uganda"
+},
+"US": {
+"match": [
+"United States of America",
+"United States",
+"USA",
+"US",
+"Oregon State",
+"U.S.",
+"New Mexico",
+"New Jersey"
+],
+"lat": 39.54,
+"lon": -97.48,
+"region": "North America",
+"cdc": "united-states"
+},
+"UY": {
+"match": [
+"Uruguay"
+],
+"lat": -32.96,
+"lon": -55.97,
+"region": "South America",
+"cdc": "uruguay"
+},
+"UZ": {
+"match": [
+"Uzbekistan"
+],
+"lat": 41.69,
+"lon": 64.01,
+"region": "Asia",
+"cdc": "uzbekistan"
+},
+"VA": {
+"match": [
+"Vatican City",
+"Vatican"
+],
+"lat": 41.9,
+"lon": 12.45,
+"region": "Europe"
+},
+"VC": {
+"match": [
+"Saint Vincent and the Grenadines"
+],
+"lat": 13.09,
+"lon": -61.34,
+"region": "North America",
+"cdc": "saint-vincent-and-the-grenadines"
+},
+"VE": {
+"match": [
+"Venezuela"
+],
+"lat": 7.18,
+"lon": -64.6,
+"region": "South America",
+"cdc": "venezuela"
+},
+"VN": {
+"match": [
+"Viet Nam",
+"Vietnam"
+],
+"lat": 21.72,
+"lon": 105.39,
+"region": "Asia",
+"cdc": "vietnam"
+},
+"VU": {
+"match": [
+"Vanuatu"
+],
+"lat": -15.37,
+"lon": 166.91,
+"region": "Oceania",
+"cdc": "vanuatu"
+},
+"WS": {
+"match": [
+"Samoa"
+],
+"lat": -13.64,
+"lon": -172.44,
+"region": "Oceania",
+"cdc": "samoa"
+},
+"XK": {
+"match": [
+"Kosovo"
+],
+"lat": 42.59,
+"lon": 20.86,
+"region": "Europe",
+"cdc": "kosovo"
+},
+"YE": {
+"match": [
+"Yemen"
+],
+"lat": 15.33,
+"lon": 45.87,
+"region": "Asia",
+"cdc": "yemen"
+},
+"YT": {
+"match": [
+"Mayotte"
+],
+"lat": -12.8,
+"lon": 45.15,
+"region": "Overseas",
+"cdc": "mayotte"
+},
+"ZA": {
+"match": [
+"South Africa"
+],
+"lat": -29.71,
+"lon": 23.67,
+"region": "Africa",
+"cdc": "south-africa"
+},
+"ZM": {
+"match": [
+"Zambia"
+],
+"lat": -14.66,
+"lon": 26.4,
+"region": "Africa",
+"cdc": "zambia"
+},
+"ZW": {
+"match": [
+"Zimbabwe"
+],
+"lat": -18.91,
+"lon": 29.93,
+"region": "Africa",
+"cdc": "zimbabwe"
+}
+}

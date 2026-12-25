@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-24T21:31:00Z",
+ "generated": "2026-12-25T05:53:34Z",
  "events": [
   {
    "schema": 1,
@@ -1462,17 +1462,6 @@
    "disease": "dengue",
    "countries": [],
    "url": "https://www.ecdc.europa.eu/en/dengue-monthly"
-  },
-  {
-   "id": "e45792ab5d2d",
-   "source": "WHO",
-   "title": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo",
-   "date": "2026-09-25",
-   "disease": "ebola",
-   "countries": [
-    "CD"
-   ],
-   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON621"
   }
  ],
  "season": [

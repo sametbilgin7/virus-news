@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-28T22:22:40Z",
+ "generated": "2026-12-29T06:59:20Z",
  "events": [
   {
    "schema": 1,
@@ -923,18 +923,6 @@
     "GH"
    ],
    "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-ghana"
-  },
-  {
-   "id": "cdc-ebola-kenya",
-   "level": 1,
-   "disease": "ebola",
-   "title": "Ebola Bundibugyo Virus Disease in Kenya",
-   "text": "The Kenyan Ministry of Health has confirmed an imported case, as well as other linked cases, of Ebola disease caused by Bundibugyo virus in Nairobi, Kenya.",
-   "updated": "2026-10-19",
-   "countries": [
-    "KE"
-   ],
-   "url": "https://wwwnc.cdc.gov/travel/notices/level1/ebola-kenya"
   },
   {
    "id": "cdc-yellow-fever-colombia",

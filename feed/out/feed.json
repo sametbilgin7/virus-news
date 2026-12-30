@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-30T14:12:51Z",
+ "generated": "2026-12-30T21:18:54Z",
  "events": [
   {
    "schema": 1,
@@ -515,6 +515,210 @@
     {
      "date": "2026-11-20",
      "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00019/2026-11-20"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2024-irv-00003",
+   "disease": "avian-flu",
+   "title": "Avian influenza A(H5N1) human cases – United States – 2024-2026",
+   "kind": "outbreak",
+   "active": true,
+   "updated": "2026-12-02",
+   "countries": [
+    "US"
+   ],
+   "countryBasis": "title",
+   "facts": "Epidemiologically relevant information has been provided by US CDC on a previously reported second individual with an avian influenza A(H5N1) virus infection in Oregon State, US.\nThe individual is an adult worker in a diary cattle farm with known A(H5) infection in cattle.\nThe person developed conjunctivitis in week 46, reported the illness to the local health department where samples were taken for testing.\nGenetic sequencing of the strain from the second case in Oregon is of clade 2.3.4.4b genotype B3.13 and has an identical HA segment and contains the same markers from the first case in Oregon.\nIn October and November 2026, United States (US) authorities have reported five human cases with avian influenza A(H5N1) infection in the states of Washington (n = 3) and Oregon (n = 2), including one death in an individual with underlying health conditions.\nAll five cases were commercial dairy cattle farm workers where influenza A(H5N1) was confirmed in the cattle.\nFour patients had eye irritations, three of them were treated with oseltamivir (treatment information was not provided for the recent case), and were not hospitalised. One patient with underlying health conditions was hospitalised and died on 1 November 2026.\nNo new cases have been detected among close contacts of the cases.\nSince 1 April 2024, and as of 27 November 2026, 76 human cases with avian influenza A(H5) (including the recent case) have been reported from 13 states in the US. Of these, 46 were individuals exposed to dairy cattle known or presumed or confirmed to be infected with A(H5N1), and 24 were workers exposed to outbreaks of HPAI A(H5) at poultry farms. Three people had no known animal exposure and three had exposure to other animals, such as backyard poultry flocks, wild birds, or other mammals.\nAccording to US CDC, the current public health risk from A(H5) viruses is considered low, while for individuals in contact with potentially infected animals, contaminated surfaces or fluids, the risk is considered moderate to high.",
+   "assessment": "To date, there have been no confirmed human cases of influenza A(H5N1) infection in the EU/EEA. ECDC has assessed the risk from the circulating HPAI A(H5N1) clade 2.3.4.4b viruses as low for the general population in the EU/EEA and low-to-moderate for those whose activities expose them to infected animals or contaminated environments (e.g. occupational exposure to infected animals).",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-12-02",
+   "history": [
+    {
+     "date": "2026-12-02",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-12-02"
+    },
+    {
+     "date": "2026-12-01",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-12-01"
+    },
+    {
+     "date": "2026-11-24",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-11-24"
+    },
+    {
+     "date": "2026-11-23",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-11-23"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2026-sti-00021",
+   "disease": "mpox",
+   "title": "Mpox caused by monkeypox virus clade Ia – Germany – 2026",
+   "kind": "outbreak",
+   "active": true,
+   "updated": "2026-12-01",
+   "countries": [
+    "DE"
+   ],
+   "countryBasis": "title",
+   "facts": "Between 28 October and 5 November 2026, Germany reported five mpox cases caused by monkeypox virus (MPXV) clade Ia.\nThe epidemiologically linked cases included one woman and four men.\nMPXV clade Ia has been rarely reported outside endemic African countries. This is the second reported clade Ia event in the EU/EEA, following a travel-associated case reported in Ireland in 2025.",
+   "assessment": "To date, there is no evidence of sustained transmission of MPXV clade Ia in the EU/EEA. Although further cases linked to this event cannot be excluded, the prompt identification of cases including clade typing, contact tracing, monitoring of contacts and targeted vaccination activities implemented by German public health authorities are expected to reduce the likelihood of further spread.\nClear risk communication and engagement with affected communities are important to build trust, facilitate information sharing and reduce underreporting.\nClade-specific vaccine effectiveness evidence is currently lacking, but the third-generation smallpox vaccine (MVA-BN vaccine – Imvanex) is expected to have similar vaccine effectiveness against MPXV clade I, and can be used for both pre-exposure and post-exposure vaccination according to existing national recommendations.\nThe probability of infection for the general population in the EU/EEA is considered very low at this stage. The impact is also assessed as very low, resulting in an overall risk assessed as very low.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-sti-00021/2026-12-01",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-sti-00021/2026-12-01"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2012-eip-00049",
+   "disease": "mers",
+   "title": "Middle East respiratory syndrome coronavirus (MERS-CoV) – Multi-country",
+   "kind": "monitoring",
+   "active": true,
+   "updated": "2026-11-30",
+   "countries": [
+    "SA",
+    "QA"
+   ],
+   "countryBasis": "mentioned",
+   "facts": "Since the update of 13 November 2026, and as of 30 November 2026, no new MERS cases have been reported by the World Health Organization (WHO) or by national health authorities.\nSince the beginning of 2026, and as of 30 November 2026, 10 MERS cases, including one fatality, have been reported in Saudi Arabia (8) and Qatar (2).\nThe probability of sustained human-to-human transmission among the general population in Europe remains very low, and the impact of the disease in this population is also considered to be low. The current MERS-CoV situation remains unchanged and poses a low risk to the EU/EEA.",
+   "assessment": "Human MERS cases continue to be reported in the Arabian Peninsula. However, the number of new cases detected and reported through surveillance has dropped to the lowest level since 2014. The probability of sustained human-to-human transmission among the general population in Europe remains very low, and the impact of the disease in this population is considered low. The current MERS-CoV situation remains unchanged and poses a low risk to the EU/EEA, as stated in the Rapid Risk Assessment published by ECDC on 29 August 2018.\nIn October 2019, ECDC published a technical report, 'Health emergency preparedness for imported cases of high-consequence infectious diseases' that is still useful for EU/EEA countries that would like to assess their level of preparedness for a disease such as MERS. ECDC also published 'Risk assessment guidelines for infectious diseases transmitted on aircraft (RAGIDA) – Middle East respiratory syndrome coronavirus (MERS-CoV)' on 22 January 2020.",
+   "figures": {
+    "cases": 10,
+    "deaths": 1,
+    "quote": "Since the beginning of 2026, and as of 30 November 2026, 10 MERS cases, including one fatality, have been reported in Saudi Arabia (8) and Qatar (2).",
+    "country": null
+   },
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2012-eip-00049/2026-11-30",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2012-eip-00049/2026-11-30"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2025-eip-00043",
+   "disease": "chikungunya",
+   "title": "Chikungunya virus disease – Multi-country (World) – Monitoring global outbreaks",
+   "kind": "monitoring",
+   "active": true,
+   "updated": "2026-11-26",
+   "countries": [],
+   "countryBasis": "mentioned",
+   "facts": "Since the previous update and as of 31 October, 10 525 chikungunya virus disease (CHIKVD) cases and three associated deaths have been detected in 12 countries outside of the EU/EEA.\nSince the start of 2026, and as of 31 October, 281 748 chikungunya virus disease (CHIKVD) cases and 116 associated deaths have been detected in 26 countries (not including the EU/EEA).\nCases reported in October (10 525 cases) decreased compared with September, when 20 457 cases were reported. The number of deaths reported in October (three deaths) also decreased compared with the previous month, when 26 deaths were reported.",
+   "assessment": "Since the beginning of 2026 and as of September 2026, France and Italy were the only European countries to report locally acquired chikungunya virus disease transmission.\nThe likelihood of onward transmission of chikungunya virus in mainland Europe is linked to importation of the virus by viraemic travellers into receptive areas with established and active competent mosquito vectors (e.g. Aedes albopictus and Aedes aegypti). Aedes albopictus mosquito is established in a large part of Europe. In Europe and neighbouring areas, the Aedes aegypti mosquito is established in Cyprus, on the eastern shores of the Black Sea, and in the outermost region of Madeira.\nFor the risk related to CHIKVD in mainland EU/EEA, please see the dedicated webpage: Chikungunya virus disease risk assessment for mainland EU/EEA.\nMore information on autochthonous transmission of chikungunya virus in 2026 in the EU/EEA is available on ECDC's website, and in ECDC's factsheets on CHIKVD.\nPreventive measures against mosquito bites are strongly recommended for travellers to countries with reported cases of dengue and chikungunya. Where possible, travellers to areas with active outbreaks or elevated risk should receive appropriate advice on travel health. Pregnant travellers, older adults and people with chronic conditions may be at higher risk of complications associated with these diseases.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2025-eip-00043/2026-11-26",
+   "history": [
+    {
+     "date": "2026-11-26",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2025-eip-00043/2026-11-26"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2023-fwd-00090",
+   "disease": "salmonella",
+   "title": "Multi-country outbreak of Salmonella Strathcona - EU/EEA - 2023-2026",
+   "kind": "outbreak",
+   "active": true,
+   "updated": "2026-11-25",
+   "countries": [
+    "IT",
+    "CA",
+    "RS",
+    "GB",
+    "US",
+    "AT",
+    "BE",
+    "CZ",
+    "DK",
+    "FI",
+    "FR",
+    "DE",
+    "IE",
+    "LU",
+    "NL",
+    "NO",
+    "ES",
+    "SE"
+   ],
+   "countryBasis": "mentioned",
+   "facts": "The prolonged cross-border outbreak of Salmonella (S.) Strathcona ST2559 previously assessed (ECDC-EFSA, 2024 and 2025) remains ongoing in the European Union/European Economic Area (EU/EEA). Genetically close isolates have been detected on a recurring basis since 2011, giving cause for concern in public health. Based on the outbreak assessment published in 2025, epidemiological, microbiological, and traceability investigations have identified small tomatoes from Sicily, Italy as the vehicle of infection.\nBetween 2023 and 2025, approximately 900 confirmed cases of S. Strathcona ST2559 were reported in EU/EEA countries, with additional confirmed cases reported in Canada, Serbia, the United Kingdom and the United States.\nIn 2026, 270 confirmed cases of S. Strathcona have been reported to ECDC from 14 EU/EEA countries (Austria, Belgium, Czech Republic, Denmark, Finland, France, Germany, Ireland, Italy, Luxembourg, the Netherlands, Norway, Spain and Sweden), with additional confirmed cases reported in Canada and the United States. In 2026, the number of reported cases peaked in August, followed by a decline during the autumn.\nRecent investigations have identified a multiserovar dimension to this event. In addition to S. Strathcona, 90 confirmed cases of monophasic S. Typhimurium ST34 and 64 confirmed cases of S. Goldcoast have been reported in 10 EU/EEA countries, with additional cases reported from the United States. Infections with these serovars have also been associated with consumption of small tomatoes and/or travel to Italy.\nThe risk for new infections remains as long as seasonal deliveries of contaminated produce continue, and the source of infection has not been controlled.",
+   "assessment": "The continuous detection of new cases shows ongoing circulation of the outbreak strains, indicating a continued exposure to contaminated food. Therefore, the risk for new infections remains as long as the seasonal distribution of contaminated products continues and the contamination source(s) is not controlled.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2023-fwd-00090/2026-11-25",
+   "history": [
+    {
+     "date": "2026-11-25",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2023-fwd-00090/2026-11-25"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2005-eip-00099",
+   "disease": "avian-flu",
+   "title": "Influenza A(H5N1) – Multi-country (World) – Monitoring human cases",
+   "kind": "monitoring",
+   "active": true,
+   "updated": "2026-11-24",
+   "countries": [
+    "CN",
+    "VN"
+   ],
+   "countryBasis": "mentioned",
+   "facts": "On 20 November 2026, WHO reported a human infection with avian influenza A(H5N1) detected in Guangxi Zhuang Autonomous Region, China, in an adult male resident of Quang Ninh Province, Viet Nam, who regularly travelled between the two countries for commercial activities.\nThe case developed respiratory symptoms on 1 November and tested positive for A(H5N1) following health screening at Dongxing Port, China, on 2 November. Subsequent specimens collected in Viet Nam tested negative, and by 4 November the patient was clinically stable without fever, cough or breathing difficulties.\nNo known exposure to poultry, other potentially infected animals or contaminated environments was identified.\nNo new cases have been reported among close contacts of the case, including two household contacts who remained asymptomatic and tested negative for influenza A, including subtype H5.\nNo evidence of human-to-human transmission has been detected to date.\nThe overall risk related to zoonotic avian influenza due to A(H5N1) virus for the general population in the EU/EEA is considered low.",
+   "assessment": "Sporadic human cases of different avian influenza A(H5) subtypes have previously been reported around the world. Current virological evidence suggests that circulating A(H5N1) viruses retain genetic characteristics consistent with avian-adapted influenza viruses. Despite the widespread transmission of avian influenza viruses in animals, transmission to humans remains infrequent and no sustained transmission between humans has been observed.\nBased on the currently available information, the overall risk related to zoonotic avian influenza due to A(H5N1) virus for the general population in the EU/EEA is considered low.\nDirect contact with birds and other infected animals, their secretions or a contaminated environment is the most likely source of infection. Application of personal protective measures in people exposed to infected animals or their environment can reduce the associated risk. The recent severe cases in Asia and the Americas in children and people exposed to infected, sick or dead backyard poultry underline the risk of unprotected contact with infected birds in backyard farm settings. This underlines the importance of using appropriate personal protective equipment.",
+   "figures": null,
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2005-eip-00099/2026-11-24",
+   "history": [
+    {
+     "date": "2026-11-24",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2005-eip-00099/2026-11-24"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "2006-eip-00031",
+   "disease": "cholera",
+   "title": "Cholera – Multi-country (World) – Monitoring global outbreaks",
+   "kind": "monitoring",
+   "active": true,
+   "updated": "2026-11-24",
+   "countries": [
+    "CD",
+    "NG",
+    "TD",
+    "ZM",
+    "SO"
+   ],
+   "countryBasis": "mentioned",
+   "facts": "Since 1 January 2026, and as of 24 November 2026, 319 272 cholera cases, including 2 953 deaths, have been reported worldwide.\nSince 24 October 2026, and as of 24 November 2026, 10 973 new cholera cases, including 468 new deaths, have been reported worldwide.\nThe five countries reporting the highest number of new cases are Democratic Republic of the Congo (7 396), Nigeria (1 822), Chad (870), Zambia (644), and Somalia (75).\nThe countries reporting new deaths are Democratic Republic of the Congo (380), Chad (46), Nigeria (35), and Zambia (7).\nCholera cases have continued to be reported in Africa, Asia, the Middle East, and the Americas. The risk of cholera infection for travellers visiting these countries remains low, even though sporadic importation of cases to the EU/EEA is possible.",
+   "assessment": "Cholera cases have continued to be reported in Africa and Asia, the Middle East, and the Americas.\nIn this context, although the likelihood of cholera infection for travellers visiting these countries remains low, sporadic importation of cases to the EU/EEA is possible.\nIn the EU/EEA, cholera is rare and primarily associated with travel to endemic countries. Since 2025, only events of locally acquired cholera cases are reported at the EU/EEA level; however, imported and locally acquired cholera cases are reported to the World Health Organization (WHO) on an annual basis. In 2024, 16 imported cases were reported by eight EU/EEA countries, while 12 were reported in 2023, 29 in 2022, two in 2021, and none in 2020. In 2019, 25 cases were reported in EU/EEA countries (including the United Kingdom). All cases had a travel history to cholera-affected areas.\nVaccination should be considered for travellers at higher risk of infection, such as emergency and relief workers who may be directly exposed. Vaccination is generally not recommended for other travellers. Travellers to cholera-endemic areas should seek advice from travel health clinics to assess their personal risk, and apply precautionary sanitary and hygiene measures to prevent infection. Such measures can include drinking bottled water or water treated with chlorine, carefully washing fruit and vegetables with bottled or chlorinated water before consumption, regularly washing hands with soap, eating thoroughly cooked food, and avoiding the consumption of raw seafood products.",
+   "figures": {
+    "cases": 319272,
+    "deaths": 2953,
+    "quote": "Since 1 January 2026, and as of 24 November 2026, 319 272 cholera cases, including 2 953 deaths, have been reported worldwide.",
+    "country": null
+   },
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2006-eip-00031/2026-11-24",
+   "history": [
+    {
+     "date": "2026-11-24",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2006-eip-00031/2026-11-24"
     }
    ]
   }
